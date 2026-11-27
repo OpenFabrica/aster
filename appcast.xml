@@ -3,6 +3,46 @@
     <channel>
         <title>Aster</title>
         <item>
+            <title>0.6.33</title>
+            <pubDate>Fri, 27 Nov 2026 19:50:13 +0800</pubDate>
+            <link>https://github.com/OpenFabrica/aster</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/OpenFabrica/aster/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>0.6.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 新功能
+
+- **多阶段流水线**：总控 Agent 可按需把规划、设计、实现等阶段派给其他 Agent 一次性运行，结果自动交回总控；右栏显示阶段卡片与实时输出，「先问我」的阶段会弹出确认表单，规划与设计的结果先交给你确认。设置页可编辑阶段，并预置 UI 设计阶段。
+- **工作树与编排**：可新建、合并、删除工作树标签；工作树的审查 Pane 支持逐行批注。总控派出 worker 后，可在总控 Pane 滑出的编排看板里查看进度、输出与交回的结果。
+- **终端 Claude Code 服务商**：每个 Pane 里启动的 `claude` 可走所选服务商（DeepSeek、智谱、Kimi、MiniMax、阿里云百炼、OpenRouter 等），升级前已开着的 Shell 也会自动补上；Pane 上的胶囊显示当前去向。
+- **AI 助手面板**：Claude Code 可使用 DeepSeek 等服务商的模型；输入框可附上图片与文本文件；代码块语法高亮；展开步骤时分节显示说明、参数与结果；模型给出思考内容时显示在状态行下面。
+- **Agent 右侧上下文卡片**：显示项目脚本与内联图片预览；Codex 也能在 Aster 里显示图片。
+- **收件箱**：不再按日期分组，运行中的任务停靠在底部，悬停显示信息卡片。
+- **Pane 批准**：支持「本会话允许」与「本会话全部放行」，批准面板跟随明暗与主题配色。
+- 标签重命名改为附在窗口上的面板，输入时即时预览标题。
+- 本机静态服务改为监听 0.0.0.0，局域网内的设备也能访问。
+- 关于页增加 GitHub 反馈与作者 X 链接。
+
+## 改进
+
+- 助手面板的长对话载入与改宽不再随长度变慢，出字更连贯，步骤显示计时。
+- 终端拖选首尾按字符中点取舍、宽字符按整字计算；双击选词在中文标点处断开；拖选期间画面不再跟着输出滚动。
+
+## 修复
+
+- 带登录脚本的主机改为每个终端独占连接，修复首次打开报错与助手提问时掉线。
+- 修复助手面板触控板往上滚被拉回底部、改宽后丢失阅读位置、发送按钮被拉成椭圆；复制回复时保留 Markdown 表格。
+- 修复选中文字被输出改写后选区残留，以及画面快照恢复后光标变成方块。
+- 修复非焦点分屏的不透明度设置不生效，分屏拖动更稳定。
+- `window.bottom` 与 `pane.bottom` 状态条固定为一行。
+- 会话图片预览不再收录工具输出文本里的路径。
+- 审计脱敏覆盖代码里带引号的凭据键。
+- 修正会话状态条的部分译文。
+]]></description>
+            <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.33/Aster-0.6.33.dmg" length="66368142" type="application/octet-stream" sparkle:edSignature="0xneD8W7RHgq1Om9IkcDm6tz/EC8zr4HWcXNtGPabxEzy1XmnoIxgOhiu1ejTzR4+Ioywaczhv3onfQ9b/rhDQ=="/>
+        </item>
+        <item>
             <title>0.6.32</title>
             <pubDate>Mon, 16 Nov 2026 18:52:50 +0800</pubDate>
             <link>https://github.com/OpenFabrica/aster</link>
@@ -128,31 +168,6 @@
 - 标签切换与主题取色更快。
 ]]></description>
             <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.29/Aster-0.6.29.dmg" length="59946732" type="application/octet-stream" sparkle:edSignature="ZmHyRa3kWn9IdjehOgi1xewbfwQlt9fHHNx9OSsjLcEnM894oyRsZoRzh0Jag68y1KrQgwUr0JcN8B3wmAcJBQ=="/>
-        </item>
-        <item>
-            <title>0.6.28</title>
-            <pubDate>Fri, 30 Oct 2026 00:51:04 +0800</pubDate>
-            <link>https://github.com/OpenFabrica/aster</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/OpenFabrica/aster/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>47</sparkle:version>
-            <sparkle:shortVersionString>0.6.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 新功能
-
-- **终端服务实时交接**：升级 Aster 时，后台服务可交接运行中的受管终端，保留进程、画面和回滚历史。交接不可用时仍可选择稍后处理。
-- **远程开发机器**：连接主机后可使用服务器监控和文件面板；界面统一了远程开发机器的名称。
-- **文件预览**：在右侧 Files 中单击或用方向键选中文件即可预览，按 Enter 或双击固定；图片默认适应窗口，支持拖动平移和双击切换缩放。
-- **CLI 与 MCP**：`aster tab list` 和 `aster pane list` 可列出标签与 Pane；MCP 支持列出标签、Pane，以及调用支持的插件命令。
-
-## 修复
-
-- 修复重启时受管终端过早附加导致的连接中断，并缩短服务交接等待。
-- 修复新建受管 Pane 时错误启动本地 Shell，以及前台命令状态识别问题。
-- 修复部分提示符和 Codex 状态更新触发全屏重绘，导致目录不更新或画面闪烁的问题。
-- 修复终端画面持续更新时可能反复全屏重绘，导致闪烁的问题。
-]]></description>
-            <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.28/Aster-0.6.28.dmg" length="45700084" type="application/octet-stream" sparkle:edSignature="paOJvHiDTRQcJYs1GRI+nNfbe2pTkNRl50TJoRyr8E3xL1mFeHgq1ZAHAc1NT4e7xqBVrH1+FoWZagdkHjbuBQ=="/>
         </item>
     </channel>
 </rss>
