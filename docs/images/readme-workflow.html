@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aster workspace workflow</title>
+  <!-- Render at 1280px wide, 2x scale. Append ?lang=zh-CN for the Chinese edition.
+       Composition reference: https://github.com/cyberxiaowan/cyber-xiaowan/blob/38c441cbdc7b9b1f5068aa092c7b445332c8509e/assets/architecture-v3.png -->
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+      color: #292824;
+      background: #f8f5ef;
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+
+    main {
+      --muted: #625c53;
+      --accent: #a83d24;
+      --border: #e2d9ce;
+      --line: #c7735c;
+      max-width: 1280px;
+      margin: auto;
+      padding: 43px 52px 30px;
+      background: radial-gradient(ellipse at 52% 62%, #ffebdf, transparent 62%), #f8f5ef;
+    }
+
+    header { display: flex; align-items: center; gap: 19px; }
+    header img { width: 57px; height: 57px; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: 43px; line-height: 1.12; letter-spacing: -.035em; }
+    h2 { font-size: 27px; line-height: 1.2; }
+    .brand, .stage-label, footer {
+      font: 650 15px/1.4 ui-monospace, "SF Mono", "PingFang SC", monospace;
+      letter-spacing: .055em;
+    }
+
+    .brand { color: var(--accent); margin-bottom: 5px; }
+    .diagram {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr) minmax(0, 1fr);
+      gap: 44px;
+      align-items: end;
+      margin-top: 36px;
+    }
+
+    .stage-label { margin-bottom: 12px; color: var(--accent); }
+    .stack { display: grid; gap: 12px; }
+    .node {
+      position: relative;
+      display: grid;
+      align-content: center;
+      min-height: 79px;
+      padding: 10px 16px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: #fffdf9;
+    }
+
+    .node strong { font-size: 22px; line-height: 1.22; }
+    .node span { margin-top: 4px; color: var(--muted); font-size: 16px; line-height: 1.35; }
+
+    .inputs .node::after, .outcomes .node::before {
+      position: absolute;
+      top: 50%;
+      width: 45px;
+      border-top: 2px solid var(--line);
+      content: "";
+    }
+
+    .inputs .node::after { left: 100%; }
+    .outcomes .node::before { right: 100%; }
+    .outcomes .node::after {
+      position: absolute;
+      top: calc(50% - 4px);
+      left: -10px;
+      width: 8px;
+      height: 8px;
+      transform: rotate(45deg);
+      border-top: 2px solid var(--line);
+      border-right: 2px solid var(--line);
+      content: "";
+    }
+
+    .workspace {
+      padding: 18px;
+      border: 1px solid #d18d77;
+      border-radius: 15px;
+      background: #fffaf4;
+      box-shadow: 0 13px 35px #57362316;
+    }
+
+    .window { overflow: hidden; border: 1px solid #d9cfc4; border-radius: 9px; }
+    .window-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-bottom: 1px solid #d9cfc4;
+      background: #efebe4;
+      color: var(--muted);
+      font: 600 15px/1.4 ui-monospace, "SF Mono", monospace;
+    }
+
+    .traffic { display: flex; gap: 5px; margin-right: 5px; }
+    .traffic i { width: 7px; height: 7px; border-radius: 50%; background: #d0c5bb; }
+    .traffic i:first-child { background: #ea6d49; }
+
+    .panes { display: grid; grid-template-columns: 1.06fr 1fr; }
+    .terminal, .file { padding: 20px 15px; }
+    .terminal { background: #262725; color: #fcf7ed; }
+    .terminal b { font: 650 23px/1.25 ui-monospace, "SF Mono", "PingFang SC", monospace; }
+    .terminal b::before { content: "› "; color: #ffa78b; }
+    .terminal p, .file p { margin-top: 8px; font-size: 16px; line-height: 1.35; }
+    .terminal p { color: #d8d2c9; }
+    .file { background: #fffdf9; }
+    .file b { font-size: 23px; line-height: 1.25; }
+    .file p { color: var(--muted); }
+    .split {
+      padding: 9px 12px;
+      border-top: 1px solid #d9cfc4;
+      background: #f4eee6;
+      color: #453d35;
+      font-size: 16px;
+      font-weight: 650;
+      text-align: center;
+    }
+
+    .workspace h2 { margin-bottom: 14px; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 28px;
+      padding-top: 17px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      main { padding-inline: 26px; }
+      .diagram { gap: 20px; }
+      .inputs .node::after, .outcomes .node::before { width: 21px; }
+    }
+
+    @media (max-width: 650px) {
+      h1 { font-size: 32px; }
+      .diagram { grid-template-columns: 1fr; align-items: stretch; }
+      .node::before, .node::after { display: none; }
+      footer { flex-wrap: wrap; }
+    }
+  </style>
+  <script>
+    if (new URLSearchParams(location.search).get("lang") === "zh-CN") {
+      document.documentElement.lang = "zh-CN";
+    }
+  </script>
+  <style>
+    html[lang="en"] [lang="zh-CN"], html[lang="zh-CN"] [lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="../../site/assets/aster-icon.svg" alt="">
+      <div>
+        <p class="brand">ASTER TERMINAL</p>
+        <h1 lang="en">Your terminal is a workspace.</h1>
+        <h1 lang="zh-CN">终端就是你的工作区</h1>
+      </div>
+    </header>
+
+    <div class="diagram">
+      <section class="inputs">
+        <h2 class="stage-label"><span lang="en">Start here</span><span lang="zh-CN">从这里开始</span></h2>
+        <div class="stack">
+          <div class="node">
+            <strong lang="en">Local shell</strong><strong lang="zh-CN">本地 Shell</strong>
+            <span lang="en">Run your project</span><span lang="zh-CN">执行命令、启动项目</span>
+          </div>
+          <div class="node">
+            <strong lang="en">Coding Agents</strong><strong lang="zh-CN">编码智能体</strong>
+            <span>Codex · Claude Code</span>
+          </div>
+          <div class="node">
+            <strong lang="en">SSH host</strong><strong lang="zh-CN">SSH 主机</strong>
+            <span lang="en">Connect to a server</span><span lang="zh-CN">连接远程服务器</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <p class="stage-label"><span lang="en">Arrange your work</span><span lang="zh-CN">按任务组织</span></p>
+        <h2 lang="en">Tabs and split panes</h2>
+        <h2 lang="zh-CN">标签页与分屏</h2>
+        <div class="window">
+          <div class="window-bar">
+            <span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span lang="en">Project workspace</span><span lang="zh-CN">项目工作区</span>
+          </div>
+          <div class="panes">
+            <div class="terminal">
+              <b lang="en">Terminal</b><b lang="zh-CN">终端</b>
+              <p lang="en">Shell or Agent CLI</p><p lang="zh-CN">Shell 或 Agent CLI</p>
+            </div>
+            <div class="file">
+              <b lang="en">File Pane</b><b lang="zh-CN">文件窗格</b>
+              <p lang="en">Browse, edit, preview</p><p lang="zh-CN">浏览、编辑、预览</p>
+            </div>
+          </div>
+          <div class="split">
+            <span lang="en">⌘D split right &nbsp;·&nbsp; ⇧⌘D split down</span>
+            <span lang="zh-CN">⌘D 向右分屏 &nbsp;·&nbsp; ⇧⌘D 向下分屏</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="outcomes">
+        <h2 class="stage-label"><span lang="en">Keep going</span><span lang="zh-CN">接着往下做</span></h2>
+        <div class="stack">
+          <div class="node">
+            <strong lang="en">Review changes</strong><strong lang="zh-CN">查看改动</strong>
+            <span lang="en">Read diffs beside the shell</span><span lang="zh-CN">在终端旁查看 diff</span>
+          </div>
+          <div class="node">
+            <strong lang="en">Track Agents</strong><strong lang="zh-CN">跟进智能体</strong>
+            <span lang="en">See when input is needed</span><span lang="zh-CN">知道何时需要你输入</span>
+          </div>
+          <div class="node">
+            <strong lang="en">Reuse a layout</strong><strong lang="zh-CN">复用布局</strong>
+            <span lang="en">Save an .asterrecipe</span><span lang="zh-CN">保存为 .asterrecipe</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <span>Native AppKit · Ghostty</span>
+      <span>macOS 14+ · Apple silicon</span>
+    </footer>
+  </main>
+</body>
+</html>
