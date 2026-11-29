@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aster Feature Guide</title>
+  <!-- Serve the repository over HTTP. Render the main element at 1440 CSS px and 2x device scale.
+       Query parameters are board=overview|workspace|agents|remote|macos|tools and lang=en|zh-CN.
+       Visual reference: https://github.com/cyberxiaowan/cyber-xiaowan/blob/38c441cbdc7b9b1f5068aa092c7b445332c8509e/assets/architecture-v3.png -->
+  <style>
+    :root {
+      color-scheme: light;
+      color: #1d273a;
+      background: #f7f9fd;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p, figure { margin: 0; }
+
+    main {
+      --border: #dbe3f1;
+      --ink: #26334b;
+      --muted: #4a5870;
+      --blue: #4568b2;
+      --violet: #69499a;
+      max-width: 1440px;
+      margin: auto;
+      padding: 47px 56px 30px;
+      background:
+        radial-gradient(ellipse at 98% 16%, #f3eeff 0, transparent 43%),
+        radial-gradient(ellipse at 9% 47%, #eaf2ff 0, transparent 62%),
+        linear-gradient(#fff, #f3f6fb);
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 19px;
+      align-items: start;
+      margin-bottom: 28px;
+    }
+
+    header img { width: 64px; height: 64px; margin-top: 3px; }
+    .brand {
+      margin-bottom: 4px;
+      color: #9b3e27;
+      font: 700 17px/1.4 ui-monospace, SFMono-Regular, monospace;
+      letter-spacing: .095em;
+    }
+
+    h1 {
+      font-size: clamp(34px, 4vw, 57px);
+      line-height: 1.09;
+      letter-spacing: -.045em;
+      text-wrap: balance;
+    }
+
+    :lang(zh-CN) h1 { letter-spacing: -.035em; }
+    .description {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 24px;
+      line-height: 1.4;
+      text-wrap: balance;
+    }
+
+    h2 { color: var(--ink); font-size: 29px; line-height: 1.18; letter-spacing: -.023em; }
+    footer {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid #d8e1f0;
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.42;
+      white-space: pre-wrap;
+    }
+
+    .map {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.45fr) minmax(0, 1fr);
+      gap: 34px;
+      align-items: stretch;
+    }
+
+    .rail {
+      display: grid;
+      grid-template-rows: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .topic {
+      position: relative;
+      display: grid;
+      align-content: center;
+      gap: 7px;
+      padding: 16px 17px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 5px 15px #22447708;
+    }
+
+    .topic p { color: var(--muted); font-size: 21px; line-height: 1.36; text-wrap: pretty; }
+
+    .rail .topic::after {
+      position: absolute;
+      top: 50%;
+      left: 100%;
+      width: 35px;
+      height: 1px;
+      background: #7097d8;
+      content: "";
+    }
+
+    .rail .topic::before {
+      z-index: 1;
+      position: absolute;
+      top: calc(50% - 4px);
+      right: -5px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      border: 1px solid white;
+      background: #5984ce;
+      content: "";
+    }
+
+    .rail:last-child .topic::after { right: 100%; left: auto; background: #ac8cda; }
+    .rail:last-child .topic::before { left: -5px; right: auto; background: #9166c5; }
+
+    figure {
+      display: grid;
+      place-items: center;
+      padding: 10px;
+      border: 1px solid #9fb8ea;
+      border-radius: 17px;
+      background: #f8faff;
+      box-shadow: 0 14px 42px #5068a628;
+    }
+
+    figure img {
+      width: 100%;
+      border: 1px solid #e0e6ef;
+      border-radius: 9px;
+      display: block;
+    }
+
+    .route {
+      display: grid;
+      grid-auto-columns: minmax(0, 1fr);
+      grid-auto-flow: column;
+      gap: 27px;
+      margin-bottom: 18px;
+    }
+
+    .step {
+      position: relative;
+      display: grid;
+      align-content: center;
+      gap: 7px;
+      min-height: 102px;
+      padding: 14px 18px;
+      border: 1px solid #bdcfee;
+      border-radius: 13px;
+      background: linear-gradient(125deg, #fff, #eff5ff);
+    }
+
+    .step:nth-child(even) {
+      background: linear-gradient(125deg, #fff, #f4effd);
+      border-color: #d4c6ea;
+    }
+
+    .step h2 { color: var(--blue); }
+    .step:nth-child(even) h2 { color: var(--violet); }
+    .step p { color: var(--muted); font-size: 21px; line-height: 1.35; text-wrap: pretty; }
+    .flow .step + .step::before {
+      position: absolute;
+      right: calc(100% + 4px);
+      top: calc(50% - .65em);
+      color: #547bb9;
+      font: 500 23px/1.35 sans-serif;
+      content: "→";
+    }
+
+    .fan {
+      grid-template-columns: 1fr 1.28fr 1fr;
+      grid-auto-flow: row;
+      gap: 9px 35px;
+    }
+
+    .fan .step { min-height: 81px; }
+    .fan .step:first-child, .fan .step:last-child {
+      grid-row: 1 / 3;
+      background: #fdfdff;
+    }
+
+    .fan .step:first-child { grid-column: 1; }
+    .fan .step:last-child { grid-column: 3; }
+    .fan .step:nth-child(2), .fan .step:nth-child(3) { grid-column: 2; }
+    .fan .step:nth-child(2)::before, .fan .step:nth-child(3)::before,
+    .fan .step:nth-child(2)::after, .fan .step:nth-child(3)::after {
+      position: absolute;
+      top: 50%;
+      width: 36px;
+      border-top: 1px solid #8da6d7;
+      content: "";
+    }
+
+    .fan .step::before { right: 100%; }
+    .fan .step::after { left: 100%; }
+
+    .macos .step:first-child {
+      background: #262b3c;
+      border-color: #343c52;
+    }
+
+    .macos .step:first-child h2 { color: #fff; }
+    .macos .step:first-child p { color: #e1eaff; }
+    .groups {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .group {
+      padding: 19px 20px 12px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: #fffffff5;
+      box-shadow: 0 5px 22px #213c6809;
+    }
+
+    .group h2 {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 35px;
+    }
+
+    .group h2::before {
+      width: 10px;
+      height: 10px;
+      flex: none;
+      border-radius: 50%;
+      background: #6793e7;
+      content: "";
+    }
+
+    .group:nth-child(2) h2::before { background: #9e73d6; }
+    .group:nth-child(3) h2::before { background: #ea6d49; }
+    .group dl { margin: 11px 0 0; }
+    .item { padding: 9px 0 10px; border-top: 1px solid #e4eaf4; }
+    .item dt { color: var(--ink); font-size: 24px; line-height: 1.25; font-weight: 650; }
+    .item dd { margin: 3px 0 0; color: var(--muted); font-size: 21px; line-height: 1.37; text-wrap: pretty; }
+
+    @media (max-width: 1080px) {
+      main { padding: 30px 27px; }
+      .map { gap: 14px; }
+      .rail .topic::after { width: 15px; }
+      .topic { padding: 12px; }
+    }
+
+    @media (max-width: 800px) {
+      .map, .groups { grid-template-columns: 1fr; }
+      .map figure { grid-row: 1; }
+      .rail { grid-template-rows: none; }
+      .rail .topic::before, .rail .topic::after, .flow .step + .step::before { display: none; }
+      .route { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .fan .step:first-child, .fan .step:last-child, .fan .step:nth-child(2), .fan .step:nth-child(3) {
+        grid-row: auto;
+        grid-column: auto;
+      }
+
+      .fan .step::before, .fan .step::after { display: none; }
+      h2 { font-size: 25px; }
+      .step p, .description { font-size: 19px; }
+    }
+
+    @media (max-width: 480px) {
+      header { grid-template-columns: 45px 1fr; gap: 12px; }
+      header img { width: 45px; height: 45px; }
+      .route { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script src="content.js" defer></script>
+</head>
+<body>
+  <main></main>
+  <script>
+    addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(location.search);
+      const language = params.get("lang") === "zh-CN" ? "zh-CN" : "en";
+      const guide = guides[language];
+      const requested = params.get("board");
+      const keys = ["overview", "workspace", "agents", "remote", "macos", "tools"];
+      const key = keys.includes(requested) ? requested : "overview";
+      const board = guide[key];
+
+      const main = document.querySelector("main");
+      document.documentElement.lang = language;
+      document.title = board.title;
+      main.classList.add(key);
+      main.dataset.board = key;
+
+      function element(parent, tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text) node.textContent = text;
+        parent.appendChild(node);
+        return node;
+      }
+
+      const header = element(main, "header");
+      const logo = element(header, "img");
+      logo.src = "../../../site/assets/aster-icon.svg";
+      logo.alt = "";
+      const intro = element(header, "div");
+      element(intro, "p", "brand", "ASTER TERMINAL");
+      element(intro, "h1", null, board.title);
+      element(intro, "p", "description", board.description);
+
+      if (key === "overview") {
+        const map = element(main, "div", "map");
+        function rail(topics) {
+          const side = element(map, "div", "rail");
+          for (const [name, detail] of topics) {
+            const card = element(side, "section", "topic");
+            element(card, "h2", null, name);
+            element(card, "p", null, detail);
+          }
+        }
+
+        rail(board.groups.slice(0, 3));
+        const frame = element(map, "figure");
+        const screenshot = element(frame, "img");
+        screenshot.src = "../../../site/assets/shots/workspace.png";
+        screenshot.alt = guide.screenshot;
+        rail(board.groups.slice(3));
+      } else {
+        const routeLayout = key === "agents" ? "fan" : board.route.length > 2 ? "flow" : "";
+        const route = element(main, "div", "route " + routeLayout);
+        for (const [name, detail] of board.route) {
+          const step = element(route, "section", "step");
+          element(step, "h2", null, name);
+          element(step, "p", null, detail);
+        }
+
+        const groups = element(main, "div", "groups");
+        for (const [title, items] of board.groups) {
+          const group = element(groups, "section", "group");
+          element(group, "h2", null, title);
+          const list = element(group, "dl");
+          for (const [name, detail] of items) {
+            const item = element(list, "div", "item");
+            element(item, "dt", null, name);
+            element(item, "dd", null, detail);
+          }
+        }
+      }
+
+      element(main, "footer", null, board.note);
+    });
+  </script>
+</body>
+</html>

@@ -8,7 +8,7 @@ Run Codex or Claude Code in one pane, keep a shell open for tests in another, an
 
 [Download the latest DMG](https://github.com/OpenFabrica/aster/releases/latest) · [Website](https://aster.foo/en/) · [User guide](https://aster.foo/docs/en/) · [Report an issue](https://github.com/OpenFabrica/aster/issues)
 
-![Illustration of a shell and project files sharing an Aster window with split panes and a saved layout.](docs/images/readme-workspace.webp)
+![Overview of Aster Terminal around a real window. Terminal workspace, project files, SSH, coding agents, macOS utilities, and plugins.](docs/images/feature-guide/overview.en.webp)
 
 ## What you can do with Aster
 
@@ -16,32 +16,44 @@ Run Codex or Claude Code in one pane, keep a shell open for tests in another, an
 
 Run Codex or Claude Code from a terminal pane. Aster can show the session title in the tab, indicate when the agent is working or waiting for input, and notify you when a turn finishes. Install the matching integration in **Settings → Agents** and relaunch the agent for precise status updates. Use Agent History to find previous conversations and resume sessions where the CLI supports it. [Working with Agents](docs/user/help.en.md#working-with-agents)
 
-![Two example Agent sessions. Codex is waiting for input and Claude Code has finished a turn.](docs/images/readme-agents.webp)
+For larger tasks, a lead agent can delegate to workers in separate Git worktrees, run stages such as planning and implementation, or request an adversarial review with two reviewers and a synthesizer. [Agent workflow updates](https://github.com/OpenFabrica/aster/releases/tag/v0.6.33) · [Review stages](https://github.com/OpenFabrica/aster/releases/tag/v0.6.34)
+
+![Coding agents. Track sessions, search history, view context, delegate workers in Git worktrees, configure stage models, review changes, and inspect usage.](docs/images/feature-guide/agents.en.webp)
 
 ### Work on a project in one window
 
 Group tabs into named workspaces, then split a tab horizontally or vertically as many times as the layout needs. Put a shell or full-screen TUI next to a file browser, source editor, Markdown preview, or diff. The File Pane also handles images, PDFs, Quick Look, and hex views. [Splits and Panes](docs/user/help.en.md#splits-and-panes) · [Files, Editing, and Previews](docs/user/help.en.md#files-editing-and-previews)
 
-![An Aster window with tabs on the left, a terminal in the center, and a Markdown preview on the right.](site/assets/shots/workspace.png)
-
-*An Aster window showing the public demo project. The app interface in this screenshot is in Chinese.*
+![Terminal and file workflow. Named workspaces, tabs, nested splits, shell completion, editors and previews, Git worktrees, Recipes, and managed terminals.](docs/images/feature-guide/workspace.en.webp)
 
 ### Connect to a server and return to running tasks
 
 Open a saved host in a native SSH tab. Aster can also browse and transfer server files and show server metrics over the connection. For work that should keep running while you switch away, add the host as a **Remote Development Machine** and install the session service on the server. Switch back to reconnect to tasks that are still running. [SSH Hosts and Quick Connect](docs/user/help.en.md#ssh-hosts-and-quick-connect) · [Remote Development Machines](docs/user/help.en.md#remote-development-machines)
 
-![An SSH connection to a remote development machine. The terminal can reconnect to the same server-side session.](docs/images/readme-ssh.webp)
+![Remote work. Choose a native SSH tab with SFTP or a remote development machine with a session service. Manage hosts, browse and transfer files, monitor the server, and reattach.](docs/images/feature-guide/remote.en.webp)
 
 ### Save a layout and open it again
 
 Save a tab as an `.asterrecipe` to reuse its panes, directories, and files for the next task or share the setup with a teammate. Review commands stored in external Recipes before running them. Workspace restore brings back your saved tabs and layout when you reopen Aster. [Recipes and Session Restore](docs/user/help.en.md#recipes-and-session-restore)
 
 <details>
-<summary>See the terminal-focused layout</summary>
+<summary>See another real Aster window</summary>
 
 ![The Aster terminal with its tab sidebar and a shell in the public demo directory.](site/assets/shots/terminal.png)
 
 </details>
+
+### Set up your macOS desktop
+
+Use Dynamic Island for Agent activity, timers, calendar, and music. Enable optional modules from **Settings → Features**, including clipboard history, a file shelf, window switching, external display brightness, and local port management. [macOS features and Dynamic Island](https://github.com/OpenFabrica/aster/releases/tag/v0.6.29)
+
+![macOS features. Dynamic Island, menu bar, app launcher, windows, clipboard, shelf, input controls, audio, display, ports, and cleanup.](docs/images/feature-guide/macos.en.webp)
+
+### Open tools and extend the workspace
+
+Open the Tools Panel for JSON, Base64, JWT, regex, colors, text diffs, or password management. Status bars surface Git changes, Agent usage, and listening ports. Add web tools, scripts, or persistent status bars with the plugin interface. [Tools and Plugins](docs/user/help.en.md#tools-and-plugins) · [Plugin authoring](docs/user/plugin-authoring.en.md)
+
+![Tools and plugin catalog. Conversions, JSON, JWT, regex, diffs, passwords, sticky notes, status bars, and CLI and MCP extensions.](docs/images/feature-guide/tools.en.webp)
 
 ## Install and try it
 
