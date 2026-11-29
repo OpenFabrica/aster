@@ -8,13 +8,15 @@
 
 [下载最新版 DMG](https://github.com/OpenFabrica/aster/releases/latest) · [官网](https://aster.foo/) · [使用帮助](https://aster.foo/docs/) · [反馈问题](https://github.com/OpenFabrica/aster/issues)
 
-![Aster 工作流程。打开本地 Shell、编码智能体或 SSH 连接，在标签页与分屏中安排终端和文件，查看改动、跟进智能体状态并保存可复用布局。](docs/images/readme-workflow.zh-CN.png)
+![Aster 工作区示意图。终端与项目文件在同一窗口分屏显示，布局可以保存复用。](docs/images/readme-workspace.webp)
 
 ## Aster 能做什么
 
 ### 运行编码智能体，知道什么时候需要你接手
 
 在终端中运行 Codex 或 Claude Code。Aster 可以在标签页上显示会话标题、运行和等待输入状态，并在一轮任务结束时发出通知。要获得精确的状态更新，在 **设置 → 智能体** 安装对应集成，再重启智能体。你也可以在 Agent 历史中查找之前的对话，用对应 CLI 支持的方式继续会话。 [智能体使用说明](docs/user/help.md#working-with-agents)
+
+![两个智能体会话的状态示例。Codex 等待输入，Claude Code 已完成一轮任务。](docs/images/readme-agents.webp)
 
 ### 在一个窗口里看代码、跑命令、预览文件
 
@@ -27,6 +29,8 @@
 ### 连上 SSH，在切回服务器后接着做
 
 保存主机后，可以直接打开原生 SSH 标签页，也可以通过连接浏览和传输服务器文件、查看服务器状态。如果任务需要在切走后继续运行，把主机添加为 **远程开发机器**，按提示在服务器上安装会话服务。切回来时可重新连接仍在运行的任务。 [SSH 主机与快速连接](docs/user/help.md#ssh-主机与快速连接) · [远程开发机器](docs/user/help.md#远程开发机器)
+
+![通过 SSH 连接远程开发机器，终端可以重新连接到服务器上的同一会话。](docs/images/readme-ssh.webp)
 
 ### 把顺手的布局保存下来
 

@@ -8,13 +8,15 @@ Run Codex or Claude Code in one pane, keep a shell open for tests in another, an
 
 [Download the latest DMG](https://github.com/OpenFabrica/aster/releases/latest) · [Website](https://aster.foo/en/) · [User guide](https://aster.foo/docs/en/) · [Report an issue](https://github.com/OpenFabrica/aster/issues)
 
-![Aster workflow. Open a local shell, coding agent, or SSH connection. Arrange terminals and files in tabs and split panes. Review diffs, track agents, and save reusable layouts.](docs/images/readme-workflow.en.png)
+![Illustration of a shell and project files sharing an Aster window with split panes and a saved layout.](docs/images/readme-workspace.webp)
 
 ## What you can do with Aster
 
 ### Run agents and keep track of their work
 
 Run Codex or Claude Code from a terminal pane. Aster can show the session title in the tab, indicate when the agent is working or waiting for input, and notify you when a turn finishes. Install the matching integration in **Settings → Agents** and relaunch the agent for precise status updates. Use Agent History to find previous conversations and resume sessions where the CLI supports it. [Working with Agents](docs/user/help.en.md#working-with-agents)
+
+![Two example Agent sessions. Codex is waiting for input and Claude Code has finished a turn.](docs/images/readme-agents.webp)
 
 ### Work on a project in one window
 
@@ -27,6 +29,8 @@ Group tabs into named workspaces, then split a tab horizontally or vertically as
 ### Connect to a server and return to running tasks
 
 Open a saved host in a native SSH tab. Aster can also browse and transfer server files and show server metrics over the connection. For work that should keep running while you switch away, add the host as a **Remote Development Machine** and install the session service on the server. Switch back to reconnect to tasks that are still running. [SSH Hosts and Quick Connect](docs/user/help.en.md#ssh-hosts-and-quick-connect) · [Remote Development Machines](docs/user/help.en.md#remote-development-machines)
+
+![An SSH connection to a remote development machine. The terminal can reconnect to the same server-side session.](docs/images/readme-ssh.webp)
 
 ### Save a layout and open it again
 
