@@ -100,5 +100,6 @@ for (const file of documents) {
   const route = file.replace(/(?:index)?\.html$/, "");
   assert.ok(sitemap.includes(`<loc>${origin}/${route}</loc>`), `sitemap: ${route}`);
 }
-assert.match(read("README.md"), /\[Read the user guide\]\(https:\/\/aster\.foo\/docs\/en\/\)/);
+// 核对英文帮助的目的地址，避免 README 调整链接文案就误报损坏。
+assert.match(read("README.md"), /\[[^\]\n]+\]\(https:\/\/aster\.foo\/docs\/en\/\)/);
 console.log(`docs:check 通过：${zh.length} 中文页 + ${en.length} 英文页、5 个落地页、${links} 个站内链接/资源/锚点；围栏、命令、语言切换与回退标签一致。`);

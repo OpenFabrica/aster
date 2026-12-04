@@ -38,6 +38,7 @@ site-docs/                 # 文档站构建工程（VitePress）
 - 文档页 slug 来自 `split-help.mjs` 的 `SLUGS` 表。表里没有的章节会落到 `section-NN`，编号随章节顺序变化，不能当作稳定链接。对外链接（`llms.txt`、落地页、README）只用 `SLUGS` 里登记过的 slug。
 - 两份帮助里的代码围栏必须成对。未闭合围栏会使切页脚本报错，避免后续章节被误当成代码并产生缺页。
 - 部署由 Cloudflare Workers Builds 完成：构建命令是 `cd site-docs && npm ci && npm run docs:build`，然后以 `site/` 为根上传静态资产（见 `wrangler.jsonc`）。
+- `docs:build` 先从正式版 `appcast.xml` 同步页面版本、安装包链接、结构化数据及 `llms.txt`，再生成五语落地页。版本与下载地址不从 GitHub 的 latest API 获取，避免独立插件发行被误当成应用版本；清单缺少正式版本或官方 DMG 时构建失败。更新清单发布后，下一次官网构建会自动使用该版本。下载按钮直接指向该版本的官方 DMG，源码与更新日志入口保持独立。
 - 线上开启 clean URL：`/docs/faq` 对应 `site/docs/faq.html`，`.html` 形式会被重定向到无后缀形式。
 
 ## 本地预览
