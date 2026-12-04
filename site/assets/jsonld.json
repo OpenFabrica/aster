@@ -7,7 +7,9 @@
       "name": "Aster Terminal",
       "url": "https://aster.foo/",
       "logo": "https://aster.foo/assets/aster-icon.svg",
-      "sameAs": ["https://github.com/OpenFabrica/aster"]
+      "sameAs": [
+        "https://github.com/OpenFabrica/aster"
+      ]
     },
     {
       "@type": "WebSite",
@@ -16,8 +18,16 @@
       "alternateName": "Aster",
       "url": "https://aster.foo/",
       "description": "Aster 官网与用户文档：面向 macOS 14+ 的开源原生终端工作区。",
-      "inLanguage": ["zh-CN", "en", "ja", "de", "fr"],
-      "publisher": { "@id": "https://aster.foo/#organization" }
+      "inLanguage": [
+        "zh-CN",
+        "en",
+        "ja",
+        "de",
+        "fr"
+      ],
+      "publisher": {
+        "@id": "https://aster.foo/#organization"
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -30,11 +40,14 @@
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "macOS 14+",
       "processorRequirements": "Apple silicon (arm64)",
-      "softwareVersion": "0.6.19",
-      "releaseNotes": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.19",
-      "downloadUrl": "https://github.com/OpenFabrica/aster/releases/latest",
-      "installUrl": "https://github.com/OpenFabrica/aster/releases/latest",
-      "softwareHelp": { "@type": "CreativeWork", "url": "https://aster.foo/docs/" },
+      "softwareVersion": "0.6.34",
+      "releaseNotes": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.34",
+      "downloadUrl": "https://github.com/OpenFabrica/aster/releases/download/v0.6.34/Aster-0.6.34.dmg",
+      "installUrl": "https://github.com/OpenFabrica/aster/releases/download/v0.6.34/Aster-0.6.34.dmg",
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://aster.foo/docs/"
+      },
       "codeRepository": "https://github.com/OpenFabrica/aster",
       "license": "https://github.com/OpenFabrica/aster/blob/master/LICENSE",
       "isAccessibleForFree": true,
@@ -42,9 +55,16 @@
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "CNY",
-        "url": "https://github.com/OpenFabrica/aster/releases/latest"
+        "url": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.34"
       },
-      "inLanguage": ["zh-CN", "zh-TW", "en", "ja", "fr", "de"],
+      "inLanguage": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ja",
+        "fr",
+        "de"
+      ],
       "featureList": [
         "基于 Ghostty 内核的完整 VT100/xterm 终端，支持 ANSI 真彩色、鼠标、超链接与 vim、top、fzf 等全屏 TUI",
         "多标签，垂直、顶部、底部三种标签布局",
@@ -58,9 +78,15 @@
         "Sparkle 2 自动更新，安装前同时校验 EdDSA 签名与 macOS 公证",
         "界面支持简体中文、繁体中文、英语、日语、法语、德语"
       ],
-      "author": { "@id": "https://aster.foo/#organization" },
-      "publisher": { "@id": "https://aster.foo/#organization" },
-      "sameAs": ["https://github.com/OpenFabrica/aster"]
+      "author": {
+        "@id": "https://aster.foo/#organization"
+      },
+      "publisher": {
+        "@id": "https://aster.foo/#organization"
+      },
+      "sameAs": [
+        "https://github.com/OpenFabrica/aster"
+      ]
     },
     {
       "@type": "FAQPage",
