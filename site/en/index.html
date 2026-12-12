@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aster — Native macOS terminal workspace</title>
-  <meta name="description" content="Aster is an open-source, native macOS terminal workspace: the Ghostty terminal core, recursive splits, file previews, AI agent sessions and on-device completion in one AppKit window. macOS 14+ (Apple silicon), MIT licensed, no usage data collected.">
+  <title>Aster — Native macOS Terminal &amp; AI Agent Workspace</title>
+  <meta name="description" content="An open-source native macOS terminal workspace built with pure AppKit and the Ghostty core. Monitor Claude Code and Codex progress and quotas from your MacBook Notch, orchestrate multi-agent pipelines, split files beside shells, and stay connected to remote dev machines. macOS 14+ (Apple silicon), MIT licensed, zero usage telemetry.">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <meta name="theme-color" content="#F8F9F5">
+  <meta name="theme-color" content="#07080A">
   <!-- i18n:head:start -->
   <link rel="canonical" href="https://aster.foo/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://aster.foo/">
@@ -25,62 +25,59 @@
   <!-- i18n:head:end -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aster Terminal">
-  <meta property="og:title" content="Aster — Native macOS terminal workspace">
-  <meta property="og:description" content="Aster is an open-source, native macOS terminal workspace: the Ghostty terminal core, recursive splits, file previews, AI agent sessions and on-device completion in one AppKit window. macOS 14+ (Apple silicon), MIT licensed, no usage data collected.">
-  <meta property="og:image" content="https://aster.foo/assets/social-card.png">
+  <meta property="og:title" content="Aster — Native macOS Terminal &amp; AI Agent Workspace">
+  <meta property="og:description" content="An open-source native macOS terminal workspace built with pure AppKit and the Ghostty core. Monitor Claude Code and Codex progress and quotas from your MacBook Notch, orchestrate multi-agent pipelines, split files beside shells, and stay connected to remote dev machines. macOS 14+ (Apple silicon), MIT licensed, zero usage telemetry.">
+  <meta property="og:image" content="https://aster.foo/assets/social-card-en-v2.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Aster Terminal: a native macOS workspace of terminals, files and previews">
+  <meta property="og:image:alt" content="Aster Terminal: One Mac. Every AI terminal, under control. Pure AppKit × Ghostty workspace, MacBook Notch AI radar, and multi-agent pipelines">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aster — Native macOS terminal workspace">
-  <meta name="twitter:description" content="Aster is an open-source, native macOS terminal workspace: the Ghostty terminal core, recursive splits, file previews, AI agent sessions and on-device completion in one AppKit window. macOS 14+ (Apple silicon), MIT licensed, no usage data collected.">
-  <meta name="twitter:image" content="https://aster.foo/assets/social-card.png">
+  <meta name="twitter:site" content="@daveylan2">
+  <meta name="twitter:creator" content="@daveylan2">
+  <meta name="twitter:title" content="Aster — Native macOS Terminal &amp; AI Agent Workspace">
+  <meta name="twitter:description" content="An open-source native macOS terminal workspace built with pure AppKit and the Ghostty core. Monitor Claude Code and Codex progress and quotas from your MacBook Notch, orchestrate multi-agent pipelines, split files beside shells, and stay connected to remote dev machines. macOS 14+ (Apple silicon), MIT licensed, zero usage telemetry.">
+  <meta name="twitter:image" content="https://aster.foo/assets/social-card-en-v2.png">
+  <meta name="twitter:image:alt" content="Aster Terminal: One Mac. Every AI terminal, under control. Pure AppKit × Ghostty workspace, MacBook Notch AI radar, and multi-agent pipelines">
   <link rel="icon" type="image/svg+xml" href="/assets/aster-icon.svg">
-  <link rel="preload" href="/assets/fonts/newsreader-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/jetbrains-mono-roman-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/style.css">
   <!-- i18n:jsonld:start -->
-  <script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aster.foo/#organization","name":"Aster Terminal","url":"https://aster.foo/","logo":"https://aster.foo/assets/aster-icon.svg","sameAs":["https://github.com/OpenFabrica/aster"]},{"@type":"WebSite","@id":"https://aster.foo/#website","name":"Aster Terminal","alternateName":"Aster","url":"https://aster.foo/","description":"Aster website and user documentation: an open-source, native terminal workspace for macOS 14+.","inLanguage":["zh-CN","en","ja","de","fr"],"publisher":{"@id":"https://aster.foo/#organization"}},{"@type":"SoftwareApplication","@id":"https://aster.foo/#software","name":"Aster","alternateName":"Aster Terminal","description":"Aster is an open-source, native terminal workspace for macOS 14+. Built with AppKit and powered by the Ghostty terminal core, it lets you use terminals, file browsers, editors, previews and agent sessions side by side in one window with recursive splits.","url":"https://aster.foo/","image":"https://aster.foo/assets/social-card.png","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14+","processorRequirements":"Apple silicon (arm64)","softwareVersion":"0.6.35","releaseNotes":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35","downloadUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","installUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","softwareHelp":{"@type":"CreativeWork","url":"https://aster.foo/docs/"},"codeRepository":"https://github.com/OpenFabrica/aster","license":"https://github.com/OpenFabrica/aster/blob/master/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","url":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35"},"inLanguage":["zh-CN","zh-TW","en","ja","fr","de"],"featureList":["Full VT100/xterm terminal built on the Ghostty core, with ANSI true color, mouse support, hyperlinks and full-screen TUIs such as vim, top and fzf","Multiple tabs with three tab layouts: vertical, top and bottom","Recursive splits in any direction that mix terminals, file browsers, editors and previews in one window","File Pane previews source code, Markdown, images, PDF, diff, hex and agent transcripts","Agent sessions such as Claude Code and Codex automatically get titles, run states and a notification when a run finishes","On-device autocomplete: 714 built-in Fig command specs, with completion and learning happening only on your Mac","Remote development machines and native SSH tabs, with passwords stored only in the macOS Keychain","24 built-in themes with a live terminal preview",".asterrecipe workspace import and export, plus session restore at launch","Sparkle 2 auto-updates that verify both the EdDSA signature and macOS notarization before installing","Interface available in Simplified Chinese, Traditional Chinese, English, Japanese, French and German"],"author":{"@id":"https://aster.foo/#organization"},"publisher":{"@id":"https://aster.foo/#organization"},"sameAs":["https://github.com/OpenFabrica/aster"]},{"@type":"FAQPage","@id":"https://aster.foo/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Will Aster run on my Mac?","acceptedAnswer":{"@type":"Answer","text":"Aster requires macOS 14 Sonoma or later. Current releases ship only the Apple silicon (arm64) build, so Intel Macs can't run it."}},{"@type":"Question","name":"Is Aster free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Aster is open source under the MIT license; the signed, notarized DMG and all of the source code are free on GitHub, with no account required."}},{"@type":"Question","name":"How is Aster different from terminals like iTerm2 or Warp?","acceptedAnswer":{"@type":"Answer","text":"Aster is a native workspace built with AppKit: a terminal on the Ghostty core shares one window with file browsers, editors and previews in recursive splits. It also shows titles and status for agent sessions such as Claude Code and Codex, offers on-device completion with 714 command specs, and keeps workspaces you can export as .asterrecipe and restore at launch."}},{"@type":"Question","name":"Does Aster support remote servers and SSH?","acceptedAnswer":{"@type":"Answer","text":"Yes. Save SSH hosts under “Settings ▸ Host” and open native SSH tabs directly; passwords live only in the macOS Keychain. You can also add Linux servers and similar machines as remote development machines: terminals run in a background session service on the remote host, so processes and layouts survive quitting Aster or losing the network."}},{"@type":"Question","name":"Does Aster upload my data?","acceptedAnswer":{"@type":"Answer","text":"Aster does not collect usage data. Completion, learning and frequent-directory ranking all happen on your Mac, and update checks send no usage data or system information. Features that send content over the network, such as crash reports or distilling project memory with a CLI agent, are off by default and only work after you turn them on in Settings."}},{"@type":"Question","name":"How does Aster update?","acceptedAnswer":{"@type":"Answer","text":"Aster has Sparkle 2 built in. By default it checks the official update feed once a day in the background, and you can check manually with “Aster ▸ Check for Updates…”. A package is installed only after it passes both EdDSA signature and macOS notarization checks. Version 0.4.1 and earlier have no updater, so download the new DMG manually once."}}]},{"@type":"WebPage","@id":"https://aster.foo/en/#webpage","url":"https://aster.foo/en/","name":"Aster — Native macOS terminal workspace","inLanguage":"en","isPartOf":{"@id":"https://aster.foo/#website"},"about":{"@id":"https://aster.foo/#software"},"mainEntity":{"@id":"https://aster.foo/en/#faq"}}]}</script>
+  <script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aster.foo/#organization","name":"OpenFabrica","url":"https://openfabrica.dev/","logo":"https://aster.foo/assets/aster-icon.svg","sameAs":["https://github.com/OpenFabrica","https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"WebSite","@id":"https://aster.foo/#website","name":"Aster Terminal","alternateName":"Aster","url":"https://aster.foo/","description":"Official website and documentation for Aster: an open-source native terminal and AI agent workspace for macOS 14+.","inLanguage":["zh-CN","en","ja","de","fr"],"publisher":{"@id":"https://aster.foo/#organization"}},{"@type":"SoftwareApplication","@id":"https://aster.foo/#software","name":"Aster","alternateName":"Aster Terminal","description":"An open-source native macOS terminal workspace built with pure AppKit and the Ghostty core. Monitor Claude Code and Codex from the MacBook Notch, orchestrate multi-agent pipelines, split files beside shells, and stay connected to remote dev machines.","url":"https://aster.foo/","image":"https://aster.foo/assets/social-card-zh-v2.png","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14+","processorRequirements":"Apple silicon (arm64)","softwareVersion":"0.6.35","releaseNotes":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35","downloadUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","installUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","softwareHelp":{"@type":"CreativeWork","url":"https://aster.foo/docs/"},"codeRepository":"https://github.com/OpenFabrica/aster","license":"https://github.com/OpenFabrica/aster/blob/master/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","url":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35"},"inLanguage":["zh-CN","zh-TW","en","ja","fr","de"],"featureList":["Full VT100/xterm terminal powered by Ghostty with ANSI true color, mouse, hyperlinks, and full-screen TUIs","MacBook Notch Dynamic Island monitoring Claude Code and Codex sessions across terminals, weekly quotas, system sensors, and one-key Touch ID lock","Multi-agent pipelines, parallel slices, adversarial review panels, scheduled background jobs, and per-pane model provider switching","Recursive splits in any direction mixing terminals, file browsers, editors, previews, and inline terminal Markdown rendering","Local autocomplete with 714 Fig command specs, shell history, and clipboard suggestions—100% on-device","Remote development machines and native SSH tabs (aster-ssh) with passwords stored only in macOS Keychain","25 built-in themes and native macOS glass with iTerm2, Kitty, Alacritty, and Ghostty color imports",".asterrecipe workspace export/import and session restore on launch","Sparkle 2 automatic updates verified with both EdDSA signatures and Apple notarization","Localized UI in Simplified Chinese, Traditional Chinese, English, Japanese, French, and German"],"author":{"@id":"https://aster.foo/#organization"},"publisher":{"@id":"https://aster.foo/#organization"},"sameAs":["https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"FAQPage","@id":"https://aster.foo/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can I use Aster's Notch radar while staying in iTerm2 or VS Code?","acceptedAnswer":{"@type":"Answer","text":"Yes. By default, Aster's Dynamic Island detects Claude Code and Codex sessions running in iTerm2, VS Code, and Ghostty with zero plugins or config edits—click any row to jump straight to that terminal."}},{"@type":"Question","name":"Will Aster run on my Mac, and is it free?","acceptedAnswer":{"@type":"Answer","text":"Aster requires macOS 14 Sonoma or later on an Apple silicon Mac (arm64). It is free and MIT open source—download the signed, notarized DMG or full source on GitHub with no account required."}},{"@type":"Question","name":"What if my Mac or external monitor doesn't have a physical Notch?","acceptedAnswer":{"@type":"Answer","text":"Fully supported. On Macs without a Notch and on external displays, the island docks cleanly at the top center of the screen and expands on hover or click."}},{"@type":"Question","name":"Does Aster upload my data?","acceptedAnswer":{"@type":"Answer","text":"Aster collects no usage data: autocomplete, learning, and frequent directory ranking all stay local, and update checks send no telemetry or system info. Features that connect externally—such as crash reports or CLI Agent memory distillation—are disabled by default until you explicitly enable them in Settings."}},{"@type":"Question","name":"Does Aster support remote servers and SSH?","acceptedAnswer":{"@type":"Answer","text":"Yes. Save SSH hosts in Settings ▸ Hosts to open native SSH tabs with passwords stored only in macOS Keychain, or add Linux servers as remote development machines backed by a remote session service so processes and layouts survive disconnects or closing Aster."}},{"@type":"Question","name":"How does Aster update?","acceptedAnswer":{"@type":"Answer","text":"Aster ships with Sparkle 2, checking the official appcast once a day in the background or on demand via Aster ▸ Check for Updates…. Packages install only after passing both EdDSA signature and Apple notarization verification."}}]},{"@type":"WebPage","@id":"https://aster.foo/en/#webpage","url":"https://aster.foo/en/","name":"Aster — Native macOS Terminal & AI Agent Workspace","inLanguage":"en","isPartOf":{"@id":"https://aster.foo/#website"},"about":{"@id":"https://aster.foo/#software"},"mainEntity":{"@id":"https://aster.foo/en/#faq"}}]}</script>
   <!-- i18n:jsonld:end -->
 </head>
 <body>
-
   <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m10 0h6"/></symbol>
-    <symbol id="i-pane" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M9 10h12"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 13h8M8 17h5"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></symbol>
-    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2v-1a2 2 0 0 1 2-2h1a4 4 0 0 0 4-4c0-5-4-9-9-9Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 2.6 4.2 5.6 4.2 9S14.8 18.4 12 21c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3Z"/></symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"></path></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"></path></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20" stroke-width="2"></path></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.8 2.6 4.2 5.6 4.2 9S14.8 18.4 12 21c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3Z"></path></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
   </svg>
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <div class="wrap nav-inner">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
       <a class="brand" href="/en/">
-        <img src="/assets/aster-icon.svg" alt="" width="30" height="30">
-        <span class="brand-name">aster<span class="brand-dot">.</span></span>
+        <img src="/assets/aster-icon.svg" alt="" width="26" height="26">
+        <span class="brand-word">aster</span>
+        <span class="brand-tag mono"><span>v0.6.35</span> · APPKIT × GHOSTTY</span>
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#playground">Try it</a>
-        <a href="#workspace">Workspace</a>
-        <a href="#features">Features</a>
-        <a href="#voices">Workflow examples</a>
+
+      <nav class="topbar-nav" aria-label="Main navigation">
+        <a href="#act-1">Notch Demo</a>
+        <a href="#act-2">Pipelines</a>
+        <a href="#act-3">Workspace</a>
+        <a href="#act-4">Specs &amp; Privacy</a>
+        <a href="#act-ecosystem">OpenFabrica</a>
         <a href="/docs/en/">Docs</a>
-        <a href="https://github.com/OpenFabrica/aster">GitHub</a>
       </nav>
-      <div class="nav-tools">
+
+      <div class="topbar-right">
         <!-- i18n:menu:start -->
         <details class="lang-menu" id="lang-menu">
           <summary aria-label="Language: English"><svg aria-hidden="true"><use href="#i-globe"/></svg><span class="lang-label">English</span><svg class="chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
@@ -93,446 +90,546 @@
           </div>
         </details>
         <!-- i18n:menu:end -->
-        <a class="pill" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
-          <span>Download Aster</span>
-          <svg><use href="#i-download"/></svg>
+        <a class="btn btn-outline-dark btn-nav topbar-x" href="https://x.com/daveylan2" target="_blank" rel="noopener" aria-label="Follow @daveylan2 on X">
+          <svg class="icon" style="width:14px;height:14px;"><use href="#i-x"></use></svg>
+          <span class="mono topbar-x-label">@daveylan2</span>
+        </a>
+        <a class="btn btn-outline-dark btn-nav topbar-github" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">
+          <svg class="icon" style="width:15px;height:15px;"><use href="#i-github"></use></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="btn btn-vermilion btn-nav" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
+          <svg class="icon" style="width:15px;height:15px;"><use href="#i-download"></use></svg>
+          <span>Download for Mac</span>
         </a>
         <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>
+
     <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile navigation">
-      <a href="#playground">Try it</a>
-      <a href="#workspace">Workspace</a>
-      <a href="#features">Features</a>
-      <a href="#voices">Workflow examples</a>
+      <a href="#act-1">Notch Demo</a>
+      <a href="#act-2">Pipelines</a>
+      <a href="#act-3">Workspace</a>
+      <a href="#act-4">Specs &amp; Privacy</a>
+      <a href="#act-ecosystem">OpenFabrica</a>
       <a href="/docs/en/">Docs</a>
-      <a href="https://github.com/OpenFabrica/aster">GitHub</a>
+      <a href="https://x.com/daveylan2" target="_blank" rel="noopener">X (@daveylan2)</a>
+      <a href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
   <main id="main">
-
-    <section class="hero wrap" id="playground">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot"></span>Native on macOS 14+ · AppKit · Ghostty core</p>
-        <h1 id="hero-title">Turn ideas<br>into the <span class="hero-word">next step<svg class="hero-underline" viewBox="0 0 300 18" aria-hidden="true"><path d="M3 11Q125-4 293 6"/><path d="M32 17Q174 5 263 13"/></svg></span><span class="type-caret" aria-hidden="true">_</span></h1>
-        <p class="hero-lede">Aster is an open-source, native macOS terminal workspace. Terminals, file previews, AI agent sessions and on-device completion share one window, so your train of thought keeps moving.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
-            <span>Download for Mac</span>
-            <svg><use href="#i-download"/></svg>
-          </a>
-          <a class="quiet-link" href="https://github.com/OpenFabrica/aster">
-            <svg><use href="#i-github"/></svg>
-            <span>GitHub</span>
-            <span class="gh-stars mono" id="gh-stars" aria-label="GitHub stars">★</span>
-          </a>
-        </div>
-        <p class="hero-meta mono"><span class="v">v0.6.35</span><i></i><span>macOS 14+ · Apple silicon</span><i></i><span>Free · MIT licensed</span><i></i><span>Signed &amp; notarized</span></p>
-        <div class="hero-footer">
-          <svg class="spin-slow"><use href="#i-star"/></svg>
-          <span>Less switching, <em class="serif">more flow.</em></span>
-        </div>
-      </div>
-
-      <div class="hero-stage">
-        <div class="stage-grid" aria-hidden="true"></div>
-        <svg class="stage-orbit" viewBox="0 0 400 400" aria-hidden="true">
-          <circle cx="200" cy="200" r="198" />
-          <circle class="orbit-dot" cx="200" cy="2" r="5" />
-        </svg>
-        <div class="floating-tip" aria-hidden="true"><kbd>Tab</kbd><span>Catches your next step</span><b>↙</b></div>
-
-        <div class="terminal-window" id="command-demo" data-phase="typing">
-          <div class="window-chrome">
-            <div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div>
-            <span class="mono">aster — ~/source/project/aster</span>
-            <span class="demo-label">Interactive demo</span>
-          </div>
-          <div class="window-body">
-            <aside class="demo-sidebar" aria-label="Demo workspace">
-              <span class="sidebar-heading mono">TABS</span>
-              <div class="demo-project"><svg><use href="#i-pane"/></svg><span>aster</span><i class="pulse"></i></div>
-              <div class="demo-file"><svg><use href="#i-file"/></svg><span>README.md</span></div>
-              <div class="demo-file"><svg><use href="#i-terminal"/></svg><span>docs</span></div>
-              <div class="demo-file"><svg><use href="#i-server"/></svg><span>web-01 · ssh</span></div>
-              <div class="sidebar-bottom"><span></span>Local</div>
-            </aside>
-            <div class="command-area">
-              <div class="command-path mono">~/source/project/aster <span>on</span> <b>⎇ main</b></div>
-              <div class="terminal-intro mono"><span>Welcome back.</span><br><span class="terminal-muted">Make room for your next idea.</span></div>
-              <div class="command-line mono">
-                <span class="prompt">❯</span>
-                <input id="demo-input" type="text" readonly autocomplete="off" spellcheck="false" aria-label="Command autocomplete demo" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="completion-list">
-                <span class="input-caret" aria-hidden="true"></span>
-              </div>
-              <div id="completion-list" class="completion-menu" role="listbox" aria-label="Completion suggestions" hidden></div>
-              <div id="command-output" class="command-output mono" aria-live="off"></div>
-              <div class="terminal-bottom"><span class="connection-dot"></span><span>On-device completion · 714 command specs</span><span class="terminal-shortcut"><kbd>↑</kbd><kbd>↓</kbd> Select <kbd>Tab</kbd> Autocomplete</span></div>
-            </div>
-          </div>
-          <div class="demo-controls">
-            <div class="scenario-switch" role="group" aria-label="Demo scenarios">
-              <button type="button" data-scenario="git" aria-pressed="true">Git commands</button>
-              <button type="button" data-scenario="build" aria-pressed="false">Project scripts</button>
-            </div>
-            <div class="playback">
-              <button id="replay-demo" type="button" aria-label="Replay command demo">↻</button>
-              <button id="toggle-demo" type="button" aria-pressed="false">Pause</button>
-            </div>
-          </div>
-        </div>
-        <div class="demo-process" aria-hidden="true">
-          <span data-step="typing"><i>01</i>Type</span><b>→</b>
-          <span data-step="suggestions"><i>02</i>Autocomplete</span><b>→</b>
-          <span data-step="result"><i>03</i>Keep going</span>
-        </div>
-        <p class="demo-disclaimer">Interactive example; no real commands are run. Try clicking a suggestion, too.</p>
-      </div>
-    </section>
-
-    <div class="flow-band" aria-label="Terminals, files, agents, SSH and themes make up your workspace">
-      <div class="flow-track" aria-hidden="true">
-        <div><span>Terminal</span><svg><use href="#i-star"/></svg><span>Files</span><svg><use href="#i-star"/></svg><span>Agents</span><svg><use href="#i-star"/></svg><span>SSH</span><svg><use href="#i-star"/></svg><span>Themes</span><svg><use href="#i-star"/></svg><span>Your next idea</span><svg><use href="#i-star"/></svg></div>
-        <div><span>Terminal</span><svg><use href="#i-star"/></svg><span>Files</span><svg><use href="#i-star"/></svg><span>Agents</span><svg><use href="#i-star"/></svg><span>SSH</span><svg><use href="#i-star"/></svg><span>Themes</span><svg><use href="#i-star"/></svg><span>Your next idea</span><svg><use href="#i-star"/></svg></div>
-      </div>
-    </div>
-
-    <section class="workspace-section wrap" id="workspace">
-      <div class="section-heading" data-reveal>
-        <div>
-          <span class="section-kicker mono">01 / ALL IN YOUR SPACE</span>
-          <h2 id="workspace-title">Your work,<br><span class="soft">no longer scattered.</span></h2>
-        </div>
-        <div class="section-aside">
-          <p>Commands run, docs sit alongside. Every piece of context has its place.</p>
-          <div class="shot-switch" role="group" aria-label="Actual screenshots">
-            <button type="button" data-shot="workspace" aria-pressed="true">Side by side</button>
-            <button type="button" data-shot="terminal" aria-pressed="false">Terminal focus</button>
-          </div>
-        </div>
-      </div>
-      <div class="screenshot-stage" data-reveal>
-        <div class="stage-caption"><span><i></i>Actual Aster window</span><span class="mono">APPKIT × GHOSTTY</span></div>
-        <button class="screenshot-button" id="open-shot" type="button" aria-label="Enlarge the actual product screenshot">
-          <img id="real-shot" src="/assets/shots/workspace.png" width="2360" height="1520" alt="Actual Aster window: tab bar on the left, terminal in the middle, Markdown preview on the right" loading="lazy" decoding="async">
-          <span class="expand-shot"><svg><use href="#i-expand"/></svg>Enlarge</span>
-        </button>
-        <div class="screenshot-foot"><span id="shot-caption">Terminal and Markdown docs in one native window.</span><span class="mono" id="shot-number">01 / 02</span></div>
-      </div>
-      <div class="native-note" data-reveal>
-        <span>Feels like a Mac app.</span>
-        <span class="mono">Native AppKit <i></i> Ghostty core <i></i> Sparkle auto-updates <i></i> No usage data collected</span>
-      </div>
-    </section>
-
-    <section class="feature-section wrap" id="features">
-      <div class="section-heading" data-reveal>
-        <div>
-          <span class="section-kicker mono">02 / LITTLE THINGS, BIG FLOW</span>
-          <h2>Ease, hidden in every detail.</h2>
-        </div>
-        <a class="quiet-link" href="/docs/en/"><span>Explore all features</span><svg><use href="#i-arrow"/></svg></a>
-      </div>
-
-      <div class="feature-grid">
-        <article class="feature-card feature-completion" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">LESS TYPING. MORE DOING.</span><svg><use href="#i-terminal"/></svg></div>
-          <h3>Fewer keystrokes,<br>no break in your train of thought.</h3>
-          <p>714 Fig command specs, file and alias candidates, privacy-aware learning. Completion happens entirely on your Mac, never through a server.</p>
-          <div class="key-scene" aria-hidden="true">
-            <div class="key-line"></div>
-            <span class="key-cap small-key">⌘</span>
-            <span class="key-cap tab-key">Tab <span>⇥</span></span>
-            <span class="key-cap small-key enter-key">↵</span>
-          </div>
-          <a href="#playground" class="card-link"><span>Try autocomplete</span><svg><use href="#i-arrow"/></svg></a>
-        </article>
-
-        <article class="feature-card feature-agent" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">EVERY AGENT, IN SIGHT.</span><svg><use href="#i-star"/></svg></div>
-          <h3>Who's busy?<br>You'll know at a glance.</h3>
-          <p>Claude Code and Codex sessions get titles and run states automatically, so the tab bar shows who's thinking; transcripts replay right in the File Pane.</p>
-          <div class="agent-scene" aria-label="Illustrative agent status">
-            <div><span class="agent-glyph serif">C</span><span class="agent-name">Claude Code<small>Tidying project docs</small></span><span class="agent-status"><svg class="ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>Running</span></div>
-            <div><span class="agent-glyph second">⌘</span><span class="agent-name">Codex<small>Reviewing UI changes</small></span><span class="agent-ready"><svg><use href="#i-check"/></svg>Done</span></div>
-          </div>
-          <span class="scene-note">Illustrative status</span>
-        </article>
-
-        <article class="feature-card feature-files" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">RIGHT WHERE YOU NEED IT.</span><svg><use href="#i-file"/></svg></div>
-          <h3>Open files<br>without breaking your stride.</h3>
-          <p>Source, Markdown, images, PDF, diff and hex all open in one File Pane; split recursively in any direction and mix terminals with previews.</p>
-          <div class="file-stack" aria-hidden="true">
-            <div class="file-back"><span class="mono">README.md</span><i></i><i></i><i></i></div>
-            <div class="file-front"><span class="mono"># next idea</span><strong>Pick up from here.</strong><div class="file-tags mono"><span>Markdown</span><span>Code</span><span>PDF</span></div></div>
-          </div>
-        </article>
-
-        <article class="feature-card feature-themes" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">24 THEMES, LIVE.</span><svg><use href="#i-palette"/></svg></div>
-          <h3>24 themes,<br>applied the moment you pick.</h3>
-          <p>Live terminal preview, no restart; light and dark appearances are set separately.</p>
-          <div class="theme-term mono" id="theme-demo" aria-label="Theme previews">
-            <div class="tt-ctx"><span class="tt-dir">aster</span><span class="tt-dim"> on </span><span class="tt-green">⎇ main</span></div>
-            <div><span class="tt-accent">❯</span> git status -sb</div>
-            <div class="tt-blue">## main...origin/main</div>
-            <div><span class="tt-yellow"> M</span> Sources/App.swift</div>
-            <div><span class="tt-red">??</span> docs/notes.md</div>
-            <div><span class="tt-green"> A</span> site/index.html</div>
-            <div><span class="tt-accent">❯</span><span class="tt-cursor"></span></div>
-          </div>
-          <div class="theme-chips" id="theme-chips" role="tablist" aria-label="Theme previews"></div>
-        </article>
-
-        <article class="feature-card feature-remote" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">REMOTE, LIKE LOCAL.</span><svg><use href="#i-server"/></svg></div>
-          <h3>Remote development machines<br>that feel local.</h3>
-          <p>Terminals and layouts on Linux servers or OrbStack VMs run in a background service on the remote host and keep going after you quit Aster. After an SSH login, the right panel switches to server files and monitoring, reusing the authenticated connection.</p>
-          <svg class="remote-scene" viewBox="0 0 320 150" aria-hidden="true">
-            <rect class="node" x="6" y="40" width="100" height="64" rx="12"/>
-            <text x="56" y="68" text-anchor="middle">Mac</text>
-            <text class="sub" x="56" y="88" text-anchor="middle">Aster</text>
-            <rect class="node" x="214" y="40" width="100" height="64" rx="12"/>
-            <text x="264" y="68" text-anchor="middle">web-01</text>
-            <text class="sub" x="264" y="88" text-anchor="middle">Linux · always on</text>
-            <path class="link" d="M106 72 C 150 72, 170 72, 214 72"/>
-            <path class="packet" d="M106 72 C 150 72, 170 72, 214 72"/>
-            <text class="lbl" x="160" y="58" text-anchor="middle">aster-ssh</text>
-            <text class="lbl" x="160" y="96" text-anchor="middle">files · stats · agents</text>
-            <g class="live"><circle cx="300" cy="50" r="4"/></g>
-          </svg>
-        </article>
-
-        <article class="feature-card feature-trust" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">QUIET BY DESIGN.</span><svg><use href="#i-shield"/></svg></div>
-          <h3>Quiet updates,<br>no usage data collected.</h3>
-          <p>Sparkle 2 checks in the background, and every update must pass both EdDSA signature and notarization checks. No usage data is collected, and networked features such as crash reporting are off by default.</p>
-          <ul class="trust-list">
-            <li><svg><use href="#i-check"/></svg><span>Developer ID signed + notarized</span></li>
-            <li><svg><use href="#i-check"/></svg><span>Six interface languages, following the system or set by hand</span></li>
-            <li><svg><use href="#i-check"/></svg><span>.asterrecipe exports the whole workspace, restored on launch</span></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="compare wrap" id="compare">
-      <div class="section-heading" data-reveal>
-        <div>
-          <span class="section-kicker mono">03 / COMPARE</span>
-          <h2>Versus traditional terminals, the difference is the whole workspace.</h2>
-        </div>
-        <p class="section-aside">It isn't about speed. It's about what you no longer have to leave this window for.</p>
-      </div>
-      <div class="compare-table" data-reveal>
-        <div class="compare-row head">
-          <div class="cell dim-col"></div>
-          <div class="cell">Traditional terminal</div>
-          <div class="cell aster-col">Aster</div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">View files</div>
-          <div class="cell trad"><span class="cell-tag mono">Traditional terminal</span>cat / less, or switch to an editor and Finder</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>File Pane previews source, Markdown, images, PDF, diff and hex in the same window</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">Run agents</div>
-          <div class="cell trad"><span class="cell-tag mono">Traditional terminal</span>Output scrolls away; you have to keep watching to know which session is working</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>Claude Code and Codex sessions are named automatically, run state shows in the tab bar, transcripts can be replayed</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">Autocomplete</div>
-          <div class="cell trad"><span class="cell-tag mono">Traditional terminal</span>Assemble your own fzf and zsh-autosuggestions plugin stack</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>714 command specs plus file/alias candidates built in, private on-device learning</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">Restore state</div>
-          <div class="cell trad"><span class="cell-tag mono">Traditional terminal</span>Layouts and sessions mostly vanish with the window, or depend on hand-written scripts</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>.asterrecipe exports the whole workspace to one file, restored on launch</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">Remote</div>
-          <div class="cell trad"><span class="cell-tag mono">Traditional terminal</span>ssh gives you a single shell; files and monitoring need other tools</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>Remote terminals and layouts live in a background service; the right panel shows server files and load directly</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">Foundations</div>
-          <div class="cell trad"><span class="cell-tag mono">Traditional terminal</span>Quite a few are built on Electron or cross-platform frameworks</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>Pure native AppKit plus the Ghostty terminal core; no usage data collected</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="voices-section" id="voices">
+    <section class="act-hero" id="act-1">
       <div class="wrap">
-        <div class="section-heading" data-reveal>
+        <div class="hero-ledger-top mono">
+          <span><strong>NATIVE MACOS INSTRUMENT</strong> · <span>Pure AppKit · Metal Ghostty · Zero Electron</span></span>
+          <span>macOS 14+ · <span>Apple Silicon</span> · <span>MIT Open Source</span></span>
+        </div>
+
+        <div class="hero-asymmetric">
+          <h1 class="hero-h1" id="hero-title">One Mac.<br>Every <span class="vermilion">AI terminal</span>, under control.</h1>
+
+          <div class="hero-side">
+            <p>Glance at your MacBook Notch to track every Claude Code and Codex session across Aster, iTerm2, VS Code, and Ghostty—plus weekly quotas. Inside the window, orchestrate multi-agent pipelines, split files beside shells, and keep remote dev workspaces alive.</p>
+            <div class="hero-actions">
+              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
+                <svg class="icon"><use href="#i-download"></use></svg>
+                <span>Download Aster</span>
+                <span class="mono">v0.6.35</span>
+              </a>
+              <a class="btn btn-outline-dark btn-lg" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">
+                <span>Source on GitHub</span>
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+            <div class="hero-spec-line mono">
+              <span>65 MB native DMG</span>
+              <span>·</span>
+              <span>Apple notarized &amp; EdDSA signed</span>
+              <span>·</span>
+              <span>Zero telemetry · No account needed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cinema-wrap">
+          <div class="cinema-toolbar">
+            <div class="chapter-rail" role="group" aria-label="Jump to recording chapters">
+              <button class="chapter-btn" type="button" data-seek="0" aria-pressed="true">
+                <span class="num">01</span><span>Cross-terminal Notch radar</span>
+              </button>
+              <button class="chapter-btn" type="button" data-seek="6" aria-pressed="false">
+                <span class="num">02</span><span>Weekly quota &amp; daily spend</span>
+              </button>
+              <button class="chapter-btn" type="button" data-seek="12" aria-pressed="false">
+                <span class="num">03</span><span>System sensors &amp; dev tools</span>
+              </button>
+              <button class="chapter-btn" type="button" data-seek="17.5" aria-pressed="false">
+                <span class="num">04</span><span>⌃⌘L Lock (AI keeps running)</span>
+              </button>
+            </div>
+
+            <div class="cinema-controls mono">
+              <span id="cinema-time">00:00 / 00:22</span>
+              <button class="play-toggle" id="video-play-toggle" type="button">Pause</button>
+            </div>
+          </div>
+
+          <div class="macbook-bezel">
+            <div class="macbook-screen">
+              <video class="cinema-video" id="aster-cinema" src="/assets/demo.mp4" poster="/assets/demo-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Real macOS capture of Aster Dynamic Island monitoring cross-terminal agents, quotas, dev tools, and one-key lock"></video>
+            </div>
+          </div>
+
+          <div class="video-progress-track" aria-hidden="true">
+            <div class="video-progress-fill" id="video-progress-fill"></div>
+          </div>
+
+          <div class="cinema-caption-bar mono">
+            <span>● Real Aster capture · Sessions in iTerm2, VS Code &amp; Ghostty appear in the Notch with zero plugins</span>
+            <span>Works cleanly on external monitors too—centered at the top edge</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper-band" id="act-2">
+      <div class="wrap">
+        <div class="editorial-rule-head mono">
+          <span><strong class="no">NO.01</strong> / MULTI-AGENT PIPELINE &amp; BUDGETED VERIFICATION</span>
+          <span>SAMPLE REPO BENCHMARK · ASTER <span>0.6.35</span></span>
+        </div>
+
+        <div class="paper-intro-grid">
+          <h2 class="paper-h2" id="paper-title">Multiple AI agents on one feature,<br>without waiting <span class="hl">2 hours.</span></h2>
+          <p class="paper-lede">The biggest hidden cost of multi-agent workflows is every agent re-running the entire test suite after every edit. Aster dispatches planning, parallel slices, and adversarial review with targeted checks per stage—saving the full test suite for one final pass before handoff.</p>
+        </div>
+
+        <div class="swiss-metrics">
+          <div class="swiss-metric">
+            <span class="swiss-num mono"><span>8 → 1</span><small>run</small></span>
+            <span class="swiss-label">Full test runs per task</span>
+            <span class="swiss-sub">Eliminates redundant full builds and test runs across stages</span>
+          </div>
+          <div class="swiss-metric">
+            <span class="swiss-num mono"><span>157 → 60</span><small>sec</small></span>
+            <span class="swiss-label">62% faster implementation stage</span>
+            <span class="swiss-sub">Splits work into parallel slices across multiple CLI agents</span>
+          </div>
+          <div class="swiss-metric">
+            <span class="swiss-num mono"><span>382 → 245</span><small>sec</small></span>
+            <span class="swiss-label">3-agent adversarial review panel</span>
+            <span class="swiss-sub">Two independent reviewers critique in parallel; a lead reviewer synthesizes the verdict</span>
+          </div>
+        </div>
+
+        <div class="swiss-stage-grid" role="tablist" aria-label="Multi-agent pipeline stages">
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="true">
+            <span class="swiss-stage-idx mono">STAGE 01</span>
+            <h3>Plan &amp; design before coding</h3>
+            <p>The built-in UI design stage calls Antigravity (agy) for mockups first. Stages marked "Ask me" pause with a native confirmation sheet until you approve.</p>
+            <span class="swiss-stage-tag mono">Approval gate · Model picker</span>
+          </button>
+
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="false">
+            <span class="swiss-stage-idx mono">STAGE 02</span>
+            <h3>Parallel slices across agents</h3>
+            <p>Spin up parallel workers across Claude Code and Codex in one run. Clean edits write back per file; conflicts return to the coordinator to merge.</p>
+            <span class="swiss-stage-tag mono">Per-file write-back · 256 KiB brief</span>
+          </button>
+
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="false">
+            <span class="swiss-stage-idx mono">STAGE 03</span>
+            <h3>Adversarial review &amp; Worktrees</h3>
+            <p>Two reviewers inspect from separate angles while a third reconciles findings. Review Worktree tabs let you leave inline comments on any line.</p>
+            <span class="swiss-stage-tag mono">Multi-angle review · Inline notes</span>
+          </button>
+
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="false">
+            <span class="swiss-stage-idx mono">STAGE 04</span>
+            <h3>Scheduled jobs &amp; remote resume</h3>
+            <p>Schedule background prompts for any agent on a timer. Stages running on remote hosts automatically reattach and deliver results even after restarting Aster.</p>
+            <span class="swiss-stage-tag mono">Scheduled runs · Reconnect recovery</span>
+          </button>
+        </div>
+
+        <div class="paper-provider-row">
           <div>
-            <span class="section-kicker mono">04 / WORKFLOW EXAMPLES</span>
-            <h2 id="voices-title">From a task,<br>to <span class="serif-accent">one workspace.</span></h2>
+            <div class="paper-provider-title">Switch Claude Code provider per Pane without touching global env vars</div>
+            <div class="paper-provider-out mono" id="paper-provider-out">Current Pane route → Anthropic Official API</div>
           </div>
-          <div class="voices-aside">
-            <p class="voices-lede">Start with a task and combine the terminals, files, and previews you need.</p>
-            <p class="voices-note">These workflow examples describe released features. They are not user reviews or quotes from real people.</p>
+          <div class="paper-provider-pills mono" id="paper-provider-pills">
+            <button class="paper-pill" type="button" aria-pressed="true" data-route="anthropic">Anthropic</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="deepseek">DeepSeek</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="zhipu">Zhipu GLM</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="kimi">Kimi</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="minimax">MiniMax</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="bailian">Bailian</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="openrouter">OpenRouter</button>
           </div>
         </div>
-        <div class="voice-grid">
-          <figure class="voice-card voice-one" data-reveal>
-
-            <p class="workflow-example">Open a README beside the terminal and read project documentation while running commands.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">01</span><span>Terminal and docs<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="voice-card voice-two" data-reveal>
-
-            <p class="workflow-example">Run Claude Code or Codex side by side and distinguish tasks by their session titles and running status.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">02</span><span>Agent sessions<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="voice-card voice-three" data-reveal>
-
-            <p class="workflow-example">Arrange terminals, a file browser, an editor, and previews in recursive splits within one AppKit window.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">03</span><span>Mixed splits<small>Workflow examples</small></span></figcaption>
-          </figure>
-        </div>
-        <div class="voice-wall">
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">After connecting over SSH, inspect server files, processes, and listening ports in the details panel.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">04</span><span>SSH inspection<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Use a remote development machine workspace to keep processes and layouts in the server-side session service and continue after reconnecting.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">05</span><span>Remote workspaces<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Check tab status while multiple agents run, and use completion notifications to follow task progress.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">06</span><span>Completion notifications<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Use built-in command specs to complete subcommands and arguments for git, docker, and kubectl.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">07</span><span>Command completion<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Inspect completion candidates as you type a command and accept a suitable suggestion with Tab.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">08</span><span>Accept suggestions<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Save a project’s splits, directories, and files as an .asterrecipe and reopen it when needed.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">09</span><span>Reusable layouts<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Place a rendered preview beside your Markdown editor to check both source and formatting.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">10</span><span>Markdown previews<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Preview the 24 built-in themes in Settings and configure light and dark appearances separately.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">11</span><span>Theme previews<small>Workflow examples</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Distinguish tabs by color and open Quick Terminal with a shortcut for a temporary command.</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">12</span><span>Tabs and Quick Terminal<small>Workflow examples</small></span></figcaption>
-          </figure>
-        </div>
-        <p class="voices-cta">Used Aster? <a href="https://github.com/OpenFabrica/aster/issues">Tell us how it went on GitHub</a> — Reproducible issues and specific workflow feedback are welcome.</p>
       </div>
     </section>
 
-    <section class="faq wrap" id="faq">
-      <div data-reveal>
-        <span class="section-kicker mono">BEFORE YOU START</span>
-        <h2>One more thing<br>you might want to know.</h2>
-      </div>
-      <div class="faq-list" data-reveal>
-        <details>
-          <summary><span>Will Aster run on my Mac?</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster requires macOS 14 Sonoma or later. Current releases ship only the Apple silicon (arm64) build, so Intel Macs can't run it.</p>
-        </details>
-        <details>
-          <summary><span>Is Aster free?</span><i aria-hidden="true">＋</i></summary>
-          <p>Yes. Aster is open source under the MIT license; the signed, notarized DMG and all of the source code are free on GitHub, with no account required.</p>
-        </details>
-        <details>
-          <summary><span>How is Aster different from terminals like iTerm2 or Warp?</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster is a native workspace built with AppKit: a terminal on the Ghostty core shares one window with file browsers, editors and previews in recursive splits. It also shows titles and status for agent sessions such as Claude Code and Codex, offers on-device completion with 714 command specs, and keeps workspaces you can export as .asterrecipe and restore at launch.</p>
-        </details>
-        <details>
-          <summary><span>Does Aster support remote servers and SSH?</span><i aria-hidden="true">＋</i></summary>
-          <p>Yes. Save SSH hosts under “Settings ▸ Host” and open native SSH tabs directly; passwords live only in the macOS Keychain. You can also add Linux servers and similar machines as remote development machines: terminals run in a background session service on the remote host, so processes and layouts survive quitting Aster or losing the network.</p>
-        </details>
-        <details>
-          <summary><span>Does Aster upload my data?</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster does not collect usage data. Completion, learning and frequent-directory ranking all happen on your Mac, and update checks send no usage data or system information. Features that send content over the network, such as crash reports or distilling project memory with a CLI agent, are off by default and only work after you turn them on in Settings.</p>
-        </details>
-        <details>
-          <summary><span>How does Aster update?</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster has Sparkle 2 built in. By default it checks the official update feed once a day in the background, and you can check manually with “Aster ▸ Check for Updates…”. A package is installed only after it passes both EdDSA signature and macOS notarization checks. Version 0.4.1 and earlier have no updater, so download the new DMG manually once.</p>
-        </details>
+    <section class="act-studio" id="act-3">
+      <div class="wrap">
+        <div class="studio-rule-head mono">
+          <span><strong>NO.02</strong> / PURE APPKIT × GHOSTTY WORKSPACE</span>
+          <span>NO ELECTRON · NO SWIFTUI BRIDGE · METAL</span>
+        </div>
+
+        <h2 class="studio-h2" id="studio-title">Not a web wrapper.<br>Pure AppKit from splits to glass.</h2>
+
+        <div class="studio-grid">
+          <div class="pillar-list" role="tablist" aria-label="Native workspace pillars">
+            <button class="pillar-btn" type="button" role="tab" data-pillar="md" aria-selected="true">
+              <span class="idx mono">01 / TERMINAL + FILE PANE</span>
+              <strong>Recursive splits &amp; inline Markdown</strong>
+              <span>Mix Ghostty shells beside code, Markdown, PDF, diff, and hex panes in any split tree. Optionally render long Agent replies as formatted Markdown right inside the terminal with one-click copy and ⌥-scroll.</span>
+            </button>
+
+            <button class="pillar-btn" type="button" role="tab" data-pillar="theme" aria-selected="false">
+              <span class="idx mono">02 / 25+ THEMES &amp; GLASS</span>
+              <strong>25 built-in themes &amp; native glass</strong>
+              <span>Includes Acrylic Dark and native macOS sidebar vibrancy with independent light/dark themes. Import color schemes directly from iTerm2, Kitty, Alacritty, and Ghostty.</span>
+            </button>
+
+            <button class="pillar-btn" type="button" role="tab" data-pillar="remote" aria-selected="false">
+              <span class="idx mono">03 / REMOTE DEV MACHINES</span>
+              <strong>Remote dev machines &amp; native SSH (aster-ssh)</strong>
+              <span>Native Rust SSH runtime backed by a persistent remote session service—close your lid or drop Wi-Fi without losing shells or layouts. Inspect remote files and ports in the side panel, or upload via croc through bastion hosts.</span>
+            </button>
+
+            <button class="pillar-btn" type="button" role="tab" data-pillar="local" aria-selected="false">
+              <span class="idx mono">04 / LOCAL AUTOCOMPLETE</span>
+              <strong>714 command specs + history &amp; clipboard</strong>
+              <span>Ships with 714 full Fig command specs, local shell history, and privacy-aware learning—100% offline. Export any workspace layout to a single .asterrecipe file and restore on launch.</span>
+            </button>
+          </div>
+
+          <div class="studio-viewport" id="studio-viewport">
+            <div class="studio-panel" data-pillar-panel="md">
+              <div class="studio-win">
+                <div class="studio-win-bar mono">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span>~/aster · Ghostty Metal × File Pane</span>
+                  <span style="color:var(--emerald);">:4311</span>
+                </div>
+                <div class="studio-win-body">
+                  <div class="mono" style="color:var(--dark-ink-2);">$ claude "summarize session host handover"</div>
+                  <div class="md-rendered-block">
+                    <div class="md-rendered-head mono">
+                      <span style="color:var(--vermilion);">● Inline Terminal Markdown Enabled</span>
+                      <button class="md-copy-btn" type="button" id="studio-copy-md">Copy Markdown</button>
+                    </div>
+                    <strong style="font-size:14px;">Live Session Host Handover Complete</strong>
+                    <p style="margin:0;font-size:13px;color:var(--dark-ink-2);">When upgrading Aster.app in place, managed shell processes and terminal grid snapshots stay alive—reattaching cleanly with cursor and zoom state intact.</p>
+                    <div class="md-file-chip mono">✓ Sources/AsterPTY/SessionHost.swift · ⌘-click to open file</div>
+                  </div>
+                  <div class="mono" style="margin-top:auto;font-size:11.5px;color:var(--dark-ink-3);">Normal scroll moves the pane · Hold ⌥ to scroll long replies · Session image fan in top-right</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel" data-pillar-panel="theme" hidden>
+              <div class="theme-picker-row mono" id="studio-theme-row" role="tablist" aria-label="Switch live window theme preview"></div>
+              <div class="studio-win" id="studio-theme-win">
+                <div class="studio-win-bar mono" id="studio-theme-bar">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span id="studio-theme-title">Acrylic Dark</span>
+                  <span>⌘,</span>
+                </div>
+                <div class="studio-win-body mono">
+                  <div style="opacity:.65;">~/source/openfabrica/aster <span id="studio-th-branch">⎇ master</span></div>
+                  <div><span id="studio-th-prompt">❯</span> swift build --configuration release</div>
+                  <div id="studio-th-ok">Build complete! (1.84s)</div>
+                  <div id="studio-th-mod"> M Sources/Aster/ThemePreviewView.swift</div>
+                  <div style="margin-top:auto;opacity:.72;font-size:11.5px;">Supports safe .astertheme imports plus iTerm2, Kitty, Alacritty, and Ghostty color files</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel" data-pillar-panel="remote" hidden>
+              <div class="studio-win">
+                <div class="studio-win-bar mono">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span>ubuntu@prod-eu-01 · aster-ssh</span>
+                  <span style="color:var(--emerald);">LIVE</span>
+                </div>
+                <div class="studio-win-body mono">
+                  <div style="color:var(--emerald);">● Remote session daemon active · Auto-reattaches across sleep or network drops</div>
+                  <div class="remote-cards-grid">
+                    <div class="remote-mini-card">
+                      <span style="font-size:11px;color:var(--dark-ink-3);">Remote Shell</span>
+                      <span>$ systemctl status api</span>
+                      <span style="color:var(--emerald);">active (running) · 18d</span>
+                      <span style="color:var(--dark-ink-2);">$ croc send dist.tar.zst</span>
+                    </div>
+                    <div class="remote-mini-card">
+                      <span style="font-size:11px;color:var(--dark-ink-3);">Server Details Panel</span>
+                      <span>CPU 14% · RAM 6.4/32 GB</span>
+                      <span>:443 · :8080 · :5432</span>
+                      <span style="color:var(--vermilion);">MCP host_upload via bastion</span>
+                    </div>
+                  </div>
+                  <div style="margin-top:auto;font-size:11.5px;color:var(--dark-ink-3);">Passwords and keys stay strictly in macOS Keychain—never written in plaintext</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel" data-pillar-panel="local" hidden>
+              <div class="studio-win">
+                <div class="studio-win-bar mono">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span>zsh · 714 Fig Specs + History</span>
+                  <span>100% LOCAL</span>
+                </div>
+                <div class="studio-win-body mono">
+                  <div><span style="color:var(--vermilion);">❯</span> <span id="studio-ac-cmd">kubectl rollout </span></div>
+                  <div class="ac-list" id="studio-ac-list">
+                    <button class="ac-btn" type="button" aria-selected="true" data-fill="kubectl rollout status deploy/api -n prod">
+                      <span>status deploy/api -n prod</span><span style="opacity:.7;">Fig spec</span>
+                    </button>
+                    <button class="ac-btn" type="button" aria-selected="false" data-fill="kubectl rollout restart deploy/api -n prod">
+                      <span>restart deploy/api -n prod</span><span style="opacity:.6;">Local history</span>
+                    </button>
+                    <button class="ac-btn" type="button" aria-selected="false" data-fill="kubectl rollout undo deploy/api">
+                      <span>undo deploy/api</span><span style="opacity:.6;">Fig spec</span>
+                    </button>
+                  </div>
+                  <div style="margin-top:auto;font-size:11.5px;color:var(--dark-ink-3);">Clipboard suggestions at empty prompts paste without executing on Enter—preventing accidental runs</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="closing wrap" data-reveal>
-      <div class="closing-top">
-        <span class="mono">READY FOR YOUR NEXT IDEA?</span>
-        <img src="/assets/aster-icon.svg" alt="" width="40" height="40">
-      </div>
-      <div class="closing-main">
-        <h2 id="closing-title">Your next idea<br><span>starts here.</span><b aria-hidden="true">_</b></h2>
-        <div>
-          <a class="button button-light" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg"><span>Download Aster</span><svg><use href="#i-download"/></svg></a>
-          <p class="mono"><span>v0.6.35</span> · <span>macOS 14+ · Apple silicon · Free &amp; open source</span></p>
+    <section class="act-specs" id="act-4">
+      <div class="wrap">
+        <div class="studio-rule-head mono">
+          <span><strong>NO.03</strong> / TECHNICAL SPECIFICATIONS &amp; PRIVACY BOUNDARIES</span>
+          <span>TRANSPARENT · RESTRAINED · AUDITABLE</span>
+        </div>
+
+        <div class="spec-ledger">
+          <div class="spec-row">
+            <div class="spec-cat mono">PRIVACY &amp; LOCK<span>Privacy &amp; Security</span></div>
+            <div class="spec-items">
+              <div class="spec-item">
+                <strong>Reads status only—never prompts</strong>
+                <p>The Notch tracks activity state only (started, working, waiting for reply, done). It never stores your prompts or replies and never reads model account credentials.</p>
+              </div>
+              <div class="spec-item">
+                <strong>Zero telemetry, opt-in networking</strong>
+                <p>Autocomplete, history ranking, and token cost math run 100% locally. Crash reporting and CLI agent memory distillation are off by default unless you opt in.</p>
+              </div>
+              <div class="spec-item">
+                <strong>⌃⌘L locks screen while AI works</strong>
+                <p>Masks all Aster windows and blocks input, paste, and drag-and-drop while underlying shells and agents keep running. Persists across force-quit; unlocks via Touch ID.</p>
+              </div>
+              <div class="spec-item">
+                <strong>Keychain storage &amp; redacted logs</strong>
+                <p>SSH credentials live only in macOS Keychain. Pipeline audit logs automatically redact credential keys in code snippets.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div class="spec-cat mono">ARCHITECTURE<span>Architecture &amp; Updates</span></div>
+            <div class="spec-items">
+              <div class="spec-item">
+                <strong>Pure AppKit + Metal Ghostty core</strong>
+                <p>No Electron, no browser shell, no SwiftUI hosting layer. Around 65 MB packaged, built for native macOS responsiveness.</p>
+              </div>
+              <div class="spec-item">
+                <strong>MIT open source · Dual-verified updates</strong>
+                <p>Full source on GitHub. Sparkle 2 updates verify both EdDSA signatures and Apple notarization before install. Supports macOS 14+ (Apple silicon) in 6 UI languages.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-ledger" id="faq">
+          <div class="spec-cat mono">FAQ<span>Before You Start</span></div>
+          <div>
+            <details class="faq-hairline-item" open>
+              <summary><span>Can I use Aster's Notch radar while staying in iTerm2 or VS Code?</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Yes. By default, Aster's Dynamic Island detects Claude Code and Codex sessions running in iTerm2, VS Code, and Ghostty with zero plugins or config edits—click any row to jump straight to that terminal.</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>Will Aster run on my Mac, and is it free?</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Aster requires macOS 14 Sonoma or later on an Apple silicon Mac (arm64). It is free and MIT open source—download the signed, notarized DMG or full source on GitHub with no account required.</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>What if my Mac or external monitor doesn't have a physical Notch?</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Fully supported. On Macs without a Notch and on external displays, the island docks cleanly at the top center of the screen and expands on hover or click.</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>Does Aster upload my data?</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Aster collects no usage data: autocomplete, learning, and frequent directory ranking all stay local, and update checks send no telemetry or system info. Features that connect externally—such as crash reports or CLI Agent memory distillation—are disabled by default until you explicitly enable them in Settings.</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>Does Aster support remote servers and SSH?</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Yes. Save SSH hosts in Settings ▸ Hosts to open native SSH tabs with passwords stored only in macOS Keychain, or add Linux servers as remote development machines backed by a remote session service so processes and layouts survive disconnects or closing Aster.</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>How does Aster update?</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Aster ships with Sparkle 2, checking the official appcast once a day in the background or on demand via Aster ▸ Check for Updates…. Packages install only after passing both EdDSA signature and Apple notarization verification.</p>
+            </details>
+          </div>
         </div>
       </div>
-      <div class="closing-line serif" aria-hidden="true"><span class="mono">❯</span><span>let's build something.</span></div>
+    </section>
+
+    <section class="act-ecosystem" id="act-ecosystem">
+      <div class="wrap">
+        <div class="studio-rule-head mono">
+          <span><strong>NO.04</strong> / MORE FROM OPENFABRICA WORKSHOP</span>
+          <span>REAL NATIVE TOOLS · OPEN SOURCE</span>
+        </div>
+
+        <div class="eco-header">
+          <div>
+            <h2 class="eco-h2">More open-source tools from OpenFabrica.</h2>
+            <p class="eco-sub">Built with the same native craft, offline-first mindset, and open file formats—from input methods to disk utilities and office apps.</p>
+          </div>
+          <a class="eco-org-link mono" href="https://openfabrica.dev" target="_blank" rel="noopener">
+            <span>Visit openfabrica.dev</span>
+            <svg class="icon" style="width:14px;height:14px;"><use href="#i-ext"></use></svg>
+          </a>
+        </div>
+
+        <div class="eco-grid">
+          <a class="eco-card" href="https://glimmerinput.app/" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">Glimmer</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Cross-platform Chinese input method written in Rust. Displays translations beside every candidate so you learn a language as you type.</p>
+            <div class="eco-meta mono"><span>Rust · macOS / Windows</span><span>glimmerinput.app</span></div>
+          </a>
+
+          <a class="eco-card" href="https://tidy.talkwork.vip/en/" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">Tidy</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Transparent open-source macOS disk cleaner that shows you every file before removing anything—no black-box deletions.</p>
+            <div class="eco-meta mono"><span>Rust · Tauri · macOS</span><span>GPL-3.0</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/piesi" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">Piesi</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Modern native macOS archiver powered by a Rust core—lightweight, fast, and clean.</p>
+            <div class="eco-meta mono"><span>Rust · Native macOS</span><span>GitHub</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/mailfabrica" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">MailFabrica</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Fast three-pane desktop email client with multi-account IMAP/SMTP, AI assistant, CLI, and MCP support.</p>
+            <div class="eco-meta mono"><span>Go · Wails · MCP</span><span>Apache-2.0</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/wordfabrica" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">WordFabrica</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Pure Rust open-source word processor with the Word workflow you know—reads and writes .docx on desktop and the web.</p>
+            <div class="eco-meta mono"><span>Pure Rust · .docx</span><span>MIT / Apache-2.0</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/gridfabrica" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">GridFabrica</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Pure Rust open-source spreadsheet app with a familiar Excel workflow across desktop and the web.</p>
+            <div class="eco-meta mono"><span>Pure Rust · Spreadsheets</span><span>MIT / Apache-2.0</span></div>
+          </a>
+        </div>
+
+        <div class="x-follow-bar">
+          <div class="x-follow-left">
+            <div class="x-badge-box" aria-hidden="true">
+              <svg class="icon" style="width:19px;height:19px;"><use href="#i-x"></use></svg>
+            </div>
+            <div class="x-follow-copy">
+              <h3>
+                <span>Follow the maker on X for Aster updates &amp; field notes</span>
+                <span class="x-handle mono">@daveylan2</span>
+              </h3>
+              <p>Real-world multi-agent orchestration benchmarks, native macOS engineering deep dives, and OpenFabrica release updates.</p>
+              <div class="x-threads">
+                <span>Featured threads:</span>
+                <a href="https://x.com/daveylan2/status/2117572859086385355" target="_blank" rel="noopener">Glance at the Notch to track every AI agent (Chinese) ↗</a>
+                <a href="https://x.com/daveylan2/status/2125827858568454526" target="_blank" rel="noopener">My multi-agent pipeline workflow (Chinese) ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="x-follow-actions">
+            <a class="btn btn-vermilion" href="https://x.com/daveylan2" target="_blank" rel="noopener">
+              <svg class="icon" style="width:14px;height:14px;"><use href="#i-x"></use></svg>
+              <span>Follow @daveylan2</span>
+            </a>
+            <a class="btn btn-outline-dark" href="https://github.com/OpenFabrica" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-github"></use></svg>
+              <span>OpenFabrica GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="act-closing">
+      <div class="wrap">
+        <div class="closing-inner">
+          <h2 class="closing-h2" id="closing-title">Keep your focus on code.<br>Leave the rest to <span class="vermilion">Aster.</span></h2>
+
+          <div class="closing-right">
+            <p>Download the 65 MB notarized native DMG and bring every AI terminal, multi-agent pipeline, file preview, and remote host into one precision workspace.</p>
+            <div class="hero-actions">
+              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
+                <svg class="icon"><use href="#i-download"></use></svg>
+                <span>Download Aster</span>
+                <span class="mono">v0.6.35</span>
+              </a>
+              <a class="btn btn-outline-dark btn-lg" href="/docs/en/">
+                <span>Read the user guide</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer-mini mono">
+          <span>© 2026 Aster Terminal · OpenFabrica · <span>v0.6.35</span></span>
+          <div class="footer-links">
+            <a href="https://openfabrica.dev" target="_blank" rel="noopener">OpenFabrica</a>
+            <a href="https://x.com/daveylan2" target="_blank" rel="noopener">X (@daveylan2)</a>
+            <a href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">GitHub</a>
+            <a href="/docs/en/">User Guide</a>
+            <a href="/docs/en/faq">FAQ</a>
+            <a href="/docs/en/themes">Themes</a>
+            <a href="https://github.com/OpenFabrica/aster/tree/master/docs/developer" target="_blank" rel="noopener">Developer Docs (Chinese)</a>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="https://github.com/OpenFabrica/aster/blob/master/LICENSE" target="_blank" rel="noopener">MIT License</a>
+          </div>
+        </footer>
+      </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="/en/"><img src="/assets/aster-icon.svg" alt="" width="26" height="26"><span class="brand-name">aster<span class="brand-dot">.</span></span></a>
-        <p>A native macOS terminal workspace. No usage data collected; networked features are off by default.</p>
-      </div>
-      <div class="footer-cols">
-        <div class="footer-col">
-          <span class="col-head">Product</span>
-          <a href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">Download</a>
-          <a href="https://github.com/OpenFabrica/aster/releases">Changelog</a>
-          <a href="/docs/en/themes">Theme gallery</a>
-        </div>
-        <div class="footer-col">
-          <span class="col-head">Docs</span>
-          <a href="/docs/en/">User guide</a>
-          <a href="https://github.com/OpenFabrica/aster/tree/master/docs/developer">Developer docs (Chinese)</a>
-          <a href="/docs/en/faq">FAQ</a>
-          <a href="/llms.txt">llms.txt</a>
-        </div>
-        <div class="footer-col">
-          <span class="col-head">Project</span>
-          <a href="https://github.com/OpenFabrica/aster">GitHub</a>
-          <a href="https://github.com/OpenFabrica/aster/blob/master/LICENSE">MIT License</a>
-          <a href="https://github.com/OpenFabrica/aster/blob/master/THIRD-PARTY-NOTICES.md">Third-party notices</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom mono">
-      <span>© 2026 Aster Terminal</span>
-      <span>v0.6.35</span>
-    </div>
-  </footer>
-
-  <dialog id="shot-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-bar">
-      <span id="dialog-title">Actual Aster window</span>
-      <button type="button" id="close-dialog" aria-label="Close screenshot"><svg><use href="#i-close"/></svg></button>
-    </div>
-    <div class="dialog-scroll"><img id="dialog-image" src="/assets/shots/workspace.png" alt="Full Aster product screenshot"></div>
-    <p>Captured from Aster 0.6.15 · public demo content</p>
-  </dialog>
-
-  <div id="demo-announcement" class="sr-only" role="status"></div>
-  <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Pause motion</button>
-
   <!-- i18n:runtime:start -->
-  <script>window.ASTER_STRINGS = {"暂停动效":"Pause motion","播放动效":"Play motion","暂停":"Pause","播放":"Play","打开导航":"Open navigation","关闭导航":"Close navigation","已补全为 ":"Completed to ","。这是演示，没有执行命令。":". This is a demo; no command was run.","打包并签名 Aster.app":"Package and sign Aster.app","生成并校验 DMG":"Build and verify the DMG","构建原生 SSH 运行时":"Build the native SSH runtime","终端与 Markdown 文档，在同一个原生窗口里。":"Terminal and Markdown docs in one native window.","Aster 实际窗口：左侧标签栏、中间终端、右侧 Markdown 预览":"Actual Aster window: tab bar on the left, terminal in the middle, Markdown preview on the right","专注终端输出，保留目录与标签导航。":"Focus on terminal output, with directory and tab navigation alongside.","Aster 实际终端窗口，显示公开演示目录和配置文件":"Actual Aster terminal window showing a public demo directory and config file","截图暂时无法载入，请重新选择。":"The screenshot couldn't be loaded. Please select it again."};</script>
+  <script>window.ASTER_STRINGS = {"暂停":"Pause","播放":"Play","打开导航":"Open navigation","关闭导航":"Close navigation","复制 Markdown":"Copy Markdown","已复制":"Copied","实时渲染":"Live Preview","当前 Pane 包装路由 → ":"Current Pane route → ","Anthropic Official API":"Anthropic Official API","DeepSeek API (claude-run 隔离环境)":"DeepSeek API (isolated claude-run env)","智谱 GLM (claude-run 隔离环境)":"Zhipu GLM (isolated claude-run env)","Kimi (claude-run 隔离环境)":"Kimi (isolated claude-run env)","MiniMax (claude-run 隔离环境)":"MiniMax (isolated claude-run env)","阿里云百炼 (claude-run 隔离环境)":"Alibaba Cloud Bailian (isolated claude-run env)","OpenRouter / 自建 http:// 代理":"OpenRouter / custom http:// proxy"};</script>
   <!-- i18n:runtime:end -->
   <script src="/assets/i18n.js"></script>
   <script src="/assets/site.js"></script>

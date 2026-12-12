@@ -35,17 +35,21 @@ const LANGS = [
 const X_DEFAULT = "en";
 
 /** 含内联标记的标题：整段替换 innerHTML，译文在 <lang>.json 的 rich 里 */
-const RICH_IDS = ["hero-title", "workspace-title", "voices-title", "closing-title"];
+const RICH_IDS = ["hero-title", "paper-title", "studio-title", "closing-title"];
 /** 需要翻译的属性 */
 const TRANSLATED_ATTRS = ["aria-label", "alt", "title"];
 /** site.js 运行时通过 window.asterT 查询的文案；译文取自 text，注入为 window.ASTER_STRINGS */
 const RUNTIME_KEYS = [
-  "暂停动效", "播放动效", "暂停", "播放", "打开导航", "关闭导航",
-  "已补全为 ", "。这是演示，没有执行命令。",
-  "打包并签名 Aster.app", "生成并校验 DMG", "构建原生 SSH 运行时",
-  "终端与 Markdown 文档，在同一个原生窗口里。", "Aster 实际窗口：左侧标签栏、中间终端、右侧 Markdown 预览",
-  "专注终端输出，保留目录与标签导航。", "Aster 实际终端窗口，显示公开演示目录和配置文件",
-  "截图暂时无法载入，请重新选择。",
+  "暂停", "播放", "打开导航", "关闭导航",
+  "复制 Markdown", "已复制", "实时渲染",
+  "当前 Pane 包装路由 → ",
+  "Anthropic Official API",
+  "DeepSeek API (claude-run 隔离环境)",
+  "智谱 GLM (claude-run 隔离环境)",
+  "Kimi (claude-run 隔离环境)",
+  "MiniMax (claude-run 隔离环境)",
+  "阿里云百炼 (claude-run 隔离环境)",
+  "OpenRouter / 自建 http:// 代理",
 ];
 const HAN = /[\u4e00-\u9fff]/;
 
@@ -236,6 +240,13 @@ function applyMeta(html, lang, dict, missing) {
   setContent("property", "og:image:alt", meta.ogImageAlt);
   setContent("name", "twitter:title", meta.title);
   setContent("name", "twitter:description", meta.description);
+  setContent("name", "twitter:image:alt", meta.ogImageAlt);
+  // 非中文落地页在 X / OpenGraph 分享时展示英文硬件卡片
+  if (lang.code !== "zh") {
+    const enCard = `${ORIGIN}/assets/social-card-en-v2.png`;
+    setContent("property", "og:image", enCard);
+    setContent("name", "twitter:image", enCard);
+  }
   html = html.replace(/class="brand" href="\/"/g, `class="brand" href="${lang.path}"`);
   // 非中文落地页指向完整英文指南；回退语言由译文明确标注。
   html = html.replace(/href="\/docs\//g, 'href="/docs/en/');

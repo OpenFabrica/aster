@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aster — ネイティブ macOS ターミナルワークスペース</title>
-  <meta name="description" content="Aster はオープンソースのネイティブ macOS ターミナルワークスペース。Ghostty ターミナルコア、再帰分割、ファイルプレビュー、AI エージェントのセッション、ローカル補完を一つの AppKit ウィンドウに。macOS 14+（Apple シリコン）、MIT ライセンス、利用データは収集しません。">
+  <title>Aster — ネイティブ macOS ターミナル &amp; AI エージェントワークスペース</title>
+  <meta name="description" content="純粋な AppKit と Ghostty コアで作られたオープンソースの macOS ターミナルワークスペース。Mac のノッチから全ターミナルの Claude Code・Codex 進捗と残量を一目で把握し、マルチエージェントのパイプライン、再帰分割、常駐リモート開発を1つのウィンドウで完結します。macOS 14+（Apple シリコン）、MIT ライセンス、テレメトリなし。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <meta name="theme-color" content="#F8F9F5">
+  <meta name="theme-color" content="#07080A">
   <!-- i18n:head:start -->
   <link rel="canonical" href="https://aster.foo/ja/">
   <link rel="alternate" hreflang="zh-Hans" href="https://aster.foo/">
@@ -25,62 +25,59 @@
   <!-- i18n:head:end -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aster Terminal">
-  <meta property="og:title" content="Aster — ネイティブ macOS ターミナルワークスペース">
-  <meta property="og:description" content="Aster はオープンソースのネイティブ macOS ターミナルワークスペース。Ghostty ターミナルコア、再帰分割、ファイルプレビュー、AI エージェントのセッション、ローカル補完を一つの AppKit ウィンドウに。macOS 14+（Apple シリコン）、MIT ライセンス、利用データは収集しません。">
-  <meta property="og:image" content="https://aster.foo/assets/social-card.png">
+  <meta property="og:title" content="Aster — ネイティブ macOS ターミナル &amp; AI エージェントワークスペース">
+  <meta property="og:description" content="純粋な AppKit と Ghostty コアで作られたオープンソースの macOS ターミナルワークスペース。Mac のノッチから全ターミナルの Claude Code・Codex 進捗と残量を一目で把握し、マルチエージェントのパイプライン、再帰分割、常駐リモート開発を1つのウィンドウで完結します。macOS 14+（Apple シリコン）、MIT ライセンス、テレメトリなし。">
+  <meta property="og:image" content="https://aster.foo/assets/social-card-en-v2.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Aster Terminal：ターミナル、ファイル、プレビューで構成するネイティブ macOS ワークスペース">
+  <meta property="og:image:alt" content="Aster Terminal：1台の Mac で、すべての AI ターミナルを掌握。純粋な AppKit × Ghostty ワークスペース、ノッチ監視、マルチエージェントパイプライン">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aster — ネイティブ macOS ターミナルワークスペース">
-  <meta name="twitter:description" content="Aster はオープンソースのネイティブ macOS ターミナルワークスペース。Ghostty ターミナルコア、再帰分割、ファイルプレビュー、AI エージェントのセッション、ローカル補完を一つの AppKit ウィンドウに。macOS 14+（Apple シリコン）、MIT ライセンス、利用データは収集しません。">
-  <meta name="twitter:image" content="https://aster.foo/assets/social-card.png">
+  <meta name="twitter:site" content="@daveylan2">
+  <meta name="twitter:creator" content="@daveylan2">
+  <meta name="twitter:title" content="Aster — ネイティブ macOS ターミナル &amp; AI エージェントワークスペース">
+  <meta name="twitter:description" content="純粋な AppKit と Ghostty コアで作られたオープンソースの macOS ターミナルワークスペース。Mac のノッチから全ターミナルの Claude Code・Codex 進捗と残量を一目で把握し、マルチエージェントのパイプライン、再帰分割、常駐リモート開発を1つのウィンドウで完結します。macOS 14+（Apple シリコン）、MIT ライセンス、テレメトリなし。">
+  <meta name="twitter:image" content="https://aster.foo/assets/social-card-en-v2.png">
+  <meta name="twitter:image:alt" content="Aster Terminal：1台の Mac で、すべての AI ターミナルを掌握。純粋な AppKit × Ghostty ワークスペース、ノッチ監視、マルチエージェントパイプライン">
   <link rel="icon" type="image/svg+xml" href="/assets/aster-icon.svg">
-  <link rel="preload" href="/assets/fonts/newsreader-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/jetbrains-mono-roman-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/style.css">
   <!-- i18n:jsonld:start -->
-  <script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aster.foo/#organization","name":"Aster Terminal","url":"https://aster.foo/","logo":"https://aster.foo/assets/aster-icon.svg","sameAs":["https://github.com/OpenFabrica/aster"]},{"@type":"WebSite","@id":"https://aster.foo/#website","name":"Aster Terminal","alternateName":"Aster","url":"https://aster.foo/","description":"Aster の公式サイトとユーザードキュメント：macOS 14+ 向けのオープンソースのネイティブターミナルワークスペース。","inLanguage":["zh-CN","en","ja","de","fr"],"publisher":{"@id":"https://aster.foo/#organization"}},{"@type":"SoftwareApplication","@id":"https://aster.foo/#software","name":"Aster","alternateName":"Aster Terminal","description":"Aster は macOS 14+ 向けのオープンソースのネイティブターミナルワークスペースです。AppKit で作られ、ターミナルは Ghostty コアで動作します。再帰分割により、ターミナル、ファイルブラウザ、エディタ、プレビュー、エージェントセッションを一つのウィンドウに並べて使えます。","url":"https://aster.foo/","image":"https://aster.foo/assets/social-card.png","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14+","processorRequirements":"Apple silicon (arm64)","softwareVersion":"0.6.35","releaseNotes":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35","downloadUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","installUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","softwareHelp":{"@type":"CreativeWork","url":"https://aster.foo/docs/"},"codeRepository":"https://github.com/OpenFabrica/aster","license":"https://github.com/OpenFabrica/aster/blob/master/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","url":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35"},"inLanguage":["zh-CN","zh-TW","en","ja","fr","de"],"featureList":["Ghostty コアをベースにした完全な VT100/xterm ターミナル。ANSI トゥルーカラー、マウス、ハイパーリンク、vim・top・fzf などのフルスクリーン TUI に対応","複数タブと、縦・上・下の 3 種類のタブレイアウト","どの方向にも再帰的に分割でき、ターミナル、ファイルブラウザ、エディタ、プレビューを同じウィンドウに混在して配置","File Pane でソースコード、Markdown、画像、PDF、diff、hex、エージェントの transcript をプレビュー","Claude Code や Codex などのエージェントセッションに、タイトル、実行状態、完了通知が自動で付く","ローカル補完：714 の Fig コマンド仕様を内蔵し、補完も学習も Mac の中だけで完結","リモート開発マシンとネイティブ SSH タブ。パスワードは macOS のキーチェーンにだけ保存","24 種類の内蔵テーマと、ターミナルのライブプレビュー",".asterrecipe によるワークスペースの読み込み・書き出しと、起動時のセッション復元","Sparkle 2 による自動アップデート。インストール前に EdDSA 署名と macOS の公証を両方とも検証","インターフェースは簡体字中国語、繁体字中国語、英語、日本語、フランス語、ドイツ語に対応"],"author":{"@id":"https://aster.foo/#organization"},"publisher":{"@id":"https://aster.foo/#organization"},"sameAs":["https://github.com/OpenFabrica/aster"]},{"@type":"FAQPage","@id":"https://aster.foo/ja/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"手元の Mac で Aster を使えますか？","acceptedAnswer":{"@type":"Answer","text":"Aster には macOS 14 Sonoma 以降が必要です。現在配布しているインストーラは Apple シリコン（arm64）版のみで、Intel プロセッサ搭載の Mac では動作しません。"}},{"@type":"Question","name":"Aster は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"無料です。Aster は MIT ライセンスのオープンソースで、署名・公証済みの DMG インストーラとすべてのソースコードを GitHub から無料で入手できます。アカウント登録は不要です。"}},{"@type":"Question","name":"Aster は iTerm2 や Warp などのターミナルと何が違いますか？","acceptedAnswer":{"@type":"Answer","text":"Aster は AppKit で作られたネイティブのワークスペースです。Ghostty コアのターミナルを、ファイルブラウザ、エディタ、プレビューと再帰分割で同じウィンドウに並べられます。さらに Claude Code や Codex などのエージェントセッションのタイトルと状態表示、714 のコマンド仕様によるローカル補完、.asterrecipe として書き出せて起動時に復元できるワークスペースを備えています。"}},{"@type":"Question","name":"Aster はリモートサーバーや SSH に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"対応しています。「設定 ▸ ホスト」に SSH ホストを保存すれば、ネイティブの SSH タブを直接開けます。パスワードは macOS のキーチェーンにだけ保存されます。Linux サーバーなどをリモート開発マシンとして追加することもでき、ターミナルはリモートのバックグラウンドセッションサービスで動くため、Aster を閉じてもネットワークが切れても、プロセスとレイアウトはそのまま残ります。"}},{"@type":"Question","name":"Aster はデータを送信しますか？","acceptedAnswer":{"@type":"Answer","text":"Aster は利用データを収集しません。補完、学習、よく使うディレクトリのランキングはすべてローカルで行われ、アップデートの確認でも利用データやシステム情報は送信しません。クラッシュレポートや、CLI エージェントでプロジェクトメモリを要約する機能など、ネットワーク経由で内容を送る機能はデフォルトでオフで、設定で手動でオンにしたときだけ動作します。"}},{"@type":"Question","name":"Aster はどうやってアップデートしますか？","acceptedAnswer":{"@type":"Answer","text":"Aster には Sparkle 2 が組み込まれており、デフォルトで 1 日 1 回バックグラウンドで公式の配信元を確認します。メニューの「Aster ▸ アップデートを確認…」から手動でも確認できます。インストーラは EdDSA 署名と macOS の公証の両方の検証を通過したときだけインストールされます。0.4.1 以前のバージョンにはアップデート機能がないため、新しい DMG を一度だけ手動でダウンロードしてください。"}}]},{"@type":"WebPage","@id":"https://aster.foo/ja/#webpage","url":"https://aster.foo/ja/","name":"Aster — ネイティブ macOS ターミナルワークスペース","inLanguage":"ja","isPartOf":{"@id":"https://aster.foo/#website"},"about":{"@id":"https://aster.foo/#software"},"mainEntity":{"@id":"https://aster.foo/ja/#faq"}}]}</script>
+  <script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aster.foo/#organization","name":"OpenFabrica","url":"https://openfabrica.dev/","logo":"https://aster.foo/assets/aster-icon.svg","sameAs":["https://github.com/OpenFabrica","https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"WebSite","@id":"https://aster.foo/#website","name":"Aster Terminal","alternateName":"Aster","url":"https://aster.foo/","description":"Aster 公式サイト・ドキュメント：macOS 14+ 向けのオープンソース・ネイティブターミナル＆AIエージェントワークスペース。","inLanguage":["zh-CN","en","ja","de","fr"],"publisher":{"@id":"https://aster.foo/#organization"}},{"@type":"SoftwareApplication","@id":"https://aster.foo/#software","name":"Aster","alternateName":"Aster Terminal","description":"純粋な AppKit と Ghostty コアで作られたオープンソースの macOS ターミナルワークスペース。ノッチからの全ターミナル AI 監視、マルチエージェントパイプライン、再帰分割、常駐リモート開発に対応します。","url":"https://aster.foo/","image":"https://aster.foo/assets/social-card-zh-v2.png","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14+","processorRequirements":"Apple silicon (arm64)","softwareVersion":"0.6.35","releaseNotes":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35","downloadUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","installUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg","softwareHelp":{"@type":"CreativeWork","url":"https://aster.foo/docs/"},"codeRepository":"https://github.com/OpenFabrica/aster","license":"https://github.com/OpenFabrica/aster/blob/master/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","url":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.35"},"inLanguage":["zh-CN","zh-TW","en","ja","fr","de"],"featureList":["Ghostty コアによる完全な VT100/xterm ターミナル（ANSI トゥルーカラー、マウス、ハイパーリンク、全画面 TUI 対応）","MacBook ノッチからの外部ターミナル横断 Claude Code・Codex 監視、週次残量、システム計測、ワンキー Touch ID ロック","マルチエージェントパイプライン、並列スライス、対抗レビュー、スケジュール実行、ペイン単位プロバイダ切替","任意の方向への再帰分割で端末・ファイル・エディタ・プレビューと端末内 Markdown 描画を同居","714 件の Fig コマンド仕様・シェル履歴・クリップボード候補による 100% ローカル補完","常駐リモート開発マシンとネイティブ SSH タブ（aster-ssh）。認証情報は macOS キーチェーンのみに保存","25 種の内蔵テーマとネイティブガラス質感。iTerm2・Kitty・Alacritty・Ghostty 配色をインポート可能",".asterrecipe によるワークスペース保存と起動時セッション復元","EdDSA 署名と Apple 公証を二重検証する Sparkle 2 自動アップデート","簡体字中国語・繁体字中国語・英語・日本語・フランス語・ドイツ語の6言語 UI に対応"],"author":{"@id":"https://aster.foo/#organization"},"publisher":{"@id":"https://aster.foo/#organization"},"sameAs":["https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"FAQPage","@id":"https://aster.foo/ja/#faq","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"iTerm2 や VS Code を使い続けながら、ノッチ監視だけ利用できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。デフォルトで iTerm2・VS Code・Ghostty 上の Claude Code と Codex セッションを自動検知します。プラグインも設定変更も不要で、項目クリックで元の端末へ戻れます。"}},{"@type":"Question","name":"自分の Mac で動きますか？有料ですか？","acceptedAnswer":{"@type":"Answer","text":"macOS 14 Sonoma 以降の Apple シリコン Mac（arm64）が必要です。MIT ライセンスで完全無料・オープンソース公開しており、署名・公証済み DMG と全ソースコードをアカウント不要で GitHub から取得できます。"}},{"@type":"Question","name":"外部ディスプレイなどノッチがない画面ではどう表示されますか？","acceptedAnswer":{"@type":"Answer","text":"ノッチ非搭載の Mac や外部ディスプレイでも完全対応。画面上部中央にすっきり収まり、ホバーやクリックで展開できます。"}},{"@type":"Question","name":"Aster はユーザーデータをアップロードしますか？","acceptedAnswer":{"@type":"Answer","text":"利用データは一切収集しません。補完・学習・ディレクトリ順位付けはすべてローカルで行われ、更新確認もテレメトリや端末情報を送信しません。クラッシュ報告や CLI Agent の記憶抽出など外部通信を伴う機能は標準でオフです。"}},{"@type":"Question","name":"リモートサーバーや SSH に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい。「設定 ▸ ホスト」に SSH ホストを保存してネイティブ SSH タブを開け、パスワードは macOS キーチェーンにのみ保管されます。Linux サーバー等をリモート開発マシンとして登録すれば、切断後もプロセスとレイアウトが保持されます。"}},{"@type":"Question","name":"アップデート方法は？","acceptedAnswer":{"@type":"Answer","text":"Sparkle 2 を内蔵し、毎日バックグラウンドで公式フィードを確認します。「Aster ▸ アップデートを確認…」から手動確認も可能で、EdDSA 署名と Apple 公証の両方を通過したパッケージのみインストールされます。"}}]},{"@type":"WebPage","@id":"https://aster.foo/ja/#webpage","url":"https://aster.foo/ja/","name":"Aster — ネイティブ macOS ターミナル & AI エージェントワークスペース","inLanguage":"ja","isPartOf":{"@id":"https://aster.foo/#website"},"about":{"@id":"https://aster.foo/#software"},"mainEntity":{"@id":"https://aster.foo/ja/#faq"}}]}</script>
   <!-- i18n:jsonld:end -->
 </head>
 <body>
-
   <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m10 0h6"/></symbol>
-    <symbol id="i-pane" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M9 10h12"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 13h8M8 17h5"/></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></symbol>
-    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2v-1a2 2 0 0 1 2-2h1a4 4 0 0 0 4-4c0-5-4-9-9-9Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 2.6 4.2 5.6 4.2 9S14.8 18.4 12 21c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3Z"/></symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"></path></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"></path></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20" stroke-width="2"></path></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.8 2.6 4.2 5.6 4.2 9S14.8 18.4 12 21c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3Z"></path></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
   </svg>
 
   <a class="skip" href="#main">本文へスキップ</a>
 
-  <header class="nav">
-    <div class="wrap nav-inner">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
       <a class="brand" href="/ja/">
-        <img src="/assets/aster-icon.svg" alt="" width="30" height="30">
-        <span class="brand-name">aster<span class="brand-dot">.</span></span>
+        <img src="/assets/aster-icon.svg" alt="" width="26" height="26">
+        <span class="brand-word">aster</span>
+        <span class="brand-tag mono"><span>v0.6.35</span> · APPKIT × GHOSTTY</span>
       </a>
-      <nav class="nav-links" aria-label="メインナビゲーション">
-        <a href="#playground">試してみる</a>
-        <a href="#workspace">ワークスペース</a>
-        <a href="#features">機能</a>
-        <a href="#voices">ワークフロー例</a>
+
+      <nav class="topbar-nav" aria-label="メインナビゲーション">
+        <a href="#act-1">ノッチ実録</a>
+        <a href="#act-2">パイプライン</a>
+        <a href="#act-3">ワークスペース</a>
+        <a href="#act-4">仕様とプライバシー</a>
+        <a href="#act-ecosystem">OpenFabrica</a>
         <a href="/docs/en/">ドキュメント（英語）</a>
-        <a href="https://github.com/OpenFabrica/aster">GitHub</a>
       </nav>
-      <div class="nav-tools">
+
+      <div class="topbar-right">
         <!-- i18n:menu:start -->
         <details class="lang-menu" id="lang-menu">
           <summary aria-label="言語: 日本語"><svg aria-hidden="true"><use href="#i-globe"/></svg><span class="lang-label">日本語</span><svg class="chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
@@ -93,446 +90,546 @@
           </div>
         </details>
         <!-- i18n:menu:end -->
-        <a class="pill" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
-          <span>Aster をダウンロード</span>
-          <svg><use href="#i-download"/></svg>
+        <a class="btn btn-outline-dark btn-nav topbar-x" href="https://x.com/daveylan2" target="_blank" rel="noopener" aria-label="作者の X @daveylan2 をフォロー">
+          <svg class="icon" style="width:14px;height:14px;"><use href="#i-x"></use></svg>
+          <span class="mono topbar-x-label">@daveylan2</span>
+        </a>
+        <a class="btn btn-outline-dark btn-nav topbar-github" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">
+          <svg class="icon" style="width:15px;height:15px;"><use href="#i-github"></use></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="btn btn-vermilion btn-nav" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
+          <svg class="icon" style="width:15px;height:15px;"><use href="#i-download"></use></svg>
+          <span>Mac 版をダウンロード</span>
         </a>
         <button class="menu-button" id="menu-button" type="button" aria-label="ナビゲーションを開く" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>
+
     <nav id="mobile-nav" class="mobile-nav" hidden aria-label="モバイルナビゲーション">
-      <a href="#playground">試してみる</a>
-      <a href="#workspace">ワークスペース</a>
-      <a href="#features">機能</a>
-      <a href="#voices">ワークフロー例</a>
+      <a href="#act-1">ノッチ実録</a>
+      <a href="#act-2">パイプライン</a>
+      <a href="#act-3">ワークスペース</a>
+      <a href="#act-4">仕様とプライバシー</a>
+      <a href="#act-ecosystem">OpenFabrica</a>
       <a href="/docs/en/">ドキュメント（英語）</a>
-      <a href="https://github.com/OpenFabrica/aster">GitHub</a>
+      <a href="https://x.com/daveylan2" target="_blank" rel="noopener">X (@daveylan2)</a>
+      <a href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
   <main id="main">
-
-    <section class="hero wrap" id="playground">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot"></span>ネイティブ macOS 14+ · AppKit · Ghostty コア</p>
-        <h1 id="hero-title">アイデアを、<br><span class="hero-word">次の一手<svg class="hero-underline" viewBox="0 0 300 18" aria-hidden="true"><path d="M3 11Q125-4 293 6"/><path d="M32 17Q174 5 263 13"/></svg></span>へ<span class="type-caret" aria-hidden="true">_</span></h1>
-        <p class="hero-lede">Aster はオープンソースのネイティブ macOS ターミナルワークスペースです。ターミナル、ファイルプレビュー、AI エージェントのセッション、ローカル補完を一つのウィンドウにまとめ、考えを止めずに前へ進めます。</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
-            <span>Mac 版をダウンロード</span>
-            <svg><use href="#i-download"/></svg>
-          </a>
-          <a class="quiet-link" href="https://github.com/OpenFabrica/aster">
-            <svg><use href="#i-github"/></svg>
-            <span>GitHub</span>
-            <span class="gh-stars mono" id="gh-stars" aria-label="GitHub stars">★</span>
-          </a>
-        </div>
-        <p class="hero-meta mono"><span class="v">v0.6.35</span><i></i><span>macOS 14+ · Apple シリコン</span><i></i><span>無料 · MIT オープンソース</span><i></i><span>署名・公証済み</span></p>
-        <div class="hero-footer">
-          <svg class="spin-slow"><use href="#i-star"/></svg>
-          <span>切り替えは少なく、<em class="serif">もっと flow を.</em></span>
-        </div>
-      </div>
-
-      <div class="hero-stage">
-        <div class="stage-grid" aria-hidden="true"></div>
-        <svg class="stage-orbit" viewBox="0 0 400 400" aria-hidden="true">
-          <circle cx="200" cy="200" r="198" />
-          <circle class="orbit-dot" cx="200" cy="2" r="5" />
-        </svg>
-        <div class="floating-tip" aria-hidden="true"><kbd>Tab</kbd><span>次の一手を受け止める</span><b>↙</b></div>
-
-        <div class="terminal-window" id="command-demo" data-phase="typing">
-          <div class="window-chrome">
-            <div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div>
-            <span class="mono">aster — ~/source/project/aster</span>
-            <span class="demo-label">インタラクティブデモ</span>
-          </div>
-          <div class="window-body">
-            <aside class="demo-sidebar" aria-label="デモのワークスペース">
-              <span class="sidebar-heading mono">TABS</span>
-              <div class="demo-project"><svg><use href="#i-pane"/></svg><span>aster</span><i class="pulse"></i></div>
-              <div class="demo-file"><svg><use href="#i-file"/></svg><span>README.md</span></div>
-              <div class="demo-file"><svg><use href="#i-terminal"/></svg><span>docs</span></div>
-              <div class="demo-file"><svg><use href="#i-server"/></svg><span>web-01 · ssh</span></div>
-              <div class="sidebar-bottom"><span></span>Local</div>
-            </aside>
-            <div class="command-area">
-              <div class="command-path mono">~/source/project/aster <span>on</span> <b>⎇ main</b></div>
-              <div class="terminal-intro mono"><span>Welcome back.</span><br><span class="terminal-muted">Make room for your next idea.</span></div>
-              <div class="command-line mono">
-                <span class="prompt">❯</span>
-                <input id="demo-input" type="text" readonly autocomplete="off" spellcheck="false" aria-label="コマンド自動補完のデモ" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="completion-list">
-                <span class="input-caret" aria-hidden="true"></span>
-              </div>
-              <div id="completion-list" class="completion-menu" role="listbox" aria-label="コマンド補完の候補" hidden></div>
-              <div id="command-output" class="command-output mono" aria-live="off"></div>
-              <div class="terminal-bottom"><span class="connection-dot"></span><span>ローカル補完 · 714 のコマンド仕様</span><span class="terminal-shortcut"><kbd>↑</kbd><kbd>↓</kbd> 選択 <kbd>Tab</kbd> 補完</span></div>
-            </div>
-          </div>
-          <div class="demo-controls">
-            <div class="scenario-switch" role="group" aria-label="デモのシナリオ">
-              <button type="button" data-scenario="git" aria-pressed="true">Git コマンド</button>
-              <button type="button" data-scenario="build" aria-pressed="false">プロジェクトスクリプト</button>
-            </div>
-            <div class="playback">
-              <button id="replay-demo" type="button" aria-label="コマンドのデモをもう一度再生">↻</button>
-              <button id="toggle-demo" type="button" aria-pressed="false">一時停止</button>
-            </div>
-          </div>
-        </div>
-        <div class="demo-process" aria-hidden="true">
-          <span data-step="typing"><i>01</i>入力</span><b>→</b>
-          <span data-step="suggestions"><i>02</i>自動補完</span><b>→</b>
-          <span data-step="result"><i>03</i>その先へ</span>
-        </div>
-        <p class="demo-disclaimer">操作できるデモです。実際のコマンドは実行されません。候補をクリックして試すこともできます。</p>
-      </div>
-    </section>
-
-    <div class="flow-band" aria-label="ターミナル、ファイル、エージェント、SSH、テーマでワークスペースを組み立てられます">
-      <div class="flow-track" aria-hidden="true">
-        <div><span>Terminal</span><svg><use href="#i-star"/></svg><span>Files</span><svg><use href="#i-star"/></svg><span>Agents</span><svg><use href="#i-star"/></svg><span>SSH</span><svg><use href="#i-star"/></svg><span>Themes</span><svg><use href="#i-star"/></svg><span>Your next idea</span><svg><use href="#i-star"/></svg></div>
-        <div><span>Terminal</span><svg><use href="#i-star"/></svg><span>Files</span><svg><use href="#i-star"/></svg><span>Agents</span><svg><use href="#i-star"/></svg><span>SSH</span><svg><use href="#i-star"/></svg><span>Themes</span><svg><use href="#i-star"/></svg><span>Your next idea</span><svg><use href="#i-star"/></svg></div>
-      </div>
-    </div>
-
-    <section class="workspace-section wrap" id="workspace">
-      <div class="section-heading" data-reveal>
-        <div>
-          <span class="section-kicker mono">01 / ALL IN YOUR SPACE</span>
-          <h2 id="workspace-title">仕事を、<br><span class="soft">散らかさない。</span></h2>
-        </div>
-        <div class="section-aside">
-          <p>コマンドが走り、ドキュメントはすぐ隣に。どのコンテキストにも、ちょうどいい居場所があります。</p>
-          <div class="shot-switch" role="group" aria-label="実際のスクリーンショット">
-            <button type="button" data-shot="workspace" aria-pressed="true">並べて作業</button>
-            <button type="button" data-shot="terminal" aria-pressed="false">ターミナルに集中</button>
-          </div>
-        </div>
-      </div>
-      <div class="screenshot-stage" data-reveal>
-        <div class="stage-caption"><span><i></i>Aster の実際のウィンドウ</span><span class="mono">APPKIT × GHOSTTY</span></div>
-        <button class="screenshot-button" id="open-shot" type="button" aria-label="実際の製品スクリーンショットを拡大">
-          <img id="real-shot" src="/assets/shots/workspace.png" width="2360" height="1520" alt="Aster の実際のウィンドウ：左にタブバー、中央にターミナル、右に Markdown プレビュー" loading="lazy" decoding="async">
-          <span class="expand-shot"><svg><use href="#i-expand"/></svg>拡大して見る</span>
-        </button>
-        <div class="screenshot-foot"><span id="shot-caption">ターミナルと Markdown ドキュメントを、一つのネイティブウィンドウで。</span><span class="mono" id="shot-number">01 / 02</span></div>
-      </div>
-      <div class="native-note" data-reveal>
-        <span>いつもの Mac の手ざわり。</span>
-        <span class="mono">ネイティブ AppKit <i></i> Ghostty コア <i></i> Sparkle 自動アップデート <i></i> 利用データを収集しない</span>
-      </div>
-    </section>
-
-    <section class="feature-section wrap" id="features">
-      <div class="section-heading" data-reveal>
-        <div>
-          <span class="section-kicker mono">02 / LITTLE THINGS, BIG FLOW</span>
-          <h2>使いやすさは、細部に宿る。</h2>
-        </div>
-        <a class="quiet-link" href="/docs/en/"><span>全機能を見る（英語）</span><svg><use href="#i-arrow"/></svg></a>
-      </div>
-
-      <div class="feature-grid">
-        <article class="feature-card feature-completion" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">LESS TYPING. MORE DOING.</span><svg><use href="#i-terminal"/></svg></div>
-          <h3>打つのは少なく、<br>考えは止めずに。</h3>
-          <p>714 の Fig コマンド仕様、ファイルとエイリアスの候補、プライバシーに配慮した学習。補完はすべてローカルで完結し、サーバーを経由しません。</p>
-          <div class="key-scene" aria-hidden="true">
-            <div class="key-line"></div>
-            <span class="key-cap small-key">⌘</span>
-            <span class="key-cap tab-key">Tab <span>⇥</span></span>
-            <span class="key-cap small-key enter-key">↵</span>
-          </div>
-          <a href="#playground" class="card-link"><span>自動補完を試す</span><svg><use href="#i-arrow"/></svg></a>
-        </article>
-
-        <article class="feature-card feature-agent" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">EVERY AGENT, IN SIGHT.</span><svg><use href="#i-star"/></svg></div>
-          <h3>誰が作業中か、<br>ひと目でわかる。</h3>
-          <p>Claude Code や Codex のセッションには自動でタイトルと実行状態が付き、どれが考え中かはタブバーでひと目でわかります。transcript は File Pane でそのまま見返せます。</p>
-          <div class="agent-scene" aria-label="エージェント状態のイメージ">
-            <div><span class="agent-glyph serif">C</span><span class="agent-name">Claude Code<small>プロジェクト文書を整理中</small></span><span class="agent-status"><svg class="ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>実行中</span></div>
-            <div><span class="agent-glyph second">⌘</span><span class="agent-name">Codex<small>UI の変更を確認</small></span><span class="agent-ready"><svg><use href="#i-check"/></svg>完了</span></div>
-          </div>
-          <span class="scene-note">状態のイメージ</span>
-        </article>
-
-        <article class="feature-card feature-files" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">RIGHT WHERE YOU NEED IT.</span><svg><use href="#i-file"/></svg></div>
-          <h3>ファイルを開いても、<br>手は止まらない。</h3>
-          <p>ソース、Markdown、画像、PDF、diff、hex を一つの File Pane で。どの方向にも再帰的に分割でき、ターミナルとプレビューを並べられます。</p>
-          <div class="file-stack" aria-hidden="true">
-            <div class="file-back"><span class="mono">README.md</span><i></i><i></i><i></i></div>
-            <div class="file-front"><span class="mono"># next idea</span><strong>ここから、続きを。</strong><div class="file-tags mono"><span>Markdown</span><span>Code</span><span>PDF</span></div></div>
-          </div>
-        </article>
-
-        <article class="feature-card feature-themes" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">24 THEMES, LIVE.</span><svg><use href="#i-palette"/></svg></div>
-          <h3>24 のテーマ、<br>選べばすぐ反映。</h3>
-          <p>ターミナルのライブプレビュー付きで、再起動は不要。ライトとダークは別々に指定できます。</p>
-          <div class="theme-term mono" id="theme-demo" aria-label="テーマのプレビュー">
-            <div class="tt-ctx"><span class="tt-dir">aster</span><span class="tt-dim"> on </span><span class="tt-green">⎇ main</span></div>
-            <div><span class="tt-accent">❯</span> git status -sb</div>
-            <div class="tt-blue">## main...origin/main</div>
-            <div><span class="tt-yellow"> M</span> Sources/App.swift</div>
-            <div><span class="tt-red">??</span> docs/notes.md</div>
-            <div><span class="tt-green"> A</span> site/index.html</div>
-            <div><span class="tt-accent">❯</span><span class="tt-cursor"></span></div>
-          </div>
-          <div class="theme-chips" id="theme-chips" role="tablist" aria-label="テーマのプレビュー"></div>
-        </article>
-
-        <article class="feature-card feature-remote" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">REMOTE, LIKE LOCAL.</span><svg><use href="#i-server"/></svg></div>
-          <h3>リモート開発マシンを、<br>手元のように。</h3>
-          <p>Linux サーバーや OrbStack の仮想マシンのターミナルとレイアウトはリモートのバックグラウンドサービスで動き、Aster を閉じても途切れません。SSH でログインすると右側のパネルがサーバーのファイルとモニタリングに切り替わり、認証済みの接続を再利用します。</p>
-          <svg class="remote-scene" viewBox="0 0 320 150" aria-hidden="true">
-            <rect class="node" x="6" y="40" width="100" height="64" rx="12"/>
-            <text x="56" y="68" text-anchor="middle">Mac</text>
-            <text class="sub" x="56" y="88" text-anchor="middle">Aster</text>
-            <rect class="node" x="214" y="40" width="100" height="64" rx="12"/>
-            <text x="264" y="68" text-anchor="middle">web-01</text>
-            <text class="sub" x="264" y="88" text-anchor="middle">Linux · 常駐</text>
-            <path class="link" d="M106 72 C 150 72, 170 72, 214 72"/>
-            <path class="packet" d="M106 72 C 150 72, 170 72, 214 72"/>
-            <text class="lbl" x="160" y="58" text-anchor="middle">aster-ssh</text>
-            <text class="lbl" x="160" y="96" text-anchor="middle">files · stats · agents</text>
-            <g class="live"><circle cx="300" cy="50" r="4"/></g>
-          </svg>
-        </article>
-
-        <article class="feature-card feature-trust" data-reveal>
-          <div class="feature-top"><span class="tiny-label mono">QUIET BY DESIGN.</span><svg><use href="#i-shield"/></svg></div>
-          <h3>静かにアップデート、<br>利用データは収集しない。</h3>
-          <p>Sparkle 2 がバックグラウンドで確認し、更新は EdDSA 署名と公証の両方の検証を通過する必要があります。利用データは収集せず、クラッシュレポートなどのネットワーク機能はデフォルトでオフです。</p>
-          <ul class="trust-list">
-            <li><svg><use href="#i-check"/></svg><span>Developer ID 署名 + 公証</span></li>
-            <li><svg><use href="#i-check"/></svg><span>6 つの表示言語、システムに合わせるか手動で指定</span></li>
-            <li><svg><use href="#i-check"/></svg><span>.asterrecipe でワークスペース全体を書き出し、起動時に復元</span></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="compare wrap" id="compare">
-      <div class="section-heading" data-reveal>
-        <div>
-          <span class="section-kicker mono">03 / COMPARE</span>
-          <h2>従来のターミナルとの差は、ワークスペース全体。</h2>
-        </div>
-        <p class="section-aside">違いは速さではありません。どんな作業のために、このウィンドウを離れずに済むかです。</p>
-      </div>
-      <div class="compare-table" data-reveal>
-        <div class="compare-row head">
-          <div class="cell dim-col"></div>
-          <div class="cell">従来のターミナル</div>
-          <div class="cell aster-col">Aster</div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">ファイルを見る</div>
-          <div class="cell trad"><span class="cell-tag mono">従来のターミナル</span>cat / less、またはエディタや Finder に切り替え</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>File Pane が同じウィンドウでソース・Markdown・画像・PDF・diff・hex をプレビュー</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">エージェントを動かす</div>
-          <div class="cell trad"><span class="cell-tag mono">従来のターミナル</span>出力は流れて消え、どのセッションが作業中かは見張るしかない</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>Claude Code・Codex のセッションに自動で名前が付き、タブバーに実行状態、transcript も見返せる</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">補完</div>
-          <div class="cell trad"><span class="cell-tag mono">従来のターミナル</span>fzf や zsh-autosuggestions などのプラグインを自分で揃える</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>714 のコマンド仕様とファイル／エイリアス候補を標準搭載、学習もローカルで</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">作業状態の復元</div>
-          <div class="cell trad"><span class="cell-tag mono">従来のターミナル</span>レイアウトとセッションはウィンドウを閉じると大抵消えるか、手書きのスクリプト頼み</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>.asterrecipe 一つでワークスペース全体を書き出し、起動時に復元</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">リモート</div>
-          <div class="cell trad"><span class="cell-tag mono">従来のターミナル</span>ssh で入ってもシェルが一つだけ。ファイルやモニタリングは別のツールで</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>リモートのターミナルとレイアウトはバックグラウンドサービスに常駐し、右側のパネルでサーバーのファイルと負荷を直接確認</span></div>
-        </div>
-        <div class="compare-row">
-          <div class="cell dim-col">技術的な土台</div>
-          <div class="cell trad"><span class="cell-tag mono">従来のターミナル</span>Electron やクロスプラットフォームのフレームワーク製も少なくない</div>
-          <div class="cell aster-col"><span class="cell-tag mono">Aster</span><svg class="ck"><use href="#i-check"/></svg><span>純粋な AppKit ネイティブ + Ghostty ターミナルコア、利用データは収集しない</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="voices-section" id="voices">
+    <section class="act-hero" id="act-1">
       <div class="wrap">
-        <div class="section-heading" data-reveal>
+        <div class="hero-ledger-top mono">
+          <span><strong>NATIVE MACOS INSTRUMENT</strong> · <span>純粋な AppKit · Metal Ghostty · Electron なし</span></span>
+          <span>macOS 14+ · <span>Apple シリコン</span> · <span>MIT オープンソース</span></span>
+        </div>
+
+        <div class="hero-asymmetric">
+          <h1 class="hero-h1" id="hero-title">1台の Mac で、<br>すべての <span class="vermilion">AI ターミナル</span>を掌握。</h1>
+
+          <div class="hero-side">
+            <p>Mac のノッチを見るだけで、Aster・iTerm2・VS Code・Ghostty で動く Claude Code と Codex の状態や週次残量を一覧。ウィンドウ内でマルチエージェントのパイプライン編成、再帰分割、常駐リモート開発までシームレスに行えます。</p>
+            <div class="hero-actions">
+              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
+                <svg class="icon"><use href="#i-download"></use></svg>
+                <span>Aster をダウンロード</span>
+                <span class="mono">v0.6.35</span>
+              </a>
+              <a class="btn btn-outline-dark btn-lg" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">
+                <span>GitHub ソース</span>
+                <svg class="icon"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+            <div class="hero-spec-line mono">
+              <span>65 MB ネイティブ DMG</span>
+              <span>·</span>
+              <span>Apple 公証・EdDSA 署名済み</span>
+              <span>·</span>
+              <span>利用データ収集なし・アカウント不要</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cinema-wrap">
+          <div class="cinema-toolbar">
+            <div class="chapter-rail" role="group" aria-label="実録チャプターへ移動">
+              <button class="chapter-btn" type="button" data-seek="0" aria-pressed="true">
+                <span class="num">01</span><span>外部ターミナル横断ノッチ監視</span>
+              </button>
+              <button class="chapter-btn" type="button" data-seek="6" aria-pressed="false">
+                <span class="num">02</span><span>週次残量と本日の消費</span>
+              </button>
+              <button class="chapter-btn" type="button" data-seek="12" aria-pressed="false">
+                <span class="num">03</span><span>システム計測と開発ツール</span>
+              </button>
+              <button class="chapter-btn" type="button" data-seek="17.5" aria-pressed="false">
+                <span class="num">04</span><span>⌃⌘L ワンキーロック（AI は継続）</span>
+              </button>
+            </div>
+
+            <div class="cinema-controls mono">
+              <span id="cinema-time">00:00 / 00:22</span>
+              <button class="play-toggle" id="video-play-toggle" type="button">一時停止</button>
+            </div>
+          </div>
+
+          <div class="macbook-bezel">
+            <div class="macbook-screen">
+              <video class="cinema-video" id="aster-cinema" src="/assets/demo.mp4" poster="/assets/demo-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Aster のノッチ監視、残量表示、ツールパネル、ワンキーロックの実機録画"></video>
+            </div>
+          </div>
+
+          <div class="video-progress-track" aria-hidden="true">
+            <div class="video-progress-fill" id="video-progress-fill"></div>
+          </div>
+
+          <div class="cinema-caption-bar mono">
+            <span>● 実機録画 · iTerm2 / VS Code / Ghostty のセッションもプラグイン不要でノッチに集約</span>
+            <span>ノッチのない外部ディスプレイでも画面上部中央に美しく表示されます</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper-band" id="act-2">
+      <div class="wrap">
+        <div class="editorial-rule-head mono">
+          <span><strong class="no">NO.01</strong> / MULTI-AGENT PIPELINE &amp; BUDGETED VERIFICATION</span>
+          <span>サンプルリポジトリ実測 · ASTER <span>0.6.35</span></span>
+        </div>
+
+        <div class="paper-intro-grid">
+          <h2 class="paper-h2" id="paper-title">複数の AI が連携する開発でも、<br><span class="hl">2 時間</span>待つ必要はありません。</h2>
+          <p class="paper-lede">マルチエージェント開発の最大の無駄は、各 AI が編集のたびにフルテストを繰り返すことです。Aster の統括役は計画・並列実装・対抗レビューを段階的に実行し、各段階は対象チェックのみ。フルテストは納品前の1回だけに集約します。</p>
+        </div>
+
+        <div class="swiss-metrics">
+          <div class="swiss-metric">
+            <span class="swiss-num mono"><span>8 → 1</span><small>回</small></span>
+            <span class="swiss-label">1タスクあたりのフルテスト回数</span>
+            <span class="swiss-sub">段階ごとの重複ビルド・重複テストによる待ち時間を排除</span>
+          </div>
+          <div class="swiss-metric">
+            <span class="swiss-num mono"><span>157 → 60</span><small>秒</small></span>
+            <span class="swiss-label">実装フェーズを 62% 高速化</span>
+            <span class="swiss-sub">並列スライスを異なる AI エージェントへ同時配分可能</span>
+          </div>
+          <div class="swiss-metric">
+            <span class="swiss-num mono"><span>382 → 245</span><small>秒</small></span>
+            <span class="swiss-label">3名体制の対抗レビュー時間</span>
+            <span class="swiss-sub">2名のレビュアーが別視点で独立検証し、リードが結論を統合</span>
+          </div>
+        </div>
+
+        <div class="swiss-stage-grid" role="tablist" aria-label="マルチエージェントパイプラインの段階">
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="true">
+            <span class="swiss-stage-idx mono">STAGE 01</span>
+            <h3>計画と設計の承認後に実装</h3>
+            <p>UI 設計ステージでは標準で Antigravity（agy）が設計案を作成。「事前確認」設定の段階はネイティブ確認シートで一時停止し、承認後にコード変更へ進みます。</p>
+            <span class="swiss-stage-tag mono">承認ゲート · モデル選択</span>
+          </button>
+
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="false">
+            <span class="swiss-stage-idx mono">STAGE 02</span>
+            <h3>複数エージェントの並列スライス</h3>
+            <p>1回の実行で複数の並列ワーカーを起動し、Claude Code と Codex に分担可能。完了後はファイル単位で自動書き戻し、競合は統括役が統合します。</p>
+            <span class="swiss-stage-tag mono">ファイル単位反映 · 256 KiB 指示書</span>
+          </button>
+
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="false">
+            <span class="swiss-stage-idx mono">STAGE 03</span>
+            <h3>対抗レビュー &amp; Worktree</h3>
+            <p>2名のレビュアーが独立して課題を指摘し、リードが結論を整理。Worktree タブ上で変更行に直接コメントできます。</p>
+            <span class="swiss-stage-tag mono">多角レビュー · 行コメント</span>
+          </button>
+
+          <button class="swiss-stage-col" type="button" role="tab" aria-selected="false">
+            <span class="swiss-stage-idx mono">STAGE 04</span>
+            <h3>スケジュール実行 &amp; リモート復帰</h3>
+            <p>指定時刻に任意の Agent をバックグラウンド実行。リモートホスト上のステージは Aster 再起動後も自動再接続して結果を受け取ります。</p>
+            <span class="swiss-stage-tag mono">定時実行 · 再接続リカバリ</span>
+          </button>
+        </div>
+
+        <div class="paper-provider-row">
           <div>
-            <span class="section-kicker mono">04 / WORKFLOW EXAMPLES</span>
-            <h2 id="voices-title">一つのタスクから、<br><span class="serif-accent">一つのワークスペースへ。</span></h2>
+            <div class="paper-provider-title">ペインごとに Claude Code のプロバイダを切り替え（グローバル環境変数不要）</div>
+            <div class="paper-provider-out mono" id="paper-provider-out">現在のペイン経路 → Anthropic Official API</div>
           </div>
-          <div class="voices-aside">
-            <p class="voices-lede">具体的なタスクから始め、必要なターミナル、ファイル、プレビューを組み合わせます。</p>
-            <p class="voices-note">以下は公開済み機能に基づくワークフロー例です。ユーザーレビューや実在人物の引用ではありません。</p>
+          <div class="paper-provider-pills mono" id="paper-provider-pills">
+            <button class="paper-pill" type="button" aria-pressed="true" data-route="anthropic">Anthropic</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="deepseek">DeepSeek</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="zhipu">Zhipu GLM</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="kimi">Kimi</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="minimax">MiniMax</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="bailian">Bailian</button>
+            <button class="paper-pill" type="button" aria-pressed="false" data-route="openrouter">OpenRouter</button>
           </div>
         </div>
-        <div class="voice-grid">
-          <figure class="voice-card voice-one" data-reveal>
-
-            <p class="workflow-example">ターミナルの横で README を開き、コマンドを実行しながらプロジェクト文書を読みます。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">01</span><span>ターミナルと文書<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="voice-card voice-two" data-reveal>
-
-            <p class="workflow-example">Claude Code や Codex を並べて実行し、セッション名と実行状態でタスクを見分けます。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">02</span><span>Agent セッション<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="voice-card voice-three" data-reveal>
-
-            <p class="workflow-example">再帰的な分割で、ターミナル、ファイルブラウザ、エディタ、プレビューを一つの AppKit ウィンドウに配置します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">03</span><span>複合分割<small>ワークフロー例</small></span></figcaption>
-          </figure>
-        </div>
-        <div class="voice-wall">
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">SSH 接続後、詳細パネルでサーバーのファイル、プロセス、待ち受けポートを確認します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">04</span><span>SSH の確認<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">リモート開発マシンのワークスペースでサーバー側のセッションサービスにプロセスと配置を保持し、再接続後に作業を続けます。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">05</span><span>リモートワークスペース<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">複数の Agent の実行中にタブの状態を確認し、完了通知で進捗を把握します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">06</span><span>完了通知<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">内蔵のコマンド仕様で git、docker、kubectl のサブコマンドや引数を補完します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">07</span><span>コマンド補完<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">コマンド入力中に補完候補を確認し、適切な候補を Tab で採用します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">08</span><span>候補の採用<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">プロジェクトの分割、ディレクトリ、ファイルを .asterrecipe に保存し、必要なときに開き直します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">09</span><span>配置の再利用<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">Markdown エディタの横にプレビューを置き、ソースと表示を同時に確認します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">10</span><span>Markdown プレビュー<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">設定で 24 種類の内蔵テーマをプレビューし、ライトとダークの外観を個別に設定します。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">11</span><span>テーマのプレビュー<small>ワークフロー例</small></span></figcaption>
-          </figure>
-          <figure class="wall-card" data-reveal>
-            <p class="workflow-example">色でタブを区別し、一時的なコマンドにはショートカットで Quick Terminal を開きます。</p>
-            <figcaption><span class="voice-avatar" aria-hidden="true">12</span><span>タブと Quick Terminal<small>ワークフロー例</small></span></figcaption>
-          </figure>
-        </div>
-        <p class="voices-cta">Aster を使ってみましたか？<a href="https://github.com/OpenFabrica/aster/issues">GitHub で感想を聞かせてください</a> — 再現できる問題や具体的なワークフローのフィードバックをお寄せください。</p>
       </div>
     </section>
 
-    <section class="faq wrap" id="faq">
-      <div data-reveal>
-        <span class="section-kicker mono">BEFORE YOU START</span>
-        <h2>始める前に、<br>知っておきたいこと。</h2>
-      </div>
-      <div class="faq-list" data-reveal>
-        <details>
-          <summary><span>手元の Mac で Aster を使えますか？</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster には macOS 14 Sonoma 以降が必要です。現在配布しているインストーラは Apple シリコン（arm64）版のみで、Intel プロセッサ搭載の Mac では動作しません。</p>
-        </details>
-        <details>
-          <summary><span>Aster は無料ですか？</span><i aria-hidden="true">＋</i></summary>
-          <p>無料です。Aster は MIT ライセンスのオープンソースで、署名・公証済みの DMG インストーラとすべてのソースコードを GitHub から無料で入手できます。アカウント登録は不要です。</p>
-        </details>
-        <details>
-          <summary><span>Aster は iTerm2 や Warp などのターミナルと何が違いますか？</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster は AppKit で作られたネイティブのワークスペースです。Ghostty コアのターミナルを、ファイルブラウザ、エディタ、プレビューと再帰分割で同じウィンドウに並べられます。さらに Claude Code や Codex などのエージェントセッションのタイトルと状態表示、714 のコマンド仕様によるローカル補完、.asterrecipe として書き出せて起動時に復元できるワークスペースを備えています。</p>
-        </details>
-        <details>
-          <summary><span>Aster はリモートサーバーや SSH に対応していますか？</span><i aria-hidden="true">＋</i></summary>
-          <p>対応しています。「設定 ▸ ホスト」に SSH ホストを保存すれば、ネイティブの SSH タブを直接開けます。パスワードは macOS のキーチェーンにだけ保存されます。Linux サーバーなどをリモート開発マシンとして追加することもでき、ターミナルはリモートのバックグラウンドセッションサービスで動くため、Aster を閉じてもネットワークが切れても、プロセスとレイアウトはそのまま残ります。</p>
-        </details>
-        <details>
-          <summary><span>Aster はデータを送信しますか？</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster は利用データを収集しません。補完、学習、よく使うディレクトリのランキングはすべてローカルで行われ、アップデートの確認でも利用データやシステム情報は送信しません。クラッシュレポートや、CLI エージェントでプロジェクトメモリを要約する機能など、ネットワーク経由で内容を送る機能はデフォルトでオフで、設定で手動でオンにしたときだけ動作します。</p>
-        </details>
-        <details>
-          <summary><span>Aster はどうやってアップデートしますか？</span><i aria-hidden="true">＋</i></summary>
-          <p>Aster には Sparkle 2 が組み込まれており、デフォルトで 1 日 1 回バックグラウンドで公式の配信元を確認します。メニューの「Aster ▸ アップデートを確認…」から手動でも確認できます。インストーラは EdDSA 署名と macOS の公証の両方の検証を通過したときだけインストールされます。0.4.1 以前のバージョンにはアップデート機能がないため、新しい DMG を一度だけ手動でダウンロードしてください。</p>
-        </details>
+    <section class="act-studio" id="act-3">
+      <div class="wrap">
+        <div class="studio-rule-head mono">
+          <span><strong>NO.02</strong> / PURE APPKIT × GHOSTTY WORKSPACE</span>
+          <span>ELECTRON なし · SWIFTUI ブリッジなし · METAL</span>
+        </div>
+
+        <h2 class="studio-h2" id="studio-title">Web のラッパーではない。<br>分割からガラス質感まで、純粋な AppKit。</h2>
+
+        <div class="studio-grid">
+          <div class="pillar-list" role="tablist" aria-label="ネイティブワークスペースの柱">
+            <button class="pillar-btn" type="button" role="tab" data-pillar="md" aria-selected="true">
+              <span class="idx mono">01 / TERMINAL + FILE PANE</span>
+              <strong>再帰分割とターミナル内 Markdown 描画</strong>
+              <span>Ghostty 端末とソース、Markdown、PDF、Diff、Hex を1つのウィンドウで自由に分割。長文の Agent 応答をターミナル内で整形描画し、ワンクリックコピーや ⌥ スクロールに対応します。</span>
+            </button>
+
+            <button class="pillar-btn" type="button" role="tab" data-pillar="theme" aria-selected="false">
+              <span class="idx mono">02 / 25+ THEMES &amp; GLASS</span>
+              <strong>25 の内蔵テーマとネイティブガラス質感</strong>
+              <span>Acrylic Dark や macOS 標準の半透明サイドバーを収録。ライト/ダークを個別指定でき、iTerm2・Kitty・Alacritty・Ghostty の配色を直接インポートできます。</span>
+            </button>
+
+            <button class="pillar-btn" type="button" role="tab" data-pillar="remote" aria-selected="false">
+              <span class="idx mono">03 / REMOTE DEV MACHINES</span>
+              <strong>リモート開発マシン &amp; ネイティブ SSH（aster-ssh）</strong>
+              <span>Rust 製 SSH ランタイムと常駐リモートセッション連携により、スリープや切断後もプロセスとレイアウトを保持。右パネルでファイルとポートを確認でき、croc 経由の踏み台越え転送にも対応します。</span>
+            </button>
+
+            <button class="pillar-btn" type="button" role="tab" data-pillar="local" aria-selected="false">
+              <span class="idx mono">04 / LOCAL AUTOCOMPLETE</span>
+              <strong>714 のコマンド仕様 + 履歴・クリップボード補完</strong>
+              <span>714 件の Fig コマンド仕様とローカル学習を標準搭載し、すべて端末内で完結。ワークスペース全体を .asterrecipe に保存して起動時に復元できます。</span>
+            </button>
+          </div>
+
+          <div class="studio-viewport" id="studio-viewport">
+            <div class="studio-panel" data-pillar-panel="md">
+              <div class="studio-win">
+                <div class="studio-win-bar mono">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span>~/aster · Ghostty Metal × File Pane</span>
+                  <span style="color:var(--emerald);">:4311</span>
+                </div>
+                <div class="studio-win-body">
+                  <div class="mono" style="color:var(--dark-ink-2);">$ claude "summarize session host handover"</div>
+                  <div class="md-rendered-block">
+                    <div class="md-rendered-head mono">
+                      <span style="color:var(--vermilion);">● ターミナル内 Markdown 描画オン</span>
+                      <button class="md-copy-btn" type="button" id="studio-copy-md">Markdown をコピー</button>
+                    </div>
+                    <strong style="font-size:14px;">セッションホストのライブ引き継ぎ完了</strong>
+                    <p style="margin:0;font-size:13px;color:var(--dark-ink-2);">Aster.app の更新置換時も管理下シェルと画面スナップショットを維持し、再接続後にカーソルや拡大率をそのまま復元します。</p>
+                    <div class="md-file-chip mono">✓ Sources/AsterPTY/SessionHost.swift · ⌘ クリックでファイルを開く</div>
+                  </div>
+                  <div class="mono" style="margin-top:auto;font-size:11.5px;color:var(--dark-ink-3);">通常スクロールでペイン移動 · ⌥ スクロールで長文応答を閲覧 · 右上に画像プレビュー扇</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel" data-pillar-panel="theme" hidden>
+              <div class="theme-picker-row mono" id="studio-theme-row" role="tablist" aria-label="ウィンドウテーマのライブ切替"></div>
+              <div class="studio-win" id="studio-theme-win">
+                <div class="studio-win-bar mono" id="studio-theme-bar">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span id="studio-theme-title">Acrylic Dark</span>
+                  <span>⌘,</span>
+                </div>
+                <div class="studio-win-body mono">
+                  <div style="opacity:.65;">~/source/openfabrica/aster <span id="studio-th-branch">⎇ master</span></div>
+                  <div><span id="studio-th-prompt">❯</span> swift build --configuration release</div>
+                  <div id="studio-th-ok">Build complete! (1.84s)</div>
+                  <div id="studio-th-mod"> M Sources/Aster/ThemePreviewView.swift</div>
+                  <div style="margin-top:auto;opacity:.72;font-size:11.5px;">安全な .astertheme や iTerm2 / Kitty / Alacritty / Ghostty 配色ファイルの読み込みに対応</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel" data-pillar-panel="remote" hidden>
+              <div class="studio-win">
+                <div class="studio-win-bar mono">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span>ubuntu@prod-eu-01 · aster-ssh</span>
+                  <span style="color:var(--emerald);">LIVE</span>
+                </div>
+                <div class="studio-win-body mono">
+                  <div style="color:var(--emerald);">● リモートセッション常駐中 · ウィンドウを閉じても Wi-Fi 切替後も自動復帰</div>
+                  <div class="remote-cards-grid">
+                    <div class="remote-mini-card">
+                      <span style="font-size:11px;color:var(--dark-ink-3);">リモートシェル</span>
+                      <span>$ systemctl status api</span>
+                      <span style="color:var(--emerald);">active (running) · 18d</span>
+                      <span style="color:var(--dark-ink-2);">$ croc send dist.tar.zst</span>
+                    </div>
+                    <div class="remote-mini-card">
+                      <span style="font-size:11px;color:var(--dark-ink-3);">サーバー詳細パネル</span>
+                      <span>CPU 14% · RAM 6.4/32 GB</span>
+                      <span>:443 · :8080 · :5432</span>
+                      <span style="color:var(--vermilion);">MCP host_upload（踏み台対応）</span>
+                    </div>
+                  </div>
+                  <div style="margin-top:auto;font-size:11.5px;color:var(--dark-ink-3);">パスワードと鍵は macOS キーチェーンのみに保存され、平文には書き出しません</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-panel" data-pillar-panel="local" hidden>
+              <div class="studio-win">
+                <div class="studio-win-bar mono">
+                  <div class="dots"><i></i><i></i><i></i></div>
+                  <span>zsh · 714 Fig Specs + History</span>
+                  <span>100% LOCAL</span>
+                </div>
+                <div class="studio-win-body mono">
+                  <div><span style="color:var(--vermilion);">❯</span> <span id="studio-ac-cmd">kubectl rollout </span></div>
+                  <div class="ac-list" id="studio-ac-list">
+                    <button class="ac-btn" type="button" aria-selected="true" data-fill="kubectl rollout status deploy/api -n prod">
+                      <span>status deploy/api -n prod</span><span style="opacity:.7;">Fig 仕様</span>
+                    </button>
+                    <button class="ac-btn" type="button" aria-selected="false" data-fill="kubectl rollout restart deploy/api -n prod">
+                      <span>restart deploy/api -n prod</span><span style="opacity:.6;">ローカル履歴</span>
+                    </button>
+                    <button class="ac-btn" type="button" aria-selected="false" data-fill="kubectl rollout undo deploy/api">
+                      <span>undo deploy/api</span><span style="opacity:.6;">Fig 仕様</span>
+                    </button>
+                  </div>
+                  <div style="margin-top:auto;font-size:11.5px;color:var(--dark-ink-3);">空プロンプトでのクリップボード候補は Enter で貼り付けのみ行い、誤実行を防止</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="closing wrap" data-reveal>
-      <div class="closing-top">
-        <span class="mono">READY FOR YOUR NEXT IDEA?</span>
-        <img src="/assets/aster-icon.svg" alt="" width="40" height="40">
-      </div>
-      <div class="closing-main">
-        <h2 id="closing-title">次にやりたいことは、<br><span>ここから始まる。</span><b aria-hidden="true">_</b></h2>
-        <div>
-          <a class="button button-light" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg"><span>Aster をダウンロード</span><svg><use href="#i-download"/></svg></a>
-          <p class="mono"><span>v0.6.35</span> · <span>macOS 14+ · Apple シリコン · 無料・オープンソース</span></p>
+    <section class="act-specs" id="act-4">
+      <div class="wrap">
+        <div class="studio-rule-head mono">
+          <span><strong>NO.03</strong> / TECHNICAL SPECIFICATIONS &amp; PRIVACY BOUNDARIES</span>
+          <span>透明・抑制的・監査可能</span>
+        </div>
+
+        <div class="spec-ledger">
+          <div class="spec-row">
+            <div class="spec-cat mono">PRIVACY &amp; LOCK<span>プライバシーと安全境界</span></div>
+            <div class="spec-items">
+              <div class="spec-item">
+                <strong>進捗のみを読み取り、会話は保存しない</strong>
+                <p>ノッチは実行状態（開始・作業中・応答待ち・完了）のみを検知。プロンプトや回答を保存せず、アカウント認証情報にも触れません。</p>
+              </div>
+              <div class="spec-item">
+                <strong>テレメトリなし、通信機能は標準オフ</strong>
+                <p>補完・履歴学習・コスト計算はすべてローカル完結。クラッシュ報告や CLI Agent による記憶抽出はデフォルト無効で、手動でオンにした場合のみ動作します。</p>
+              </div>
+              <div class="spec-item">
+                <strong>⌃⌘L でロックしても AI は稼働継続</strong>
+                <p>ロック中は全ウィンドウを覆い入力・ペースト・ドラッグを遮断。強制終了後の再起動でもロックを維持し、Touch ID で解除できます。</p>
+              </div>
+              <div class="spec-item">
+                <strong>キーチェーン管理と監査マスク</strong>
+                <p>SSH 認証情報は macOS キーチェーン専用。パイプライン監査ログ内の認証キーも自動でマスクします。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div class="spec-cat mono">ARCHITECTURE<span>アーキテクチャと配布</span></div>
+            <div class="spec-items">
+              <div class="spec-item">
+                <strong>純粋な AppKit + Metal Ghostty コア</strong>
+                <p>Electron も WebView ラッパーも SwiftUI ホスティング層も不使用。約 65 MB の軽快なネイティブ実装です。</p>
+              </div>
+              <div class="spec-item">
+                <strong>MIT オープンソース · 二重検証アップデート</strong>
+                <p>全ソースを公開。Sparkle 2 更新は EdDSA 署名と Apple 公証の両方を検証します。macOS 14+（Apple シリコン）と6言語 UI に対応。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-ledger" id="faq">
+          <div class="spec-cat mono">FAQ<span>導入前の確認</span></div>
+          <div>
+            <details class="faq-hairline-item" open>
+              <summary><span>iTerm2 や VS Code を使い続けながら、ノッチ監視だけ利用できますか？</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>はい。デフォルトで iTerm2・VS Code・Ghostty 上の Claude Code と Codex セッションを自動検知します。プラグインも設定変更も不要で、項目クリックで元の端末へ戻れます。</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>自分の Mac で動きますか？有料ですか？</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>macOS 14 Sonoma 以降の Apple シリコン Mac（arm64）が必要です。MIT ライセンスで完全無料・オープンソース公開しており、署名・公証済み DMG と全ソースコードをアカウント不要で GitHub から取得できます。</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>外部ディスプレイなどノッチがない画面ではどう表示されますか？</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>ノッチ非搭載の Mac や外部ディスプレイでも完全対応。画面上部中央にすっきり収まり、ホバーやクリックで展開できます。</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>Aster はユーザーデータをアップロードしますか？</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>利用データは一切収集しません。補完・学習・ディレクトリ順位付けはすべてローカルで行われ、更新確認もテレメトリや端末情報を送信しません。クラッシュ報告や CLI Agent の記憶抽出など外部通信を伴う機能は標準でオフです。</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>リモートサーバーや SSH に対応していますか？</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>はい。「設定 ▸ ホスト」に SSH ホストを保存してネイティブ SSH タブを開け、パスワードは macOS キーチェーンにのみ保管されます。Linux サーバー等をリモート開発マシンとして登録すれば、切断後もプロセスとレイアウトが保持されます。</p>
+            </details>
+            <details class="faq-hairline-item">
+              <summary><span>アップデート方法は？</span><span class="plus" aria-hidden="true">+</span></summary>
+              <p>Sparkle 2 を内蔵し、毎日バックグラウンドで公式フィードを確認します。「Aster ▸ アップデートを確認…」から手動確認も可能で、EdDSA 署名と Apple 公証の両方を通過したパッケージのみインストールされます。</p>
+            </details>
+          </div>
         </div>
       </div>
-      <div class="closing-line serif" aria-hidden="true"><span class="mono">❯</span><span>let's build something.</span></div>
+    </section>
+
+    <section class="act-ecosystem" id="act-ecosystem">
+      <div class="wrap">
+        <div class="studio-rule-head mono">
+          <span><strong>NO.04</strong> / MORE FROM OPENFABRICA WORKSHOP</span>
+          <span>REAL NATIVE TOOLS · OPEN SOURCE</span>
+        </div>
+
+        <div class="eco-header">
+          <div>
+            <h2 class="eco-h2">OpenFabrica のその他のオープンソース製品。</h2>
+            <p class="eco-sub">ネイティブ性能・オフライン優先・オープンフォーマットという同じ思想で作られた、入力メソッドやシステム・オフィスツール群です。</p>
+          </div>
+          <a class="eco-org-link mono" href="https://openfabrica.dev" target="_blank" rel="noopener">
+            <span>openfabrica.dev を見る</span>
+            <svg class="icon" style="width:14px;height:14px;"><use href="#i-ext"></use></svg>
+          </a>
+        </div>
+
+        <div class="eco-grid">
+          <a class="eco-card" href="https://glimmerinput.app/" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">Glimmer</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Rust 製のクロスプラットフォーム中国語入力メソッド。変換候補の横に訳語を表示し、入力しながら語学学習できます。</p>
+            <div class="eco-meta mono"><span>Rust · macOS / Windows</span><span>glimmerinput.app</span></div>
+          </a>
+
+          <a class="eco-card" href="https://tidy.talkwork.vip/en/" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">Tidy</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">削除前にすべての対象を明示する透明なオープンソース macOS ディスククリーナー。</p>
+            <div class="eco-meta mono"><span>Rust · Tauri · macOS</span><span>GPL-3.0</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/piesi" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">Piesi</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Rust コアを採用した軽量・高速なネイティブ macOS 圧縮・解凍アプリ。</p>
+            <div class="eco-meta mono"><span>Rust · Native macOS</span><span>GitHub</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/mailfabrica" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">MailFabrica</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">Go・Wails 製の高速3ペインメールクライアント。複数 IMAP/SMTP、AI アシスタント、CLI・MCP に対応。</p>
+            <div class="eco-meta mono"><span>Go · Wails · MCP</span><span>Apache-2.0</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/wordfabrica" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">WordFabrica</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">純 Rust 製のオープンソース文書作成アプリ。慣れた Word 操作で .docx をネイティブに読み書き可能。</p>
+            <div class="eco-meta mono"><span>Pure Rust · .docx</span><span>MIT / Apache-2.0</span></div>
+          </a>
+
+          <a class="eco-card" href="https://github.com/OpenFabrica/gridfabrica" target="_blank" rel="noopener">
+            <div class="eco-card-top">
+              <span class="eco-name">GridFabrica</span>
+              <svg class="icon eco-arrow"><use href="#i-ext"></use></svg>
+            </div>
+            <p class="eco-desc">純 Rust 製のオープンソース表計算アプリ。Excel に近い操作感でデスクトップと Web の両方に対応。</p>
+            <div class="eco-meta mono"><span>Pure Rust · Spreadsheets</span><span>MIT / Apache-2.0</span></div>
+          </a>
+        </div>
+
+        <div class="x-follow-bar">
+          <div class="x-follow-left">
+            <div class="x-badge-box" aria-hidden="true">
+              <svg class="icon" style="width:19px;height:19px;"><use href="#i-x"></use></svg>
+            </div>
+            <div class="x-follow-copy">
+              <h3>
+                <span>作者の X をフォローして最新アップデートをチェック</span>
+                <span class="x-handle mono">@daveylan2</span>
+              </h3>
+              <p>マルチエージェント運用の実測、macOS ネイティブ開発メモ、OpenFabrica の新作リリース情報を継続発信しています。</p>
+              <div class="x-threads">
+                <span>注目ポスト：</span>
+                <a href="https://x.com/daveylan2/status/2117572859086385355" target="_blank" rel="noopener">ノッチを見るだけで全 AI の状態がわかる (中国語) ↗</a>
+                <a href="https://x.com/daveylan2/status/2125827858568454526" target="_blank" rel="noopener">マルチエージェント分業とパイプライン実戦 (中国語) ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="x-follow-actions">
+            <a class="btn btn-vermilion" href="https://x.com/daveylan2" target="_blank" rel="noopener">
+              <svg class="icon" style="width:14px;height:14px;"><use href="#i-x"></use></svg>
+              <span>@daveylan2 をフォロー</span>
+            </a>
+            <a class="btn btn-outline-dark" href="https://github.com/OpenFabrica" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-github"></use></svg>
+              <span>OpenFabrica GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="act-closing">
+      <div class="wrap">
+        <div class="closing-inner">
+          <h2 class="closing-h2" id="closing-title">集中力をコードへ。<br>あとは <span class="vermilion">Aster</span> に任せて。</h2>
+
+          <div class="closing-right">
+            <p>65 MB の公証済みネイティブ DMG をダウンロードして、AI ターミナル・パイプライン・ファイルプレビュー・リモート開発を1つに。</p>
+            <div class="hero-actions">
+              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">
+                <svg class="icon"><use href="#i-download"></use></svg>
+                <span>Aster をダウンロード</span>
+                <span class="mono">v0.6.35</span>
+              </a>
+              <a class="btn btn-outline-dark btn-lg" href="/docs/en/">
+                <span>ユーザーガイド (英語)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer-mini mono">
+          <span>© 2026 Aster Terminal · OpenFabrica · <span>v0.6.35</span></span>
+          <div class="footer-links">
+            <a href="https://openfabrica.dev" target="_blank" rel="noopener">OpenFabrica</a>
+            <a href="https://x.com/daveylan2" target="_blank" rel="noopener">X (@daveylan2)</a>
+            <a href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">GitHub</a>
+            <a href="/docs/en/">ユーザーガイド (英語)</a>
+            <a href="/docs/en/faq">FAQ (英語)</a>
+            <a href="/docs/en/themes">テーマ一覧 (英語)</a>
+            <a href="https://github.com/OpenFabrica/aster/tree/master/docs/developer" target="_blank" rel="noopener">開発者ドキュメント (中国語)</a>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="https://github.com/OpenFabrica/aster/blob/master/LICENSE" target="_blank" rel="noopener">MIT ライセンス</a>
+          </div>
+        </footer>
+      </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="/ja/"><img src="/assets/aster-icon.svg" alt="" width="26" height="26"><span class="brand-name">aster<span class="brand-dot">.</span></span></a>
-        <p>ネイティブ macOS ターミナルワークスペース。利用データは収集せず、ネットワーク機能はデフォルトでオフです。</p>
-      </div>
-      <div class="footer-cols">
-        <div class="footer-col">
-          <span class="col-head">プロダクト</span>
-          <a href="https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg">ダウンロード</a>
-          <a href="https://github.com/OpenFabrica/aster/releases">更新履歴</a>
-          <a href="/docs/en/themes">テーマ集（英語）</a>
-        </div>
-        <div class="footer-col">
-          <span class="col-head">ドキュメント（英語）</span>
-          <a href="/docs/en/">ユーザーガイド（英語）</a>
-          <a href="https://github.com/OpenFabrica/aster/tree/master/docs/developer">開発者ドキュメント（中国語）</a>
-          <a href="/docs/en/faq">よくある質問（英語）</a>
-          <a href="/llms.txt">llms.txt</a>
-        </div>
-        <div class="footer-col">
-          <span class="col-head">プロジェクト</span>
-          <a href="https://github.com/OpenFabrica/aster">GitHub</a>
-          <a href="https://github.com/OpenFabrica/aster/blob/master/LICENSE">MIT ライセンス</a>
-          <a href="https://github.com/OpenFabrica/aster/blob/master/THIRD-PARTY-NOTICES.md">サードパーティ表記</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom mono">
-      <span>© 2026 Aster Terminal</span>
-      <span>v0.6.35</span>
-    </div>
-  </footer>
-
-  <dialog id="shot-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-bar">
-      <span id="dialog-title">Aster の実際のウィンドウ</span>
-      <button type="button" id="close-dialog" aria-label="スクリーンショットを閉じる"><svg><use href="#i-close"/></svg></button>
-    </div>
-    <div class="dialog-scroll"><img id="dialog-image" src="/assets/shots/workspace.png" alt="Aster 製品スクリーンショットの全体"></div>
-    <p>Aster 0.6.15 で実際に撮影 · 公開デモコンテンツ</p>
-  </dialog>
-
-  <div id="demo-announcement" class="sr-only" role="status"></div>
-  <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">アニメーションを停止</button>
-
   <!-- i18n:runtime:start -->
-  <script>window.ASTER_STRINGS = {"暂停动效":"アニメーションを停止","播放动效":"アニメーションを再生","暂停":"一時停止","播放":"再生","打开导航":"ナビゲーションを開く","关闭导航":"ナビゲーションを閉じる","已补全为 ":"補完しました：","。这是演示，没有执行命令。":"。デモのため、コマンドは実行していません。","打包并签名 Aster.app":"Aster.app をパッケージして署名","生成并校验 DMG":"DMG を作成して検証","构建原生 SSH 运行时":"ネイティブ SSH ランタイムをビルド","终端与 Markdown 文档，在同一个原生窗口里。":"ターミナルと Markdown ドキュメントを、一つのネイティブウィンドウで。","Aster 实际窗口：左侧标签栏、中间终端、右侧 Markdown 预览":"Aster の実際のウィンドウ：左にタブバー、中央にターミナル、右に Markdown プレビュー","专注终端输出，保留目录与标签导航。":"ターミナルの出力に集中しながら、ディレクトリとタブで移動できます。","Aster 实际终端窗口，显示公开演示目录和配置文件":"Aster の実際のターミナルウィンドウ。公開用デモのディレクトリと設定ファイルを表示","截图暂时无法载入，请重新选择。":"スクリーンショットを読み込めませんでした。もう一度選んでください。"};</script>
+  <script>window.ASTER_STRINGS = {"暂停":"一時停止","播放":"再生","打开导航":"ナビゲーションを開く","关闭导航":"ナビゲーションを閉じる","复制 Markdown":"Markdown をコピー","已复制":"コピー済み","实时渲染":"ライブプレビュー","当前 Pane 包装路由 → ":"現在のペイン経路 → ","Anthropic Official API":"Anthropic Official API","DeepSeek API (claude-run 隔离环境)":"DeepSeek API（claude-run 分離環境）","智谱 GLM (claude-run 隔离环境)":"Zhipu GLM（claude-run 分離環境）","Kimi (claude-run 隔离环境)":"Kimi（claude-run 分離環境）","MiniMax (claude-run 隔离环境)":"MiniMax（claude-run 分離環境）","阿里云百炼 (claude-run 隔离环境)":"Alibaba Cloud Bailian（claude-run 分離環境）","OpenRouter / 自建 http:// 代理":"OpenRouter / カスタム http:// プロキシ"};</script>
   <!-- i18n:runtime:end -->
   <script src="/assets/i18n.js"></script>
   <script src="/assets/site.js"></script>
