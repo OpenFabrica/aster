@@ -40,10 +40,10 @@
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "macOS 14+",
       "processorRequirements": "Apple silicon (arm64)",
-      "softwareVersion": "0.6.34",
-      "releaseNotes": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.34",
-      "downloadUrl": "https://github.com/OpenFabrica/aster/releases/download/v0.6.34/Aster-0.6.34.dmg",
-      "installUrl": "https://github.com/OpenFabrica/aster/releases/download/v0.6.34/Aster-0.6.34.dmg",
+      "softwareVersion": "0.6.35",
+      "releaseNotes": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.35",
+      "downloadUrl": "https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg",
+      "installUrl": "https://github.com/OpenFabrica/aster/releases/download/v0.6.35/Aster-0.6.35.dmg",
       "softwareHelp": {
         "@type": "CreativeWork",
         "url": "https://aster.foo/docs/"
@@ -55,7 +55,7 @@
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "CNY",
-        "url": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.34"
+        "url": "https://github.com/OpenFabrica/aster/releases/tag/v0.6.35"
       },
       "inLanguage": [
         "zh-CN",
