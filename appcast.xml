@@ -3,6 +3,31 @@
     <channel>
         <title>Aster</title>
         <item>
+            <title>0.6.36</title>
+            <pubDate>Fri, 18 Dec 2026 14:12:13 +0800</pubDate>
+            <link>https://github.com/OpenFabrica/aster</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/OpenFabrica/aster/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>0.6.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 新功能
+
+- 在「设置 → 智能体 → 智能体行为」中开启「Codex 独立模式」，让新窗格里的 Codex 分别运行，减少多个窗格共用后台进程时的会话串线。默认关闭，不影响已有会话。
+- 可以把会话里的图片拖回终端或助手的输入框，直接复用原图。
+- 流水线支持强制按阶段执行，依次检查前置步骤、用户确认和审查结果。已有配置仍可按需执行。
+
+## 改进与修复
+
+- 修复在 Dock 中停止 Godot 等图形应用时，其他终端任务也可能被结束的问题。本机后台服务改由独立宿主管理，所有保活窗格共用一个宿主。升级会保留正在运行的任务，保护机制在后台服务下次完整启动后生效。
+- 统一本地终端和后台保活终端的 Shell 选择。未配置字符集时自动使用 UTF-8，保留已有语言设置。
+- 改进智能体工作状态识别和收件箱排序，修复主机终端可能停靠到错误窗格的问题。
+- 改进滚动后对智能体回复的识别，减少终端 Markdown 渲染遗漏。
+- 更新 Aster 技能指引。Codex 命令环境缺少窗格标记时，仍可通过已配置的 MCP 查询和访问已授权的主机。
+]]></description>
+            <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.36/Aster-0.6.36.dmg" length="66881937" type="application/octet-stream" sparkle:edSignature="k6LzCrr9IDKlOHyBOi63h2E1Yi3fd3oJ5b+NdNt/pQQ/qIFm3tPiNy1RqG09Bdq6Krdd4PVCRezMdp0hdCNsAg=="/>
+        </item>
+        <item>
             <title>0.6.35</title>
             <pubDate>Sat, 12 Dec 2026 15:22:42 +0800</pubDate>
             <link>https://github.com/OpenFabrica/aster</link>
@@ -122,34 +147,6 @@
 - 修复标题菜单名称回填与深色外观。
 ]]></description>
             <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.32/Aster-0.6.32.dmg" length="62985573" type="application/octet-stream" sparkle:edSignature="e+adwGVD09Ap37u9jvQ0eG7F20sB7uID+TQrkqOnuJ5NhxB7xq3NvxjHxfBN7OtHOBvMWA64+lgcK3FexPH3Aw=="/>
-        </item>
-        <item>
-            <title>0.6.31</title>
-            <pubDate>Sat, 14 Nov 2026 19:23:39 +0800</pubDate>
-            <link>https://github.com/OpenFabrica/aster</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/OpenFabrica/aster/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>50</sparkle:version>
-            <sparkle:shortVersionString>0.6.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 新功能
-
-- **会话图片预览**：本机 Claude Code 或 Codex 会话出现图片后，终端右上角显示扇形缩略图，点开可切换浏览，点图片用「快速查看」看原图。
-- **Pane 端口条**：终端 Pane 底部列出其中程序正在监听的端口，可在浏览器打开、复制地址或停止；Agent 需要预览本机网页时由 Aster 只读托管文件夹（MCP `serve_start`），关掉 Pane 自动停止。
-- **收件箱**：侧栏顶部常驻收件箱铃铛；状态行显示 Agent 的实时活动，一轮结束后回到「已完成，未读」，Agent 图标使用各自的品牌色。
-- **计划文档入口**：本机 Claude Code 会话产出计划文件后，标题栏右侧出现入口，点击直接打开。
-- **主题**：新增 Acrylic Dark 等主题，并支持导入其他终端的配色；主题选择器改为按明暗分组的缩略卡片，预览主题时窗口外观跟着切换明暗。设置侧栏改用系统原生玻璃底。
-
-## 修复
-
-- 修复持续输出或 Agent 工作期间光标乱闪，并调整光标高度与粗细。
-- 终端网格垂直居中，Pane 底部不再空出一整行。
-- 修复浅色玻璃主题与 Acrylic Dark 侧栏发白、着色过重的问题。
-- 修复 Agent 退出后速率条仍然显示。
-- 修复刘海区 Claude 额度卡片只显示一种周额度。
-- 修复图片预览卡片大小随图片宽高比跳动。
-]]></description>
-            <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.31/Aster-0.6.31.dmg" length="62707768" type="application/octet-stream" sparkle:edSignature="7yKFaZOiWXEA0KHPl7jEVwwA0Vv8aPLI7kq7GchL3uv9RrdpV1w/hwGSwdIO8ltgBurmw41sRuQ03/pVykQBCw=="/>
         </item>
     </channel>
 </rss>
