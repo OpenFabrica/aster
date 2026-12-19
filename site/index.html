@@ -44,7 +44,7 @@
   <link rel="stylesheet" href="/assets/style.css">
   <!-- 结构化数据由 scripts/build-site-i18n.mjs 从 site/assets/jsonld.json 生成，不要手改 -->
   <!-- i18n:jsonld:start -->
-  <script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aster.foo/#organization","name":"OpenFabrica","url":"https://openfabrica.dev/","logo":"https://aster.foo/assets/aster-icon.svg","sameAs":["https://github.com/OpenFabrica","https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"WebSite","@id":"https://aster.foo/#website","name":"Aster Terminal","alternateName":"Aster","url":"https://aster.foo/","description":"Aster 官网与用户文档：面向 macOS 14+ 的开源原生终端与 AI Agent 工作区。","inLanguage":["zh-CN","en","ja","de","fr"],"publisher":{"@id":"https://aster.foo/#organization"}},{"@type":"SoftwareApplication","@id":"https://aster.foo/#software","name":"Aster","alternateName":"Aster Terminal","description":"纯 AppKit 与 Ghostty 内核打造的开源 macOS 终端工作区。抬头看 Mac 刘海掌握所有终端里的 Claude Code 与 Codex 进度和额度，窗口内编排多 Agent 流水线、递归分屏与远端常驻开发。","url":"https://aster.foo/","image":"https://aster.foo/assets/social-card-zh-v2.png","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14+","processorRequirements":"Apple silicon (arm64)","softwareVersion":"0.6.36","releaseNotes":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.36","downloadUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.36/Aster-0.6.36.dmg","installUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.36/Aster-0.6.36.dmg","softwareHelp":{"@type":"CreativeWork","url":"https://aster.foo/docs/"},"codeRepository":"https://github.com/OpenFabrica/aster","license":"https://github.com/OpenFabrica/aster/blob/master/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","url":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.36"},"inLanguage":["zh-CN","zh-TW","en","ja","fr","de"],"featureList":["基于 Ghostty 内核的完整 VT100/xterm 终端，支持 ANSI 真彩色、鼠标、超链接与全屏 TUI","MacBook 刘海区跨终端监控 Claude Code 与 Codex 进度、周额度、系统传感与一键 Touch ID 锁定","多 Agent 流水线、并行切片协作、对抗审查组、定时后台任务与每 Pane 模型服务商切换","任意方向递归分屏，在同一窗口混排终端、文件浏览器、编辑器、预览与终端内 Markdown 渲染","本机自动补全：内置 714 份 Fig 命令规格、Shell 历史与剪贴板建议，100% 本地完成","远程开发机器与原生 SSH 标签（aster-ssh），口令只存 macOS 钥匙串","25 套内置主题与原生毛玻璃，支持导入 iTerm2、Kitty、Alacritty、Ghostty 配色",".asterrecipe 工作区导入导出与启动会话恢复","Sparkle 2 自动更新，安装前同时校验 EdDSA 签名与 macOS 公证","界面支持简体中文、繁体中文、英语、日语、法语、德语"],"author":{"@id":"https://aster.foo/#organization"},"publisher":{"@id":"https://aster.foo/#organization"},"sameAs":["https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"FAQPage","@id":"https://aster.foo/#faq","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"不想放弃 iTerm2 / VS Code，能只用 Aster 的刘海监控吗？","acceptedAnswer":{"@type":"Answer","text":"可以。刘海区默认自动识别运行在 iTerm2、VS Code、Ghostty 中的 Claude Code 与 Codex 会话，不装插件、不改配置，点击条目直接跳回对应终端。"}},{"@type":"Question","name":"我的 Mac 能用 Aster 吗？需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"Aster 需要 macOS 14 Sonoma 或更高版本，当前发布的安装包只包含 Apple 芯片（arm64）版本。Aster 以 MIT 许可证免费开源，已签名并公证的 DMG 安装包和全部源码都可以在 GitHub 上免费获取，无需注册账号。"}},{"@type":"Question","name":"外接显示器没有物理刘海，刘海区怎么显示？","acceptedAnswer":{"@type":"Answer","text":"没有刘海的 Mac 或外接显示器同样完整支持，岛会优雅停靠在屏幕顶部中央，悬停或点击即可展开。"}},{"@type":"Question","name":"Aster 会上传我的数据吗？","acceptedAnswer":{"@type":"Answer","text":"Aster 不收集使用数据：补全、学习和常用目录排名都只在本机进行，更新检查也不发送使用数据或系统信息。崩溃报告、用 CLI Agent 提炼项目记忆这类会联网发送内容的功能默认关闭，只有你在设置里手动开启后才会工作。"}},{"@type":"Question","name":"Aster 支持远程服务器和 SSH 吗？","acceptedAnswer":{"@type":"Answer","text":"支持。你可以在“设置 ▸ 主机”保存 SSH 主机并直接打开原生 SSH 标签，口令只存在 macOS 钥匙串；也可以把 Linux 服务器等添加为远程开发机器，终端运行在远端的后台会话服务里，关掉 Aster 或断网后进程和布局仍然保留。"}},{"@type":"Question","name":"Aster 怎么更新？","acceptedAnswer":{"@type":"Answer","text":"Aster 内置 Sparkle 2，默认每天在后台检查一次官方更新源，也可以用菜单“Aster ▸ 检查更新…”手动检查；安装包必须同时通过 EdDSA 签名校验和 macOS 公证校验才会安装。"}}]},{"@type":"WebPage","@id":"https://aster.foo/#webpage","url":"https://aster.foo/","name":"Aster — 原生 macOS 终端与 AI Agent 工作区","inLanguage":"zh-CN","isPartOf":{"@id":"https://aster.foo/#website"},"about":{"@id":"https://aster.foo/#software"},"mainEntity":{"@id":"https://aster.foo/#faq"}}]}</script>
+  <script type="application/ld+json" id="jsonld">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aster.foo/#organization","name":"OpenFabrica","url":"https://openfabrica.dev/","logo":"https://aster.foo/assets/aster-icon.svg","sameAs":["https://github.com/OpenFabrica","https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"WebSite","@id":"https://aster.foo/#website","name":"Aster Terminal","alternateName":"Aster","url":"https://aster.foo/","description":"Aster 官网与用户文档：面向 macOS 14+ 的开源原生终端与 AI Agent 工作区。","inLanguage":["zh-CN","en","ja","de","fr"],"publisher":{"@id":"https://aster.foo/#organization"}},{"@type":"SoftwareApplication","@id":"https://aster.foo/#software","name":"Aster","alternateName":"Aster Terminal","description":"纯 AppKit 与 Ghostty 内核打造的开源 macOS 终端工作区。抬头看 Mac 刘海掌握所有终端里的 Claude Code 与 Codex 进度和额度，窗口内编排多 Agent 流水线、递归分屏与远端常驻开发。","url":"https://aster.foo/","image":"https://aster.foo/assets/social-card-zh-v2.png","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 14+","processorRequirements":"Apple silicon (arm64)","softwareVersion":"0.6.37","releaseNotes":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.37","downloadUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.37/Aster-0.6.37.dmg","installUrl":"https://github.com/OpenFabrica/aster/releases/download/v0.6.37/Aster-0.6.37.dmg","softwareHelp":{"@type":"CreativeWork","url":"https://aster.foo/docs/"},"codeRepository":"https://github.com/OpenFabrica/aster","license":"https://github.com/OpenFabrica/aster/blob/master/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","url":"https://github.com/OpenFabrica/aster/releases/tag/v0.6.37"},"inLanguage":["zh-CN","zh-TW","en","ja","fr","de"],"featureList":["基于 Ghostty 内核的完整 VT100/xterm 终端，支持 ANSI 真彩色、鼠标、超链接与全屏 TUI","MacBook 刘海区跨终端监控 Claude Code 与 Codex 进度、周额度、系统传感与一键 Touch ID 锁定","多 Agent 流水线、并行切片协作、对抗审查组、定时后台任务与每 Pane 模型服务商切换","任意方向递归分屏，在同一窗口混排终端、文件浏览器、编辑器、预览与终端内 Markdown 渲染","本机自动补全：内置 714 份 Fig 命令规格、Shell 历史与剪贴板建议，100% 本地完成","远程开发机器与原生 SSH 标签（aster-ssh），口令只存 macOS 钥匙串","25 套内置主题与原生毛玻璃，支持导入 iTerm2、Kitty、Alacritty、Ghostty 配色",".asterrecipe 工作区导入导出与启动会话恢复","Sparkle 2 自动更新，安装前同时校验 EdDSA 签名与 macOS 公证","界面支持简体中文、繁体中文、英语、日语、法语、德语"],"author":{"@id":"https://aster.foo/#organization"},"publisher":{"@id":"https://aster.foo/#organization"},"sameAs":["https://github.com/OpenFabrica/aster","https://x.com/daveylan2"]},{"@type":"FAQPage","@id":"https://aster.foo/#faq","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"不想放弃 iTerm2 / VS Code，能只用 Aster 的刘海监控吗？","acceptedAnswer":{"@type":"Answer","text":"可以。刘海区默认自动识别运行在 iTerm2、VS Code、Ghostty 中的 Claude Code 与 Codex 会话，不装插件、不改配置，点击条目直接跳回对应终端。"}},{"@type":"Question","name":"我的 Mac 能用 Aster 吗？需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"Aster 需要 macOS 14 Sonoma 或更高版本，当前发布的安装包只包含 Apple 芯片（arm64）版本。Aster 以 MIT 许可证免费开源，已签名并公证的 DMG 安装包和全部源码都可以在 GitHub 上免费获取，无需注册账号。"}},{"@type":"Question","name":"外接显示器没有物理刘海，刘海区怎么显示？","acceptedAnswer":{"@type":"Answer","text":"没有刘海的 Mac 或外接显示器同样完整支持，岛会优雅停靠在屏幕顶部中央，悬停或点击即可展开。"}},{"@type":"Question","name":"Aster 会上传我的数据吗？","acceptedAnswer":{"@type":"Answer","text":"Aster 不收集使用数据：补全、学习和常用目录排名都只在本机进行，更新检查也不发送使用数据或系统信息。崩溃报告、用 CLI Agent 提炼项目记忆这类会联网发送内容的功能默认关闭，只有你在设置里手动开启后才会工作。"}},{"@type":"Question","name":"Aster 支持远程服务器和 SSH 吗？","acceptedAnswer":{"@type":"Answer","text":"支持。你可以在“设置 ▸ 主机”保存 SSH 主机并直接打开原生 SSH 标签，口令只存在 macOS 钥匙串；也可以把 Linux 服务器等添加为远程开发机器，终端运行在远端的后台会话服务里，关掉 Aster 或断网后进程和布局仍然保留。"}},{"@type":"Question","name":"Aster 怎么更新？","acceptedAnswer":{"@type":"Answer","text":"Aster 内置 Sparkle 2，默认每天在后台检查一次官方更新源，也可以用菜单“Aster ▸ 检查更新…”手动检查；安装包必须同时通过 EdDSA 签名校验和 macOS 公证校验才会安装。"}}]},{"@type":"WebPage","@id":"https://aster.foo/#webpage","url":"https://aster.foo/","name":"Aster — 原生 macOS 终端与 AI Agent 工作区","inLanguage":"zh-CN","isPartOf":{"@id":"https://aster.foo/#website"},"about":{"@id":"https://aster.foo/#software"},"mainEntity":{"@id":"https://aster.foo/#faq"}}]}</script>
   <!-- i18n:jsonld:end -->
 </head>
 <body>
@@ -66,7 +66,7 @@
       <a class="brand" href="/">
         <img src="/assets/aster-icon.svg" alt="" width="26" height="26">
         <span class="brand-word">aster</span>
-        <span class="brand-tag mono"><span>v0.6.36</span> · APPKIT × GHOSTTY</span>
+        <span class="brand-tag mono"><span>v0.6.37</span> · APPKIT × GHOSTTY</span>
       </a>
 
       <nav class="topbar-nav" aria-label="主导航">
@@ -99,7 +99,7 @@
           <svg class="icon" style="width:15px;height:15px;"><use href="#i-github"></use></svg>
           <span>GitHub</span>
         </a>
-        <a class="btn btn-vermilion btn-nav" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.36/Aster-0.6.36.dmg">
+        <a class="btn btn-vermilion btn-nav" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.37/Aster-0.6.37.dmg">
           <svg class="icon" style="width:15px;height:15px;"><use href="#i-download"></use></svg>
           <span>下载 macOS 版</span>
         </a>
@@ -134,10 +134,10 @@
           <div class="hero-side">
             <p>抬头看 Mac 刘海就能盯住 Aster、iTerm2、VS Code、Ghostty 里所有 Claude Code 与 Codex 的进度和额度；窗口内直接编排多 Agent 流水线、递归分屏与远端常驻开发。</p>
             <div class="hero-actions">
-              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.36/Aster-0.6.36.dmg">
+              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.37/Aster-0.6.37.dmg">
                 <svg class="icon"><use href="#i-download"></use></svg>
                 <span>下载 Aster</span>
-                <span class="mono">v0.6.36</span>
+                <span class="mono">v0.6.37</span>
               </a>
               <a class="btn btn-outline-dark btn-lg" href="https://github.com/OpenFabrica/aster" target="_blank" rel="noopener">
                 <span>GitHub 源码</span>
@@ -605,10 +605,10 @@
           <div class="closing-right">
             <p>下载 65 MB 已公证原生安装包，把所有 AI 终端、多 Agent 流水线、文件预览与远端开发收进一台精密工作台。</p>
             <div class="hero-actions">
-              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.36/Aster-0.6.36.dmg">
+              <a class="btn btn-vermilion btn-lg" href="https://github.com/OpenFabrica/aster/releases/download/v0.6.37/Aster-0.6.37.dmg">
                 <svg class="icon"><use href="#i-download"></use></svg>
                 <span>下载 Aster</span>
-                <span class="mono">v0.6.36</span>
+                <span class="mono">v0.6.37</span>
               </a>
               <a class="btn btn-outline-dark btn-lg" href="/docs/">
                 <span>阅读用户指南</span>
@@ -618,7 +618,7 @@
         </div>
 
         <footer class="footer-mini mono">
-          <span>© 2026 Aster Terminal · OpenFabrica · <span>v0.6.36</span></span>
+          <span>© 2026 Aster Terminal · OpenFabrica · <span>v0.6.37</span></span>
           <div class="footer-links">
             <a href="https://openfabrica.dev" target="_blank" rel="noopener">OpenFabrica</a>
             <a href="https://x.com/daveylan2" target="_blank" rel="noopener">X (@daveylan2)</a>
