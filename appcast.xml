@@ -3,6 +3,28 @@
     <channel>
         <title>Aster</title>
         <item>
+            <title>0.6.37</title>
+            <pubDate>Sat, 19 Dec 2026 16:44:39 +0800</pubDate>
+            <link>https://github.com/OpenFabrica/aster</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/OpenFabrica/aster/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>0.6.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 新功能
+
+- 在 Dock 图标的右键菜单中新建窗口或标签页、恢复已关闭的标签，并打开最近使用的目录。操作进入最近使用的工作区。锁定时不显示这些入口。
+
+## 改进与修复
+
+- 恢复全屏 Agent（如 Claude Code、Codex）的快速滚动和历史导航。翻页、跳到首尾和跳到上一条提问会移动对话本身。
+- 在聚焦的终端中按 ⌘↑ / ⌘↓ 翻页。⌘ Page Up / Page Down 仍跳到上一条或下一条提问。
+- 修复全屏 Agent 中触控板滚动时跳页和卡顿的问题。快速滑动可以连续浏览较早的内容。
+- 本地 HTML 文件用默认浏览器打开，不再进入源码编辑器。
+]]></description>
+            <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.37/Aster-0.6.37.dmg" length="67618853" type="application/octet-stream" sparkle:edSignature="o2+IWhNMi8ndbVKX+BJ//5hadiRfUNeu20alVTSTq1FSZnkU6XpBfKFzJxlzLJ3i1Fdl+q7tSzbXW89dZEOlDA=="/>
+        </item>
+        <item>
             <title>0.6.36</title>
             <pubDate>Fri, 18 Dec 2026 14:12:13 +0800</pubDate>
             <link>https://github.com/OpenFabrica/aster</link>
@@ -119,34 +141,6 @@
 - 修正会话状态条的部分译文。
 ]]></description>
             <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.33/Aster-0.6.33.dmg" length="66368142" type="application/octet-stream" sparkle:edSignature="0xneD8W7RHgq1Om9IkcDm6tz/EC8zr4HWcXNtGPabxEzy1XmnoIxgOhiu1ejTzR4+Ioywaczhv3onfQ9b/rhDQ=="/>
-        </item>
-        <item>
-            <title>0.6.32</title>
-            <pubDate>Mon, 16 Nov 2026 18:52:50 +0800</pubDate>
-            <link>https://github.com/OpenFabrica/aster</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/OpenFabrica/aster/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>51</sparkle:version>
-            <sparkle:shortVersionString>0.6.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 新功能
-
-- **上传文件到主机**：Agent 可通过 MCP `host_upload` 把本机文件经 croc 传到已保存主机，堡垒机后的资产也能传；远端核对大小与摘要后才发布，失败或取消会清理两端。设置里可配置外部传输程序目录与 Linux 远端程序，主机编辑页可指定远端 croc 路径。
-- **打开 Agent 会话**：「显示 → 打开 Agent 会话」改为在 Open Quickly 中按智能体筛选，会话行可查看历史、拷贝会话 ID 与项目路径；Open Quickly、命令面板与全局查找跟随主题，点外部或窗口失焦即关闭。
-- **密码管理**：密码生成升级为密码管理，支持直接新建条目。
-- **主机页**：打开主机页时侧栏顶部显示「主机」标签，点 ✕ 回到终端；编辑面板开着时单击另一台主机，面板原地切换。
-- 窗口缩窄时自动折叠左侧栏。
-
-## 改进
-
-- 终端引擎前后台统一到同一版本 Ghostty，恢复会话后画面更准确。
-
-## 修复
-
-- 修复恢复会话后缩放错行，以及首次聚焦时光标不闪烁。
-- 修复标题菜单名称回填与深色外观。
-]]></description>
-            <enclosure url="https://github.com/OpenFabrica/aster/releases/download/v0.6.32/Aster-0.6.32.dmg" length="62985573" type="application/octet-stream" sparkle:edSignature="e+adwGVD09Ap37u9jvQ0eG7F20sB7uID+TQrkqOnuJ5NhxB7xq3NvxjHxfBN7OtHOBvMWA64+lgcK3FexPH3Aw=="/>
         </item>
     </channel>
 </rss>
